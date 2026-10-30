@@ -1,8 +1,8 @@
 {
   "artist": "葉月ゆら",
   "base_url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev",
-  "album_count": 107,
-  "track_count": 1053,
+  "album_count": 109,
+  "track_count": 1077,
   "albums": [
     {
       "album": "Aqua Forest",
@@ -28304,17 +28304,277 @@
           }
         }
       ]
+    },
+    {
+      "album": "悪魔の箱 -The Devil's Chest-",
+      "title": "悪魔の箱 -The Devil's Chest-",
+      "year": "2026",
+      "date": "2026-10-30",
+      "cover": "covers/悪魔の箱 -The Devil's Chest-.jpg",
+      "cover_url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/covers-opt/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-.avif",
+      "album_seconds": 2634,
+      "genres": [
+        "Pop"
+      ],
+      "release_types": [
+        "albums"
+      ],
+      "tracks": [
+        {
+          "track": "01",
+          "title": "Slumber",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-01 Slumber.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-01%20Slumber.mp3",
+          "dur": 65,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "02",
+          "title": "悪魔の箱",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-02 悪魔の箱.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-02%20%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1.mp3",
+          "dur": 271,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "Drop"
+            ],
+            "arrange": [
+              "Drop"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "03",
+          "title": "聖女の闇と悪夢の魔",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-03 聖女の闇と悪夢の魔.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-03%20%E8%81%96%E5%A5%B3%E3%81%AE%E9%97%87%E3%81%A8%E6%82%AA%E5%A4%A2%E3%81%AE%E9%AD%94.mp3",
+          "dur": 221,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "arrange": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "04",
+          "title": "お人形さん",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-04 お人形さん.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-04%20%E3%81%8A%E4%BA%BA%E5%BD%A2%E3%81%95%E3%82%93.mp3",
+          "dur": 194,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "あ子"
+            ],
+            "arrange": [
+              "あ子"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "05",
+          "title": "残穢",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-05 残穢.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-05%20%E6%AE%8B%E7%A9%A2.mp3",
+          "dur": 360,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "オッカ"
+            ],
+            "arrange": [
+              "オッカ"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "06",
+          "title": "不夜城あ々く",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-06 不夜城あ々く.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-06%20%E4%B8%8D%E5%A4%9C%E5%9F%8E%E3%81%82%E3%80%85%E3%81%8F.mp3",
+          "dur": 193,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "07",
+          "title": "Fantasize",
+          "instrumental": false,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-07 Fantasize.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-07%20Fantasize.mp3",
+          "dur": 92,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "08",
+          "title": "悪魔の箱 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-08 悪魔の箱 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-08%20%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20%5BInstrumental%5D.mp3",
+          "dur": 271,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "Drop"
+            ],
+            "arrange": [
+              "Drop"
+            ]
+          }
+        },
+        {
+          "track": "09",
+          "title": "聖女の闇と悪夢の魔 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-09 聖女の闇と悪夢の魔 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-09%20%E8%81%96%E5%A5%B3%E3%81%AE%E9%97%87%E3%81%A8%E6%82%AA%E5%A4%A2%E3%81%AE%E9%AD%94%20%5BInstrumental%5D.mp3",
+          "dur": 220,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "arrange": [
+              "塚越雄一朗(NanosizeMir)"
+            ]
+          }
+        },
+        {
+          "track": "10",
+          "title": "お人形さん [Instrumental]",
+          "instrumental": true,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-10 お人形さん [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-10%20%E3%81%8A%E4%BA%BA%E5%BD%A2%E3%81%95%E3%82%93%20%5BInstrumental%5D.mp3",
+          "dur": 194,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "あ子"
+            ],
+            "arrange": [
+              "あ子"
+            ]
+          }
+        },
+        {
+          "track": "11",
+          "title": "残穢 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-11 残穢 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-11%20%E6%AE%8B%E7%A9%A2%20%5BInstrumental%5D.mp3",
+          "dur": 360,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "オッカ"
+            ],
+            "arrange": [
+              "オッカ"
+            ]
+          }
+        },
+        {
+          "track": "12",
+          "title": "不夜城あ々く [Instrumental]",
+          "instrumental": true,
+          "file": "audio/悪魔の箱 -The Devil's Chest-/1-12 不夜城あ々く [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E6%82%AA%E9%AD%94%E3%81%AE%E7%AE%B1%20-The%20Devil's%20Chest-/1-12%20%E4%B8%8D%E5%A4%9C%E5%9F%8E%E3%81%82%E3%80%85%E3%81%8F%20%5BInstrumental%5D.mp3",
+          "dur": 193,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        }
+      ]
     }
   ],
   "stats": {
-    "tracks": 1053,
-    "vocal_tracks": 807,
-    "vocal_minutes": 2849,
-    "calculated_at": "2026-06-22"
+    "tracks": 1077,
+    "vocal_tracks": 814,
+    "vocal_minutes": 2867,
+    "calculated_at": "2026-10-30"
   },
   "release_counts": {
-    "albums": 108,
+    "albums": 109,
     "singles": 0,
-    "others": 65
+    "others": 66
   }
 }
