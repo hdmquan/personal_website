@@ -358,8 +358,6 @@ permalink: /yura/
     <span>Install app</span>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
   </button>
-  <button type="button" class="set-install" id="set-gesture-report">Download gesture report</button>
-  <p class="set-note">If a swipe misbehaves, save this report to share with the maintainer. It stays on your device until you share it.</p>
   <div class="set-foot">
     <span class="set-storage" id="set-storage"></span>
     <span class="set-ver" id="set-ver"></span>
@@ -505,13 +503,12 @@ permalink: /yura/
     window.__npEnterQueue = function(){
       if (!playerView || qUp()) return;
       playerView.classList.add('q-up');
-      dbgShow('→ ENTER queue');
       setTimeout(anchorQueue, 430);                           // after the row-morph settles
     };
-    window.__npExitQueue = function(){ if (playerView) { playerView.classList.remove('q-up'); dbgShow('→ EXIT queue'); } };
+    window.__npExitQueue = function(){ if (playerView) playerView.classList.remove('q-up'); };
     // the click that trails a completed swipe is not a tap — ignore it (see the swipe block below)
-    grip && grip.addEventListener('click', function(){ if (swipedRecently()) return dbgShow('grip click suppressed'); window.__npEnterQueue(); });
-    hero && hero.addEventListener('click', function(){ if (swipedRecently()) return dbgShow('cover click suppressed'); qUp() ? window.__npExitQueue() : window.__npEnterQueue(); });
+    grip && grip.addEventListener('click', function(){ if (!swipedRecently()) window.__npEnterQueue(); });
+    hero && hero.addEventListener('click', function(){ if (swipedRecently()) return; qUp() ? window.__npExitQueue() : window.__npEnterQueue(); });
 
     /* Swipe only on the grip + the player stage (cover/controls) — NEVER on the queue scroller, so
        queue scrolling stays fully native. Up opens; down (on the banner) closes.
@@ -531,7 +528,6 @@ permalink: /yura/
       if (!tracking || y0 == null) { tracking = false; return; }
       var dy = (e.clientY - y0); tracking = false; y0 = null;
       if (Math.abs(dy) > 15) swipeAt = Date.now();          // deliberate drag → the trailing click is not a tap
-      if (Math.abs(dy) > 15 && typeof gRec === 'function') gRec('decision', null, { note: 'drag end dy=' + Math.round(dy) });
       if (dy < -40 && !qUp()) window.__npEnterQueue();
       else if (dy > 50 && qUp()) window.__npExitQueue();
     }
@@ -542,101 +538,6 @@ permalink: /yura/
       el.addEventListener('pointercancel', onAbort, { passive: true });
     });
 
-    /* TEMP gesture tracer — makes the device tell us what actually happens instead of inferring:
-       a green badge shows every touch pointer event the page receives while the player screen is
-       open, and the same events are recorded into a bounded log exportable from Settings (same
-       pattern as the internal playback log). One swipe on the phone answers the cover-swipe
-       mystery; REMOVE this block once it's closed. */
-    var dbg = document.createElement('div'), dbgT = 0;
-    dbg.setAttribute('style', 'position:fixed;top:calc(env(safe-area-inset-top) + 56px);right:8px;z-index:9999;pointer-events:none;font:600 11px/1.45 ui-monospace,monospace;background:rgba(0,0,0,.82);color:#7cfc98;padding:7px 10px;border-radius:8px;max-width:78vw;white-space:pre-wrap');
-    dbg.hidden = true;
-    document.body.appendChild(dbg);
-    function dbgShow(msg){ dbg.hidden = false; dbg.textContent = msg; clearTimeout(dbgT); dbgT = setTimeout(function(){ dbg.hidden = true; }, 3500); }
-    function dbgName(t){ return ((t && t.id ? '#' + t.id : '') + (t && typeof t.className === 'string' && t.className ? '.' + t.className.split(' ')[0] : '')) || (t && t.tagName || '?'); }
-
-    var gKey = 'fa:' + ((location.pathname.match(/\/([^\/]+)\//) || [])[1] || 'player') + ':gesture-log';
-    var glog = [], lastMoveDy = null;
-    try { var gprev = JSON.parse(localStorage.getItem(gKey)); if (Array.isArray(gprev) && gprev.length) glog = gprev; } catch (e) {}
-    function gRec(kind, e, extra){
-      var pt = (e && e.changedTouches && e.changedTouches[0]) || e;
-      var entry = { at: new Date().toISOString(), kind: kind, type: (e && e.type) || '',
-        pointerType: (e && e.pointerType) || '', target: dbgName(e && e.target),
-        x: Math.round((pt && pt.clientX) || 0), y: Math.round((pt && pt.clientY) || 0),
-        dy: (y0 == null || !pt) ? null : Math.round(pt.clientY - y0), qup: qUp(), track: tracking };
-      if (extra) for (var k in extra) entry[k] = extra[k];
-      glog.push(entry);
-      if (glog.length > 300) glog.splice(0, glog.length - 300);
-      if (kind !== 'move') { try { localStorage.setItem(gKey, JSON.stringify(glog)); } catch (err) {} }
-    }
-    document.addEventListener('pointerdown', function(e){
-      if (e.pointerType === 'mouse') return;
-      lastMoveDy = null;
-      dbgShow('DOWN on ' + dbgName(e.target) + ' y=' + Math.round(e.clientY));
-      gRec('down', e);
-    }, true);
-    document.addEventListener('pointermove', function(e){
-      if (e.pointerType === 'mouse' || y0 == null) return;
-      dbg.hidden = false; dbg.textContent = 'move dy=' + Math.round(e.clientY - y0) + (tracking ? '' : ' (untracked)');
-      var dyNow = Math.round(e.clientY - y0);
-      if (lastMoveDy == null || Math.abs(dyNow - lastMoveDy) >= 5) { lastMoveDy = dyNow; gRec('move', e); }
-    }, true);
-    document.addEventListener('pointerup', function(e){
-      if (e.pointerType === 'mouse') return;
-      dbgShow('UP dy=' + (y0 == null ? '?' : Math.round(e.clientY - y0)) + ' qup=' + qUp());
-      gRec('up', e);
-    }, true);
-    document.addEventListener('pointercancel', function(e){
-      if (e.pointerType === 'mouse') return;
-      dbgShow('CANCELED mid-gesture — browser/OS took it');
-      gRec('cancel', e);
-    }, true);
-    // raw touch stream + the decisive probes for the shelf-scroll mystery: per gesture, did the
-    // page actually scroll (Δ scrollY) and did a native dragstart fire? One cover-swipe + one
-    // control swipe in a report settles which layer eats the gesture.
-    var gTouchStartScroll = 0, gMoves = 0, gDragged = false, gActive = false, gLastScroll = -1;
-    document.addEventListener('dragstart', function(e){
-      gDragged = true;
-      dbgShow('DRAGSTART on ' + dbgName(e.target) + ' — native drag began');
-      gRec('dragstart', e, { note: 'native drag began' });
-    }, true);
-    window.addEventListener('scroll', function(){
-      if (!gActive) return;
-      if (Math.abs(window.scrollY - gLastScroll) > 2 || gLastScroll < 0) {
-        gLastScroll = window.scrollY;
-        gRec('scroll', null, { note: 'scrollY=' + Math.round(window.scrollY) });
-      }
-    }, true);
-    document.addEventListener('touchmove', function(e){
-      if (gMoves < 6) { gMoves++; gRec('touchmove', e, { defaultPrevented: e.defaultPrevented }); }
-    }, true);
-    ['touchstart', 'touchend', 'touchcancel'].forEach(function(ev){
-      document.addEventListener(ev, function(e){
-        var extra = { touches: e.touches ? e.touches.length : 0 };
-        if (ev === 'touchstart') { gActive = true; gMoves = 0; gDragged = false; gTouchStartScroll = window.scrollY; gLastScroll = -1; }
-        if (ev === 'touchend' || ev === 'touchcancel') {
-          extra.scrollDelta = Math.round(window.scrollY - gTouchStartScroll);
-          extra.drag = gDragged;
-          gActive = false;
-          dbgShow((ev === 'touchend' ? 'gesture end' : 'gesture CANCEL') + ' → Δscroll=' + extra.scrollDelta + (gDragged ? ' · DRAG took it' : ''));
-        }
-        gRec('touch', e, extra);
-      }, true);
-    });
-    // export — the "same report thing, now for gestures": Settings → Download gesture report
-    var gBtn = document.getElementById('set-gesture-report');
-    if (gBtn) gBtn.addEventListener('click', function(){
-      gRec('decision', null, { note: 'report exported' });
-      var rep = { version: 'gesture-report-1', exported: new Date().toISOString(),
-        build: (document.getElementById('set-ver') || {}).textContent || '?',
-        ua: navigator.userAgent,
-        viewport: innerWidth + 'x' + innerHeight + ' dpr ' + (devicePixelRatio || 1),
-        standalone: window.matchMedia('(display-mode: standalone)').matches || !!navigator.standalone,
-        events: glog };
-      var url = URL.createObjectURL(new Blob([JSON.stringify(rep, null, 2)], { type: 'application/json' }));
-      var a = document.createElement('a'); a.href = url; a.download = 'gesture-report.json';
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function(){ URL.revokeObjectURL(url); }, 10000);
-    });
   })();
 </script>
 <script src="/assets/js/yura-mobile.js"></script>
