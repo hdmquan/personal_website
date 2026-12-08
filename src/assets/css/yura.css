@@ -66,6 +66,14 @@ img { -webkit-user-drag: none; -webkit-touch-callout: none; }
    the hit target at all (the card button owns every click/hover), so make them transparent to
    hit-testing — the touch then lands on the card, which the same logs prove scrolls fine. */
 #yura-page img, #queue-panel img, #np-bar img { pointer-events: none; }
+
+/* Gesture report 2 (build 38862): drags beginning on the cover BOX (.alb-cover) are still
+   cancelled with zero scroll — while drags beginning on the card button itself are the most
+   reliable scrolls in the entire dataset (Δ324, Δ133). Same device quirk, one layer deeper:
+   the compositor hands the pan to the overflow:hidden aspect-ratio tile instead of the page.
+   Route every cover hit through to the card; only the play button remains directly clickable. */
+.alb-cover, .ah-cover { pointer-events: none; }
+.alb-cover .alb-play { pointer-events: auto; }
 /* Keep nested lists scrollable without rubber-banding or chaining into the page. */
 @media (pointer: coarse) {
   #queue-panel *, #yura-page * { overscroll-behavior: none; }
