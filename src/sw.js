@@ -71,6 +71,23 @@ self.addEventListener('message', e => {
     autoCache = !!d.on;
     e.waitUntil(caches.open(AUDIO_AUTO).then(c => c.put(CFG_URL, new Response(autoCache ? '1' : '0'))));
   }
+  // Page-requested prefetch of upcoming tracks: put the full file in AUTO so the <audio>
+  // element's boundary request is served from Cache Storage. Chromium can refuse new network
+  // loads for a backgrounded page (instant media error), but a SW cache hit never touches the
+  // network — downloaded/played chains keep advancing no matter how strict the policy gets.
+  if (d.type === 'prefetch' && d.url) {
+    e.waitUntil((async () => {
+      try {
+        if (await (await caches.open(AUDIO_SAVED)).match(d.url, { ignoreVary: true })) return;   // explicitly saved
+        if (await (await caches.open(AUDIO_AUTO)).match(d.url, { ignoreVary: true })) return;   // already warm
+        const res = await fetch(d.url, { mode: 'cors' });
+        if (res && res.ok && coversWholeFile(res)) {
+          await (await caches.open(AUDIO_AUTO)).put(d.url, await toFull200(res.clone()));
+          await trimCache(AUDIO_AUTO, AUDIO_MAX);
+        }
+      } catch (err) { /* background prefetch attempt failed — the hold-retry ladder backstops */ }
+    })());
+  }
 });
 
 async function trimCache(name, max) {

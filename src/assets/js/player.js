@@ -765,6 +765,26 @@
      persistent interruption (a call) is never fought in a loop. */
   let interruptResumeTimer = null, interruptResumeSpent = false;
   function clearInterruptResume() { if (interruptResumeTimer) { clearTimeout(interruptResumeTimer); interruptResumeTimer = null; } }
+  /* Background boundaries: Chromium can refuse NEW network loads for a backgrounded page
+     (instant error 4, seen in the field playback logs — and it tightens release over release,
+     which is why sessions that once survived songs now die at the first boundary). Ask the
+     service worker to prefetch the next couple of tracks the moment the current one starts
+     playing: the <audio> element's boundary request is then answered from Cache Storage by the
+     worker, with no network involved at all. */
+  let prefetchKeys = Object.create(null);   // per-track-start latch; the SW no-ops cached URLs
+  function prefetchUpcoming() {
+    if (!offlineOK || !queue.length) return;
+    const trySend = q => {
+      const a = q && ALB[q.ai], t = a && a.tracks[q.ti];
+      if (!t || !t.url) return;
+      const url = mediaURL(t.url);
+      if (prefetchKeys[url]) return;
+      prefetchKeys[url] = true;
+      try { navigator.serviceWorker?.controller?.postMessage({ type: 'prefetch', url }); } catch (e) {}
+    };
+    trySend(queue[qi + 1]);
+    trySend(queue[qi + 2]);
+  }
   // After a background hold, quietly re-attempt the same track a couple of times: the logs show
   // Chromium's refusal of background source selection clears on its own within a minute or two,
   // and resuming without making the user foreground the app is worth the patience.
@@ -862,7 +882,7 @@
     if (excludeInst && q.inst) { pruneInstFromQueue(); return; }
     const a = ALB[q.ai], t = a.tracks[q.ti];
     curDur = t.dur || 0; endHandled = false; seeking = false;
-    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; holdRetries = 0; lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry();
+    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; holdRetries = 0; prefetchKeys = Object.create(null); lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry();
     sourceLoading = true; interrupted = false;
     wantPlay = !!autoplay;
     setPlaybackState(autoplay ? 'loading' : 'paused');
@@ -1053,6 +1073,7 @@
     lastCT = audio.currentTime; lastCTAt = Date.now();
     clearPlayRetry(); clearPlayAttemptTimer(); setPlaybackState('playing');
     reassertMediaSession();
+    prefetchUpcoming();   // warm the next two tracks — background boundaries serve from cache
     // Last.fm timestamps describe when audible playback began, not when the queue selected a track.
     if (scrobbleMeta && !scrobbleMeta.startedAt) {
       scrobbleMeta.startedAt = Math.floor(Date.now() / 1000);
