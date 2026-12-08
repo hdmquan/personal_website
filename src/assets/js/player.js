@@ -13,6 +13,9 @@
 (function () {
   'use strict';
   const ART = window.__ARTIST__ || {};
+  // Build id stamped at deploy (catalog-build.js). Shown in the settings footer so a maintainer
+  // can instantly tell whether a device runs the deployed code — "is it deployed?" ends here.
+  const APP_BUILD = '__APPBUILD__';
   // Same-origin catalog copy (R2 sends no CORS headers, so a cross-origin fetch
   // is blocked). Audio/cover URLs inside still point at R2 and load as media.
   const CATALOG = ART.catalog;
@@ -281,6 +284,8 @@
 
   /* ── Boot ──────────────────────────────────────── */
   renderSkeleton();
+  // Visible build id (stamped at deploy) — lets anyone confirm the running deploy in Settings.
+  { const verEl = document.getElementById('set-ver'); if (verEl) verEl.textContent = 'build ' + (/^\d+$/.test(APP_BUILD) ? APP_BUILD.slice(-5) : 'dev'); }
   // CMS-managed album notes (optional) → shown on the album page in place of the track count
   let NOTES = {};
   fetch('/assets/catalogs/album-notes.json')

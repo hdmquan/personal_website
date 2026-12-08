@@ -57,6 +57,10 @@ function build(outDir) {
     // normal navigation instead of force-reloading an active player.
     const sw = path.join(outDir, 'sw.js');
     if (fs.existsSync(sw)) fs.writeFileSync(sw, fs.readFileSync(sw, 'utf8').replace(/__BUILD__/g, String(Date.now())));
+    // Stamp the same build id into player.js so the page can SHOW which deploy it runs — a
+    // visible, instant answer to "did my phone pick up the update?" (see APP_BUILD in player.js).
+    const player = path.join(outDir, 'assets/js/player.js');
+    if (fs.existsSync(player)) fs.writeFileSync(player, fs.readFileSync(player, 'utf8').replace(/__APPBUILD__/g, String(Date.now())));
   } catch (e) { console.warn('[catalog-build] skipped —', e.message); }
 }
 

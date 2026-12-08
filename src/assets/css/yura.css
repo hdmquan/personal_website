@@ -1043,6 +1043,7 @@ body.np-open #q-history .q-row { border-radius: 0; padding: .6rem 1.15rem; }
 .set-foot { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-top: .2rem;
   padding-top: .55rem; border-top: 1px solid var(--rule); }
 .set-storage { font-family: var(--mono); font-size: .58rem; letter-spacing: .02em; color: var(--text-3); }
+.set-ver { font-family: var(--mono); font-size: .58rem; letter-spacing: .02em; color: var(--text-3); opacity: .55; }
 .set-clear { border: 1px solid var(--rule); background: transparent; color: var(--text-3); cursor: pointer;
   font-family: var(--mono); font-size: .58rem; letter-spacing: .12em; text-transform: uppercase; padding: .3rem .6rem;
   border-radius: .35rem; transition: color .15s, border-color .15s; flex: none; }

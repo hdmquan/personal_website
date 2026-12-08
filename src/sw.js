@@ -1,11 +1,11 @@
 /* Fan-archive service worker.
 
    Static + data + covers:
-   - App shell (css/js) + catalog + navigations: STALE-WHILE-REVALIDATE → cached bytes are served
-     immediately, so the app opens instantly and works with no network at all (a dead-but-present
-     uplink used to hang the old network-first fetch, leaving a blank screen for tens of seconds).
-     The network refresh runs beside every open, so the NEXT launch always runs the latest
-     deployed code and catalog. Deployed updates therefore land one open late — never blocked.
+   - App shell (css/js) + catalog + navigations: network-first, BOUNDED at ~2.5s → every online open
+     runs the latest deploy (an update must never land "one open late" — plain SWR kept serving the
+     previous build while refreshing, so users testing right after a deploy ran stale code), while
+     a dead-but-present uplink can no longer hang the launch on the network for tens of seconds:
+     whatever isn't delivered within the timeout comes from cache, instantly when offline.
    - R2 covers (cross-origin images): cache-first + LRU, so re-browsing doesn't re-download art.
    - BUILD is stamped at deploy time so every deploy ships a byte-changed worker → the browser detects
      the update. The open page is never forcibly reloaded.
@@ -166,22 +166,26 @@ self.addEventListener('fetch', e => {
     return;
   }
 
-  // Same-origin → stale-while-revalidate across the board: the cached copy answers immediately
-  // (instant open, fully offline — a hung network request can never block the launch again) while
-  // a network refresh runs beside it so the NEXT open runs the deployed update. First-ever open
-  // with no cache yet still goes to the network.
-  const serveSWR = async cacheName => {
+  // Same-origin → network-first, bounded: fresh code on every online open (never one-open-late),
+  // but the network may only delay the launch by ~2.5s before the cached copy serves. Offline
+  // rejects fast → cache instantly; first-ever open with no cache still goes to the network.
+  const serveFresh = async cacheName => {
     const cached = await caches.match(req);
-    const refresh = fetch(req).then(async res => {
-      if (res && res.ok) (await caches.open(cacheName)).put(req, res.clone());
-      return res;
-    }).catch(() => null);                       // offline refresh failure is normal, not fatal
-    if (cached) { e.waitUntil(refresh); return cached; }
-    return (await refresh) || Response.error(); // never opened online → nothing cached yet
+    let net = null;
+    try {
+      net = await Promise.race([
+        fetch(req).then(res => {
+          if (res && res.ok) caches.open(cacheName).then(c => c.put(req, res.clone())).catch(() => {});
+          return res;
+        }),
+        new Promise((_, rej) => setTimeout(() => rej(new Error('net-timeout')), 2500))
+      ]);
+    } catch (e) { /* offline, dead uplink, or fetch error → fall through to the cache */ }
+    return net || cached || Response.error();
   };
   if (req.mode === 'navigate' || u.pathname.startsWith('/assets/catalogs/')) {
-    e.respondWith(serveSWR(DATA_C));
+    e.respondWith(serveFresh(DATA_C));
     return;
   }
-  e.respondWith(serveSWR(SHELL_C));
+  e.respondWith(serveFresh(SHELL_C));
 });
