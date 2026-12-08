@@ -17,6 +17,24 @@ const crypto = require('node:crypto');
 // stable per-album shard id (independent of object order, so shard URLs are cache-stable across builds)
 const shardId = title => crypto.createHash('sha1').update(String(title)).digest('hex').slice(0, 10);
 
+// esbuild's output files are written asynchronously (fs.writeFile callbacks), so by the time the
+// eleventy `after` hook runs a file may not exist YET. Poll briefly; stamp when it lands.
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function stampFile(p, token) {
+  for (let i = 0; i < 20; i++) {
+    try {
+      if (fs.existsSync(p)) {
+        const txt = fs.readFileSync(p, 'utf8');
+        if (txt.includes(token)) fs.writeFileSync(p, txt.replace(new RegExp(token, 'g'), String(Date.now())));
+        return true;
+      }
+    } catch (e) { /* retry */ }
+    await sleep(300);
+  }
+  console.warn('[catalog-build] stamp skipped — file never appeared:', path.basename(p));
+  return false;
+}
+
 function minifyJSONFile(p) {
   try {
     if (!fs.existsSync(p)) return;
@@ -24,7 +42,7 @@ function minifyJSONFile(p) {
   } catch (e) { console.warn('[catalog-build] minify skipped', path.basename(p), '—', e.message); }
 }
 
-function build(outDir) {
+async function build(outDir) {
   const catDir = path.join(outDir, 'assets/catalogs');
   try {
     const monolith = path.join(catDir, 'lyrics.json');
@@ -54,13 +72,11 @@ function build(outDir) {
     minifyJSONFile(path.join(catDir, 'yura.json'));
     minifyJSONFile(path.join(catDir, 'album-notes.json'));
     // Stamp the worker so each deploy is detected; the page applies the new shell on its next
-    // normal navigation instead of force-reloading an active player.
-    const sw = path.join(outDir, 'sw.js');
-    if (fs.existsSync(sw)) fs.writeFileSync(sw, fs.readFileSync(sw, 'utf8').replace(/__BUILD__/g, String(Date.now())));
-    // Stamp the same build id into player.js so the page can SHOW which deploy it runs — a
-    // visible, instant answer to "did my phone pick up the update?" (see APP_BUILD in player.js).
-    const player = path.join(outDir, 'assets/js/player.js');
-    if (fs.existsSync(player)) fs.writeFileSync(player, fs.readFileSync(player, 'utf8').replace(/__APPBUILD__/g, String(Date.now())));
+    // normal navigation instead of force-reloading an active player. The same build id is stamped
+    // into player.js (__APPBUILD__) so the settings footer can SHOW which deploy a device runs —
+    // a visible, instant answer to "did my phone pick up the update?" (see APP_BUILD in player.js).
+    await stampFile(path.join(outDir, 'sw.js'), '__BUILD__');
+    await stampFile(path.join(outDir, 'assets/js/player.js'), '__APPBUILD__');
   } catch (e) { console.warn('[catalog-build] skipped —', e.message); }
 }
 

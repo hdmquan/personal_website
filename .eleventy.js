@@ -77,8 +77,8 @@ module.exports = function (eleventyConfig) {
     });
 
     // After each build: shard lyrics.json into lazy-loaded per-album files + minify served catalogs.
-    eleventyConfig.on("eleventy.after", ({ dir }) => {
-        catalogBuild.build((dir && dir.output) || "public");
+    eleventyConfig.on("eleventy.after", async ({ dir }) => {
+        await catalogBuild.build((dir && dir.output) || "public");
     });
 
     // Set Server Options
