@@ -593,15 +593,16 @@ body.np-open #home-btn, body.np-open #top-btn, body.np-open #np-bar { display: n
 /* PLAYER view — shared cosmetics. Mobile two-state layout is in the max-width:759px block below;
    tablet/desktop web layout is in the min-width:760px block. */
 .np-view-player { position: relative; display: flex; flex-direction: column; overflow: hidden; min-height: 0; }
-/* touch-action: pan-x everywhere the stage exists, not only the narrow mobile layout — a wide
-   foldable/tablet viewport uses the desktop layout, where the missing restriction let Chrome
-   claim vertical drags for scrolling and cancel the swipe. Vertical drags on the player stage
-   belong to the JS queue gestures in every layout. */
-.np-stage { display: flex; flex-direction: column; align-items: center; touch-action: pan-x; }
+/* touch-action: NONE everywhere the stage exists — not pan-x. "pan-x" let Chrome classify a
+   real finger's first slop-crossing direction, and a slightly-diagonal drag on the big cover
+   (real swipes arc) got claimed as a horizontal pan → pointercancel → swipe eaten. With none,
+   the browser reserves zero gestures from these surfaces and every drag reaches the JS handler.
+   The queue scroller keeps touch-action: pan-y — its native scrolling is untouched. */
+.np-stage { display: flex; flex-direction: column; align-items: center; touch-action: none; }
 .np-hero { display: grid; place-items: center; width: 100%; }
 /* the cover is where swipes START (its <img> is the hit target), so it carries the restriction
    itself — never rely on the ancestor chain being walked correctly for image hits. */
-.np-hero-cover { position: relative; overflow: hidden; background: var(--panel-inset); cursor: pointer; touch-action: pan-x; }
+.np-hero-cover { position: relative; overflow: hidden; background: var(--panel-inset); cursor: pointer; touch-action: none; }
 .np-hero-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .3s; }
 .np-hero-cover img.loaded { opacity: 1; }
 /* bottom fade — transparent at rest, fades the art into the UI below once the queue is up */
@@ -625,10 +626,9 @@ body.np-open #home-btn, body.np-open #top-btn, body.np-open #np-bar { display: n
      content and that gap collapses, sliding the controls up to sit right under the full-width cover. */
   .np-stage { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
     padding: calc(env(safe-area-inset-top) + 3.4rem) 0 calc(.6rem + env(safe-area-inset-bottom));
-    /* vertical drags here belong to the JS swipe handler (queue up/down), never to scrolling —
-       without this, Chrome/Android claims the gesture for a pan and fires pointercancel, which
-       was why swipes only registered sometimes. */
-    touch-action: pan-x;
+    /* see the base .np-stage rule: none, never pan-x — pan-x let Chrome claim slightly-diagonal
+       real-world swipes as horizontal pans and cancel them. */
+    touch-action: none;
     transition: padding .42s cubic-bezier(.2,.8,.2,1); }
   .q-up .np-stage { padding-top: calc(env(safe-area-inset-top) + 3.4rem); padding-bottom: 0; overflow-y: auto; overscroll-behavior: none; }
   .np-hero { flex: none; padding: 1.15rem 1.15rem 0; }
