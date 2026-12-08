@@ -145,7 +145,7 @@
       const r = await fetch(sample, { method: 'GET', headers: { Range: 'bytes=0-1' }, mode: 'cors', cache: 'no-store' });
       offlineOK = !!(r && (r.ok || r.status === 206));
     } catch (e) { offlineOK = false; }
-    if (offlineOK && !audio.src) audio.crossOrigin = 'anonymous';   // readable media requests → SW can cache + range-serve
+    if (offlineOK) { requestPersist(); if (!audio.src) audio.crossOrigin = 'anonymous'; }   // readable media requests → SW can cache + range-serve; persistent → no eviction
     sendAutoCache(); syncOfflineUI(); syncTopBtn();
   }
   function sendAutoCache() {
@@ -732,8 +732,8 @@
   function clearPlayRetry() { if (playRetry) { clearTimeout(playRetry); playRetry = null; } }
   function clearPlayAttemptTimer() { if (playAttemptTimer) { clearTimeout(playAttemptTimer); playAttemptTimer = null; } }
   // Local, bounded diagnostics: never include URLs, titles, credentials, or API responses.
+  // (No UI exports it — a maintainer can read the persisted 'playback-log' key from devtools.)
   const playbackLog = [];
-  const previousPlaybackLog = load('playback-log');
   function recordPlayback(event) {
     playbackLog.push({ at: new Date().toISOString(), event, state: playbackState,
       generation: playGeneration, position: Math.round(audio.currentTime || 0),
@@ -743,17 +743,6 @@
     if (playbackLog.length > 100) playbackLog.shift();
     if (['error', 'interrupted', 'failed', 'pagehide', 'interrupt-resume', 'background-hold', 'hold-retry'].includes(event)) save('playback-log', playbackLog);
   }
-  document.getElementById('set-playback-report')?.addEventListener('click', () => {
-    recordPlayback('report');
-    const report = { version: 'playback-recovery-2', browser: navigator.userAgent,
-      standalone: window.matchMedia('(display-mode: standalone)').matches || !!navigator.standalone,
-      previous: Array.isArray(previousPlaybackLog) ? previousPlaybackLog : [], events: playbackLog };
-    const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' }));
-    const link = document.createElement('a'); link.href = url; link.download = 'playback-report.json';
-    document.body.appendChild(link); link.click(); link.remove();
-    toast('Playback report prepared');
-    setTimeout(() => URL.revokeObjectURL(url), 10000);
-  });
   window.addEventListener('pagehide', () => { recordPlayback('pagehide'); saveNowPlaying(); });
   function cancelPlayAttempt() {
     playGeneration++; playAttempt = null; clearPlayRetry(); clearPlayAttemptTimer();

@@ -1,12 +1,14 @@
 /* Fan-archive service worker.
 
    Static + data + covers:
-   - App shell (css/js) + catalog + navigations: network-first with cache fallback → always the
-     latest code when online (no stale-cache "quit and reopen to see changes"); still works offline.
+   - App shell (css/js) + catalog + navigations: STALE-WHILE-REVALIDATE → cached bytes are served
+     immediately, so the app opens instantly and works with no network at all (a dead-but-present
+     uplink used to hang the old network-first fetch, leaving a blank screen for tens of seconds).
+     The network refresh runs beside every open, so the NEXT launch always runs the latest
+     deployed code and catalog. Deployed updates therefore land one open late — never blocked.
    - R2 covers (cross-origin images): cache-first + LRU, so re-browsing doesn't re-download art.
    - BUILD is stamped at deploy time so every deploy ships a byte-changed worker → the browser detects
-     the update. The open page is never forcibly reloaded; network-first requests pick up the shell
-     naturally on the next navigation or launch.
+     the update. The open page is never forcibly reloaded.
 
    Audio (offline playback) — the new part:
    - Two caches: SAVED (explicit per-album downloads written by the page; never auto-evicted) and
@@ -36,6 +38,10 @@ const SHELL = [
   '/assets/js/yura-mobile.js',
   '/assets/js/lastfm.js',
   '/assets/catalogs/yura.json',
+  // Optional data fetched on demand online — precache them so a fully offline first open has
+  // album notes and the lyrics index too. Install tolerates a 404 on each item.
+  '/assets/catalogs/album-notes.json',
+  '/assets/catalogs/lyrics/index.json',
 ];
 
 self.addEventListener('install', e => {
@@ -160,21 +166,22 @@ self.addEventListener('fetch', e => {
     return;
   }
 
-  // Same-origin data + navigations → network-first; other static → stale-while-revalidate.
+  // Same-origin → stale-while-revalidate across the board: the cached copy answers immediately
+  // (instant open, fully offline — a hung network request can never block the launch again) while
+  // a network refresh runs beside it so the NEXT open runs the deployed update. First-ever open
+  // with no cache yet still goes to the network.
+  const serveSWR = async cacheName => {
+    const cached = await caches.match(req);
+    const refresh = fetch(req).then(async res => {
+      if (res && res.ok) (await caches.open(cacheName)).put(req, res.clone());
+      return res;
+    }).catch(() => null);                       // offline refresh failure is normal, not fatal
+    if (cached) { e.waitUntil(refresh); return cached; }
+    return (await refresh) || Response.error(); // never opened online → nothing cached yet
+  };
   if (req.mode === 'navigate' || u.pathname.startsWith('/assets/catalogs/')) {
-    e.respondWith((async () => {
-      try { const res = await fetch(req); const c = await caches.open(DATA_C); c.put(req, res.clone()); return res; }
-      catch (err) { return (await caches.match(req)) || Response.error(); }
-    })());
+    e.respondWith(serveSWR(DATA_C));
     return;
   }
-  e.respondWith((async () => {
-    try {
-      const res = await fetch(req);                     // network-first: latest code when online
-      if (res && res.ok) { const c = await caches.open(SHELL_C); c.put(req, res.clone()); }
-      return res;
-    } catch (err) {
-      return (await caches.match(req)) || Response.error();   // offline → cached shell
-    }
-  })());
+  e.respondWith(serveSWR(SHELL_C));
 });
