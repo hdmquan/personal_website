@@ -1093,7 +1093,19 @@
       reloadPlayback(true);
       return;
     }
-    sourceLoading = false; wantPlay = false; clearPlayRetry(); setPlaybackState('failed');
+    // Genuinely unavailable — but what happens next depends on whether the user can see it. In the
+    // background Chromium can refuse to select a new source at all (every candidate track errors
+    // out instantly, while the same URLs load fine once foregrounded), so auto-skip burns the
+    // queue one entry per failure — observed walking ten tracks in 700ms. While hidden, HOLD the
+    // queue position and let tryResume() reselect this same track on the next foreground instead.
+    sourceLoading = false; clearPlayRetry();
+    if (wantPlay && document.hidden) {
+      recordPlayback('background-hold');
+      interrupted = true; interruptResumeSpent = true;   // foreground tryResume() owns recovery
+      setPlaybackState('failed'); saveNowPlaying();
+      return;
+    }
+    wantPlay = false; setPlaybackState('failed');
     if (queue.length && qi < queue.length - 1) { toast('Track unavailable — skipping'); next(); }
     else toast('This track could not be played');
   });
