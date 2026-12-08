@@ -741,11 +741,11 @@
       error: audio.error?.code || 0, hidden: document.hidden, online: navigator.onLine,
       session: navigator.audioSession?.state || 'unsupported', wantPlay });
     if (playbackLog.length > 100) playbackLog.shift();
-    if (['error', 'interrupted', 'failed', 'pagehide'].includes(event)) save('playback-log', playbackLog);
+    if (['error', 'interrupted', 'failed', 'pagehide', 'interrupt-resume', 'background-hold', 'hold-retry'].includes(event)) save('playback-log', playbackLog);
   }
   document.getElementById('set-playback-report')?.addEventListener('click', () => {
     recordPlayback('report');
-    const report = { version: 'playback-recovery-1', browser: navigator.userAgent,
+    const report = { version: 'playback-recovery-2', browser: navigator.userAgent,
       standalone: window.matchMedia('(display-mode: standalone)').matches || !!navigator.standalone,
       previous: Array.isArray(previousPlaybackLog) ? previousPlaybackLog : [], events: playbackLog };
     const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' }));
@@ -771,6 +771,11 @@
      persistent interruption (a call) is never fought in a loop. */
   let interruptResumeTimer = null, interruptResumeSpent = false;
   function clearInterruptResume() { if (interruptResumeTimer) { clearTimeout(interruptResumeTimer); interruptResumeTimer = null; } }
+  // After a background hold, quietly re-attempt the same track a couple of times: the logs show
+  // Chromium's refusal of background source selection clears on its own within a minute or two,
+  // and resuming without making the user foreground the app is worth the patience.
+  let holdRetryTimer = null, holdRetries = 0;
+  function clearHoldRetry() { if (holdRetryTimer) { clearTimeout(holdRetryTimer); holdRetryTimer = null; } }
   function scheduleInterruptResume() {
     if (interruptResumeTimer || interruptResumeSpent) return;
     interruptResumeTimer = setTimeout(() => {
@@ -784,7 +789,7 @@
     }, 3000);
   }
   function pausePlayback() {
-    wantPlay = false; interrupted = false; cancelPlayAttempt(); clearInterruptResume();
+    wantPlay = false; interrupted = false; cancelPlayAttempt(); clearInterruptResume(); clearHoldRetry();
     audio.pause(); setPlaybackState('paused'); saveNowPlaying();
   }
   // Keep the same media element and URL; repair a failed resource only when needed.
@@ -863,7 +868,7 @@
     if (excludeInst && q.inst) { pruneInstFromQueue(); return; }
     const a = ALB[q.ai], t = a.tracks[q.ti];
     curDur = t.dur || 0; endHandled = false; seeking = false;
-    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume();
+    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; holdRetries = 0; lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry();
     sourceLoading = true; interrupted = false;
     wantPlay = !!autoplay;
     setPlaybackState(autoplay ? 'loading' : 'paused');
@@ -910,7 +915,7 @@
 
   function stopPlayback() {
     queue = []; qi = -1; stream = []; streamStart = 0; wantPlay = false;
-    sourceLoading = true; playGeneration++; clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); audio.pause(); audio.removeAttribute('src'); audio.load();
+    sourceLoading = true; playGeneration++; clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry(); audio.pause(); audio.removeAttribute('src'); audio.load();
     setPlaybackState('idle'); document.title = DEFAULT_TITLE; renderQueue(); save('np', null);
   }
 
@@ -1050,6 +1055,7 @@
     interrupted = false;
     sourceLoading = false; seeking = false; playFailures = 0; stallRecoveries = 0; fatalRetried = false;
     clearInterruptResume(); interruptResumeSpent = false;
+    clearHoldRetry(); holdRetries = 0;
     lastCT = audio.currentTime; lastCTAt = Date.now();
     clearPlayRetry(); clearPlayAttemptTimer(); setPlaybackState('playing');
     reassertMediaSession();
@@ -1103,6 +1109,15 @@
       recordPlayback('background-hold');
       interrupted = true; interruptResumeSpent = true;   // foreground tryResume() owns recovery
       setPlaybackState('failed'); saveNowPlaying();
+      if (holdRetries < 2) {
+        holdRetries++;
+        holdRetryTimer = setTimeout(() => {
+          holdRetryTimer = null;
+          if (!document.hidden || !wantPlay || !interrupted || !audio.error) return;
+          recordPlayback('hold-retry');
+          resumePlayback(false);   // repair path → reloadPlayback reselects the SAME track
+        }, 45000);
+      }
       return;
     }
     wantPlay = false; setPlaybackState('failed');
@@ -1614,6 +1629,7 @@
   function tryResume() {
     recordPlayback('foreground');
     interruptResumeSpent = false;   // back in the app: the next interruption deserves a fresh auto-recover
+    clearHoldRetry();              // the app is visible now — the hold-retry timer has nothing left to do
     if (wantPlay && audio.src && navigator.audioSession?.state !== 'interrupted' &&
         (audio.paused || interrupted)) resumePlayback(false);
   }
