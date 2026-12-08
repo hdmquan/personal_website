@@ -505,20 +505,28 @@ permalink: /yura/
       setTimeout(anchorQueue, 430);                           // after the row-morph settles
     };
     window.__npExitQueue = function(){ if (playerView) playerView.classList.remove('q-up'); };
-    grip && grip.addEventListener('click', window.__npEnterQueue);
-    hero && hero.addEventListener('click', function(){ qUp() ? window.__npExitQueue() : window.__npEnterQueue(); });
+    // the click that trails a completed swipe is not a tap — ignore it (see the swipe block below)
+    grip && grip.addEventListener('click', function(){ if (!swipedRecently()) window.__npEnterQueue(); });
+    hero && hero.addEventListener('click', function(){ if (swipedRecently()) return; qUp() ? window.__npExitQueue() : window.__npEnterQueue(); });
 
     /* Swipe only on the grip + the player stage (cover/controls) — NEVER on the queue scroller, so
        queue scrolling stays fully native. Up opens; down (on the banner) closes.
        Pointer events, not touch events: Chrome/Android fires pointercancel (and never pointerup)
        once it claims a drag for scrolling, which silently ate swipes. The stage's `touch-action:
        pan-x` (yura.css) stops the claim from happening at all; the cancel path is cleanup only —
-       a cancelled gesture has no trustworthy coordinates, so it aborts rather than guesses. */
-    var stage = document.getElementById('np-stage'), y0 = null, tracking = false;
+       a cancelled gesture has no trustworthy coordinates, so it aborts rather than guesses.
+       CRITICAL: Chrome also fires a `click` after a touch drag that ends on the same element —
+       iOS Safari suppresses it on movement, Android does not. The cover's click handler is a
+       toggle, so without the guard below an up-swipe entered the queue and the trailing click
+       immediately closed it: the swipe looked like a no-op. */
+    var stage = document.getElementById('np-stage'), y0 = null, tracking = false, swipeAt = 0;
+    function swipedRecently(){ return Date.now() - swipeAt < 400; }
+    window.__npSwipedRecently = swipedRecently;   // player.js guards its own stage-surface clicks with this
     function onStart(e){ if (e.pointerType === 'mouse') return; y0 = e.clientY; tracking = true; }
     function onEnd(e){
       if (!tracking || y0 == null) { tracking = false; return; }
       var dy = (e.clientY - y0); tracking = false; y0 = null;
+      if (Math.abs(dy) > 15) swipeAt = Date.now();          // deliberate drag → the trailing click is not a tap
       if (dy < -40 && !qUp()) window.__npEnterQueue();
       else if (dy > 50 && qUp()) window.__npExitQueue();
     }

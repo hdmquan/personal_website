@@ -1527,7 +1527,8 @@
   npCover.addEventListener('click', () => openQueue(true));
   $('.np-main')?.addEventListener('click', () => openQueue(true));
   // "Jump to this album" moves onto the screen's album line, preserving the old behaviour.
-  $('#np-hero-sub')?.addEventListener('click', () => { closeQueue(true); jumpToCurrent(); });
+  // the click that trails a completed swipe (Android Chrome fires one) is not a tap
+  $('#np-hero-sub')?.addEventListener('click', () => { if (window.__npSwipedRecently && window.__npSwipedRecently()) return; closeQueue(true); jumpToCurrent(); });
 
   /* ── Toast ─────────────────────────────────────── */
   let toastT;
