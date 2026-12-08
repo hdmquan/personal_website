@@ -590,9 +590,37 @@ permalink: /yura/
       dbgShow('CANCELED mid-gesture — browser/OS took it');
       gRec('cancel', e);
     }, true);
-    // raw touch events alongside pointer events: if the two streams ever disagree, this shows it
+    // raw touch stream + the decisive probes for the shelf-scroll mystery: per gesture, did the
+    // page actually scroll (Δ scrollY) and did a native dragstart fire? One cover-swipe + one
+    // control swipe in a report settles which layer eats the gesture.
+    var gTouchStartScroll = 0, gMoves = 0, gDragged = false, gActive = false, gLastScroll = -1;
+    document.addEventListener('dragstart', function(e){
+      gDragged = true;
+      dbgShow('DRAGSTART on ' + dbgName(e.target) + ' — native drag began');
+      gRec('dragstart', e, { note: 'native drag began' });
+    }, true);
+    window.addEventListener('scroll', function(){
+      if (!gActive) return;
+      if (Math.abs(window.scrollY - gLastScroll) > 2 || gLastScroll < 0) {
+        gLastScroll = window.scrollY;
+        gRec('scroll', null, { note: 'scrollY=' + Math.round(window.scrollY) });
+      }
+    }, true);
+    document.addEventListener('touchmove', function(e){
+      if (gMoves < 6) { gMoves++; gRec('touchmove', e, { defaultPrevented: e.defaultPrevented }); }
+    }, true);
     ['touchstart', 'touchend', 'touchcancel'].forEach(function(ev){
-      document.addEventListener(ev, function(e){ gRec('touch', e, { touches: e.touches ? e.touches.length : 0 }); }, true);
+      document.addEventListener(ev, function(e){
+        var extra = { touches: e.touches ? e.touches.length : 0 };
+        if (ev === 'touchstart') { gActive = true; gMoves = 0; gDragged = false; gTouchStartScroll = window.scrollY; gLastScroll = -1; }
+        if (ev === 'touchend' || ev === 'touchcancel') {
+          extra.scrollDelta = Math.round(window.scrollY - gTouchStartScroll);
+          extra.drag = gDragged;
+          gActive = false;
+          dbgShow((ev === 'touchend' ? 'gesture end' : 'gesture CANCEL') + ' → Δscroll=' + extra.scrollDelta + (gDragged ? ' · DRAG took it' : ''));
+        }
+        gRec('touch', e, extra);
+      }, true);
     });
     // export — the "same report thing, now for gestures": Settings → Download gesture report
     var gBtn = document.getElementById('set-gesture-report');
