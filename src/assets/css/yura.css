@@ -619,6 +619,10 @@ body.np-open #home-btn, body.np-open #top-btn, body.np-open #np-bar { display: n
      content and that gap collapses, sliding the controls up to sit right under the full-width cover. */
   .np-stage { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
     padding: calc(env(safe-area-inset-top) + 3.4rem) 0 calc(.6rem + env(safe-area-inset-bottom));
+    /* vertical drags here belong to the JS swipe handler (queue up/down), never to scrolling —
+       without this, Chrome/Android claims the gesture for a pan and fires pointercancel, which
+       was why swipes only registered sometimes. */
+    touch-action: pan-x;
     transition: padding .42s cubic-bezier(.2,.8,.2,1); }
   .q-up .np-stage { padding-top: calc(env(safe-area-inset-top) + 3.4rem); padding-bottom: 0; overflow-y: auto; overscroll-behavior: none; }
   .np-hero { flex: none; padding: 1.15rem 1.15rem 0; }

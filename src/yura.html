@@ -508,21 +508,25 @@ permalink: /yura/
     grip && grip.addEventListener('click', window.__npEnterQueue);
     hero && hero.addEventListener('click', function(){ qUp() ? window.__npExitQueue() : window.__npEnterQueue(); });
 
-    /* vertical swipe: up anywhere on the stage opens the queue; down (when the queue is scrolled to
-       the top) closes it. Tracks a single touch and only acts past a small threshold. */
     /* Swipe only on the grip + the player stage (cover/controls) — NEVER on the queue scroller, so
-       queue scrolling stays fully native. Up opens; down (on the banner) closes. */
+       queue scrolling stays fully native. Up opens; down (on the banner) closes.
+       Pointer events, not touch events: Chrome/Android fires pointercancel (and never pointerup)
+       once it claims a drag for scrolling, which silently ate swipes. The stage's `touch-action:
+       pan-x` (yura.css) stops the claim from happening at all; the cancel path is cleanup only —
+       a cancelled gesture has no trustworthy coordinates, so it aborts rather than guesses. */
     var stage = document.getElementById('np-stage'), y0 = null, tracking = false;
-    function onStart(e){ if (e.touches.length !== 1) return; y0 = e.touches[0].clientY; tracking = true; }
+    function onStart(e){ if (e.pointerType === 'mouse') return; y0 = e.clientY; tracking = true; }
     function onEnd(e){
       if (!tracking || y0 == null) { tracking = false; return; }
-      var dy = (e.changedTouches[0].clientY - y0); tracking = false; y0 = null;
+      var dy = (e.clientY - y0); tracking = false; y0 = null;
       if (dy < -40 && !qUp()) window.__npEnterQueue();
       else if (dy > 50 && qUp()) window.__npExitQueue();
     }
+    function onAbort(){ tracking = false; y0 = null; }
     [grip, stage].forEach(function(el){ if (!el) return;
-      el.addEventListener('touchstart', onStart, { passive: true });
-      el.addEventListener('touchend', onEnd, { passive: true });
+      el.addEventListener('pointerdown', onStart, { passive: true });
+      el.addEventListener('pointerup', onEnd, { passive: true });
+      el.addEventListener('pointercancel', onAbort, { passive: true });
     });
   })();
 </script>
