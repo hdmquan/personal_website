@@ -745,9 +745,31 @@
       generation: playGeneration, position: Math.round(audio.currentTime || 0),
       paused: audio.paused, ended: audio.ended, ready: audio.readyState, network: audio.networkState,
       error: audio.error?.code || 0, hidden: document.hidden, online: navigator.onLine,
-      session: navigator.audioSession?.state || 'unsupported', wantPlay });
+      session: navigator.audioSession?.state || 'unsupported', offline: offlineOK, wantPlay });
     if (playbackLog.length > 100) playbackLog.shift();
     if (['error', 'interrupted', 'failed', 'pagehide', 'interrupt-resume', 'background-hold', 'hold-retry'].includes(event)) save('playback-log', playbackLog);
+  }
+  /* Hidden maintainer escape hatch — tap the build stamp in Settings five times quickly to
+     download the internal playback log. No visible UI; regular users never find it. */
+  {
+    const ver = document.getElementById('set-ver');
+    let taps = 0, tapT = 0;
+    ver?.addEventListener('click', () => {
+      const now = Date.now();
+      taps = (now - tapT < 1200) ? taps + 1 : 1;
+      tapT = now;
+      if (taps < 5) return;
+      taps = 0;
+      recordPlayback('report');
+      const report = { version: 'playback-recovery-3', browser: navigator.userAgent,
+        standalone: window.matchMedia('(display-mode: standalone)').matches || !!navigator.standalone,
+        events: playbackLog };
+      const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' }));
+      const link = document.createElement('a'); link.href = url; link.download = 'playback-report.json';
+      document.body.appendChild(link); link.click(); link.remove();
+      toast('Playback report prepared');
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+    });
   }
   window.addEventListener('pagehide', () => { recordPlayback('pagehide'); saveNowPlaying(); });
   function cancelPlayAttempt() {
@@ -785,6 +807,7 @@
     };
     trySend(queue[qi + 1]);
     trySend(queue[qi + 2]);
+    recordPlayback('prefetch ' + (qi + 1) + ',' + (qi + 2));
   }
   // After a background hold, quietly re-attempt the same track a couple of times: the logs show
   // Chromium's refusal of background source selection clears on its own within a minute or two,
