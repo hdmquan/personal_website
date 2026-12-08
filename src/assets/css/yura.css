@@ -52,6 +52,12 @@ body { font-family: var(--mono); font-weight: 400; }
 #shelf[hidden], #album-view[hidden], .shelf-controls[hidden] { display: none !important; }
 
 html, body { overscroll-behavior: none; touch-action: pan-x pan-y; -webkit-text-size-adjust: 100%; }
+
+/* Android/Chrome: an <img> is a native drag-and-drop source by default, so a page scroll that
+   begins on cover art was reinterpreted as an image drag — pointercancel within ~50ms and the
+   page never moved (confirmed by device gesture logs). Every image in this app is pure UI and
+   never a drag source; iOS has no touch image-drag, which is why iPhones always scrolled. */
+img { -webkit-user-drag: none; -webkit-touch-callout: none; }
 /* Keep nested lists scrollable without rubber-banding or chaining into the page. */
 @media (pointer: coarse) {
   #queue-panel *, #yura-page * { overscroll-behavior: none; }

@@ -479,7 +479,7 @@
       const eager = pos < 8;
       return `<button class="alb-card" data-ai="${i}">
         <div class="alb-cover sk">
-          <img src="${esc(a.cover_url)}" alt="" loading="${eager ? 'eager' : 'lazy'}" fetchpriority="${pos < 4 ? 'high' : 'auto'}" decoding="async" width="300" height="300"
+          <img src="${esc(a.cover_url)}" alt="" draggable="false" loading="${eager ? 'eager' : 'lazy'}" fetchpriority="${pos < 4 ? 'high' : 'auto'}" decoding="async" width="300" height="300"
                onload="this.classList.add('loaded')" onerror="this.style.visibility='hidden'"/>
           <span class="alb-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
         </div>
