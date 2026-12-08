@@ -1854,7 +1854,11 @@
       if (card && card.dataset.ai != null && !card.classList.contains('skel')) return { kind: 'album', ai: +card.dataset.ai };
       const qi2 = el.closest('#queue-list .q-item, #q-history .q-item');
       if (qi2 && qi2.dataset.i != null && queue[+qi2.dataset.i]) { const q = queue[+qi2.dataset.i]; return { kind: 'track', ai: q.ai, ti: q.ti }; }
-      if (el.closest('#q-now, #np-hero, #np-view-player .np-nowinfo, #np-bar')) { const q = queue[qi]; if (q) return { kind: 'track', ai: q.ai, ti: q.ti }; }
+      // #np-hero is deliberately NOT here: the big cover is a swipe surface first (queue up/down),
+      // and arming the 450ms long-press there let a slow swipe pop the menu mid-gesture and eat
+      // the drag. The same track menu stays available on the title row (.np-nowinfo) and the
+      // mini-player bar.
+      if (el.closest('#q-now, #np-view-player .np-nowinfo, #np-bar')) { const q = queue[qi]; if (q) return { kind: 'track', ai: q.ai, ti: q.ti }; }
       if (view === 'album' && openAlbum >= 0 && el.closest('#album-view')) return { kind: 'album', ai: openAlbum, inAlbumView: true };
       return null;
     }
