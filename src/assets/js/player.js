@@ -725,6 +725,7 @@
   let curDur = 0;          // catalog duration of the current track (authoritative when audio.duration is flaky)
   let endHandled = false;  // a track advances exactly once (native 'ended' OR our fallback)
   let playAttempt = null, playAttemptTimer = null, playRetry = null, playFailures = 0, playGeneration = 0, stallRecoveries = 0;
+  let fatalRetried = false;  // one same-track repair is allowed before a fatal error skips the track
   let sourceLoading = false;    // suppress terminal events emitted by the source being replaced
   let playbackState = 'idle'; // idle | loading | buffering | playing | paused | interrupted | blocked | failed
   let interrupted = false;
@@ -760,9 +761,30 @@
   function markInterrupted() {
     if (!wantPlay || audio.ended || sourceLoading) return;
     interrupted = true; cancelPlayAttempt(); setPlaybackState('interrupted'); saveNowPlaying();
+    scheduleInterruptResume();
+  }
+  /* Chrome/Android exposes no audio-focus API (navigator.audioSession is Safari-only), so a
+     lost-focus pause — notification beep, assistant, Bluetooth hiccup — used to latch until the
+     app was foregrounded. Recover at most once per interruption streak, after a delay long enough
+     not to fight a deliberately busy channel (an active call, another media app in use): the
+     attempt is "spent" until playback actually recovers or the user returns to the app, so a
+     persistent interruption (a call) is never fought in a loop. */
+  let interruptResumeTimer = null, interruptResumeSpent = false;
+  function clearInterruptResume() { if (interruptResumeTimer) { clearTimeout(interruptResumeTimer); interruptResumeTimer = null; } }
+  function scheduleInterruptResume() {
+    if (interruptResumeTimer || interruptResumeSpent) return;
+    interruptResumeTimer = setTimeout(() => {
+      interruptResumeTimer = null;
+      if (!interrupted || !wantPlay || audio.ended || audio.error || sourceLoading || !audio.src) return;
+      if (navigator.audioSession && navigator.audioSession.state === 'interrupted') return;   // Safari's session path owns that case
+      recordPlayback('interrupt-resume');
+      interruptResumeSpent = true;
+      interrupted = false;
+      resumePlayback(false);
+    }, 3000);
   }
   function pausePlayback() {
-    wantPlay = false; interrupted = false; cancelPlayAttempt();
+    wantPlay = false; interrupted = false; cancelPlayAttempt(); clearInterruptResume();
     audio.pause(); setPlaybackState('paused'); saveNowPlaying();
   }
   // Keep the same media element and URL; repair a failed resource only when needed.
@@ -841,7 +863,7 @@
     if (excludeInst && q.inst) { pruneInstFromQueue(); return; }
     const a = ALB[q.ai], t = a.tracks[q.ti];
     curDur = t.dur || 0; endHandled = false; seeking = false;
-    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer();
+    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume();
     sourceLoading = true; interrupted = false;
     wantPlay = !!autoplay;
     setPlaybackState(autoplay ? 'loading' : 'paused');
@@ -888,7 +910,7 @@
 
   function stopPlayback() {
     queue = []; qi = -1; stream = []; streamStart = 0; wantPlay = false;
-    sourceLoading = true; playGeneration++; clearPlayRetry(); clearPlayAttemptTimer(); audio.pause(); audio.removeAttribute('src'); audio.load();
+    sourceLoading = true; playGeneration++; clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); audio.pause(); audio.removeAttribute('src'); audio.load();
     setPlaybackState('idle'); document.title = DEFAULT_TITLE; renderQueue(); save('np', null);
   }
 
@@ -1026,7 +1048,8 @@
   audio.addEventListener('playing', () => {
     if (!wantPlay) { audio.pause(); return; }
     interrupted = false;
-    sourceLoading = false; seeking = false; playFailures = 0; stallRecoveries = 0;
+    sourceLoading = false; seeking = false; playFailures = 0; stallRecoveries = 0; fatalRetried = false;
+    clearInterruptResume(); interruptResumeSpent = false;
     lastCT = audio.currentTime; lastCTAt = Date.now();
     clearPlayRetry(); clearPlayAttemptTimer(); setPlaybackState('playing');
     reassertMediaSession();
@@ -1061,6 +1084,15 @@
     const code = audio.error && audio.error.code;
     if (code === 1) return; // MEDIA_ERR_ABORTED is normal during a source replacement
     if (code === 2) { if (wantPlay) setPlaybackState('buffering'); return; } // retry network failures, not the next song
+    // Chromium on a mobile network often surfaces a transient failure as decode (3) or
+    // src-not-supported (4). Re-select the same source once — reloadPlayback preserves the
+    // position — before declaring the track broken and jumping to an unrelated queue entry.
+    if (wantPlay && !fatalRetried && !sourceLoading) {
+      fatalRetried = true;
+      recordPlayback('fatal-retry');
+      reloadPlayback(true);
+      return;
+    }
     sourceLoading = false; wantPlay = false; clearPlayRetry(); setPlaybackState('failed');
     if (queue.length && qi < queue.length - 1) { toast('Track unavailable — skipping'); next(); }
     else toast('This track could not be played');
@@ -1569,6 +1601,7 @@
   // the interruption has ended. Never spend retry budgets fighting another app in the background.
   function tryResume() {
     recordPlayback('foreground');
+    interruptResumeSpent = false;   // back in the app: the next interruption deserves a fresh auto-recover
     if (wantPlay && audio.src && navigator.audioSession?.state !== 'interrupted' &&
         (audio.paused || interrupted)) resumePlayback(false);
   }
@@ -1590,7 +1623,16 @@
     const s = eligibleStream();
     let idx = s.findIndex(x => x.ai === ai && x.ti === ti);
     if (idx < 0 && track && !(excludeInst && track.inst)) { let ins = s.findIndex(y => y.ai === ai); if (ins < 0) ins = 0; s.splice(ins, 0, track); idx = ins; }
-    shuffle = false; syncShuffleBtn();
+    // Preserve the restored shuffle flag. Forcing it off here let a page reload on Android
+    // (applyRoute → cueTrack) flatten a shuffled session back into catalogue order. With shuffle
+    // on, shuffle the remaining stream and pin the cued track first — the same shape as an album
+    // shuffle, so the cued track starts immediately while "what plays next" stays shuffled.
+    if (shuffle) {
+      const cur = idx >= 0 ? s.splice(idx, 1)[0] : null;
+      shuf(s);
+      if (cur) { s.unshift(cur); idx = 0; }
+    }
+    syncShuffleBtn();
     setWindow(s, idx < 0 ? 0 : idx);
     loadCurrent(false);
   }
