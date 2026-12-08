@@ -284,6 +284,7 @@
 
   /* ── Boot ──────────────────────────────────────── */
   renderSkeleton();
+  try { localStorage.removeItem(LS + ':gesture-log'); } catch (e) {}   // leftover from the (removed) gesture diagnostics
   // Visible build id (stamped at deploy) — lets anyone confirm the running deploy in Settings.
   { const verEl = document.getElementById('set-ver'); if (verEl) verEl.textContent = 'build ' + (/^\d+$/.test(APP_BUILD) ? APP_BUILD.slice(-5) : 'dev'); }
   // CMS-managed album notes (optional) → shown on the album page in place of the track count
