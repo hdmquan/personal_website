@@ -58,6 +58,14 @@ html, body { overscroll-behavior: none; touch-action: pan-x pan-y; -webkit-text-
    page never moved (confirmed by device gesture logs). Every image in this app is pure UI and
    never a drag source; iOS has no touch image-drag, which is why iPhones always scrolled. */
 img { -webkit-user-drag: none; -webkit-touch-callout: none; }
+
+/* Device gesture logs (Android 10 / Chrome 158, foldable): drags landing on the card itself
+   scroll normally; drags landing on the cover <img> were cancelled ~70ms in with ZERO scroll,
+   zero dragstart, and nothing in-page preventing default — an image-specific compositor path
+   that no CSS/attribute suppression defeated. Route around it: cover images never need to be
+   the hit target at all (the card button owns every click/hover), so make them transparent to
+   hit-testing — the touch then lands on the card, which the same logs prove scrolls fine. */
+#yura-page img, #queue-panel img, #np-bar img { pointer-events: none; }
 /* Keep nested lists scrollable without rubber-banding or chaining into the page. */
 @media (pointer: coarse) {
   #queue-panel *, #yura-page * { overscroll-behavior: none; }
