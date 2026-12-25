@@ -22,6 +22,11 @@
     Cache-Control = "no-cache"
     Service-Worker-Allowed = "/timer/"
 
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
 [[plugins]]
   # Installs the Lighthouse Build Plugin for all deploy contexts
   package = "@netlify/plugin-lighthouse"

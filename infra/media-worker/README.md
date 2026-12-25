@@ -31,12 +31,14 @@ window.__ARTIST__ = { name: "葉月ゆら", mediaArtist: "葉月ゆら", catalog
   media: "https://hatsuki-yura-media.<your-subdomain>.workers.dev" };
 ```
 
-On the next deploy the player routes audio through the Worker, the CORS probe passes, and the
-Download / auto-cache UI switches on automatically. Leave `media` empty (or omit it) to keep audio
-streaming straight from R2 with offline disabled — nothing else changes.
+On the next deploy the CORS probe passes and the per-album "Download for offline" UI switches on
+automatically. Live `<audio>` streaming always plays direct R2 URLs (native, no CORS, no service-worker
+proxying) — the Worker is only used by `fetch()` when downloading albums for offline saving. Leave
+`media` empty (or omit it) to disable offline downloads; streaming still plays straight from R2.
 
 ## Notes
-- Worker free tier is 100k requests/day; offline caching means repeat plays are served from the
-  device, not the Worker. If it ever needs more, Workers Paid is $5/mo for 10M requests.
+- Worker free tier is 100k requests/day. Live streaming hits R2 directly and never touches the Worker;
+  only explicit album downloads (and one 2-byte probe per session) use it, and saved playback is served
+  from Cache Storage on the device. If it ever needs more, Workers Paid is $5/mo for 10M requests.
 - Responses are `Cache-Control: immutable`, so browsers/edge cache aggressively.
 - The Worker only reads (`GET`/`HEAD`); it never writes to the bucket.

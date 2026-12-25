@@ -350,9 +350,6 @@ permalink: /yura/
   <label class="set-row"><span>Dark mode</span>
     <input type="checkbox" id="set-dark" aria-label="Dark mode" /><span class="sw" aria-hidden="true"></span>
   </label>
-  <label class="set-row"><span>Download offline when I play</span>
-    <input type="checkbox" id="set-autocache" aria-label="Download offline when I play" /><span class="sw" aria-hidden="true"></span>
-  </label>
   <p class="set-note" id="set-offline-note" hidden>Offline saving isn't set up yet.</p>
   <button type="button" class="set-install" id="set-install" hidden>
     <span>Install app</span>
@@ -393,7 +390,7 @@ permalink: /yura/
 <div id="kb-hint"><kbd>space</kbd> play <kbd>←→</kbd> seek <kbd>N/P</kbd> track <kbd>/</kbd> search <kbd>esc</kbd> back</div>
 
 <!-- `media`: Cloudflare Worker origin that fronts R2 with CORS + range (see infra/media-worker/README.md).
-     Set it to the deployed worker URL to switch on offline playback; leave "" to stream straight from R2. -->
+     Live streaming always plays direct R2 URLs; `media` enables downloading albums for offline playback. -->
 <script>window.__ARTIST__ = { name: "葉月ゆら", mediaArtist: "葉月ゆら", catalog: "/assets/catalogs/yura.json", media: "https://hatsuki-yura-media.yura-hatsuki.workers.dev" };</script>
 <script>
   /* Mobile-only: collapse the sort tabs into a "Sort" dropdown.

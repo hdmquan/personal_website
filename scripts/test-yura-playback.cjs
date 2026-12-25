@@ -14,6 +14,7 @@ const context = {
   playbackState: 'playing',
   sleepEndOfTrack: false, loopMode: 0, queue: [1, 2], qi: 0,
   markInterrupted() { state = 'interrupted'; }, recordPlayback() {},
+  navigator: { onLine: true }, recoverViaLocalCache() { return false; },
   clearPlayRetry() {}, saveNowPlaying() {}, syncQFoot() {},
   setPlaybackState: value => { state = value; }, next: () => { advances++; }, toast() {},
 };

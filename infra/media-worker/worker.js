@@ -3,7 +3,8 @@
    The Netlify site can't read R2 bytes for offline caching because the public r2.dev URL sends no
    CORS headers. This Worker (deployed on the same Cloudflare account as the bucket, so R2 egress
    stays free) reads objects straight from the R2 binding and returns them WITH CORS + byte-range
-   support, which is exactly what the player's offline download / auto-cache needs.
+   support, which is what the player's explicit offline downloads need. Live <audio> streaming still
+   plays straight from R2 (native no-cors media stack); this Worker only serves CORS download fetches.
 
    The audio is public, so Access-Control-Allow-Origin: * is fine and keeps origin config zero-touch.
    Deploy: see README.md. After deploying, put the worker URL in src/yura.html (__ARTIST__.media). */

@@ -20,12 +20,9 @@
   // is blocked). Audio/cover URLs inside still point at R2 and load as media.
   const CATALOG = ART.catalog;
   // Optional media proxy: a Cloudflare Worker that fronts R2 with CORS + byte-range (see
-  // infra/media-worker). When ART.media is set, audio is routed through it — which is what makes the
-  // bytes readable for offline download / auto-cache. Empty → audio streams straight from R2 and the
-  // offline UI stays disabled. mediaURL() rewrites only the host, keeping the object path intact.
+  // infra/media-worker). Used ONLY for fetch() downloads/probes that save tracks into AUDIO_SAVED.
+  // Live <audio> streaming always uses the direct R2 URL without crossOrigin (native media stack).
   const MEDIA = (ART.media || '').replace(/\/+$/, '');
-  // Route R2 (cross-origin) audio through the media proxy; leave same-origin files (e.g. a track
-  // hosted in /assets) untouched so they play directly.
   const mediaURL = u => { if (!MEDIA || !u) return u; try { const p = new URL(u, location.href); return p.origin === location.origin ? u : MEDIA + p.pathname; } catch (e) { return u; } };
 
   /* ── State ─────────────────────────────────────── */
@@ -72,7 +69,7 @@
   /* ── Persistence ───────────────────────────────── */
   const save = (k, v) => { try { localStorage.setItem(LS + ':' + k, JSON.stringify(v)); } catch (e) {} };
   const load = (k) => { try { return JSON.parse(localStorage.getItem(LS + ':' + k)); } catch (e) { return null; } };
-  function saveSettings() { save('settings', { vol: Math.round(audio.volume * 100), muted: audio.muted, shuffle, loopMode, excludeInst, autoCache }); }
+  function saveSettings() { save('settings', { vol: Math.round(audio.volume * 100), muted: audio.muted, shuffle, loopMode, excludeInst }); }
   let npSaveT = 0;
   const persistedTrack = x => {
     const a = ALB[x.ai], t = a && a.tracks[x.ti];
@@ -121,38 +118,189 @@
   }
 
   /* ── Offline / downloads ───────────────────────────────────────────────────────
-     Audio can be saved for offline playback in two Cache-Storage buckets that the service worker
-     serves back with byte-range support: SAVED (explicit per-album downloads — kept until removed)
-     and AUTO (opportunistic cache-on-play, LRU-capped in the SW). We only WRITE to SAVED here and
-     read state; the SW owns AUTO. All of this needs the R2 media to send CORS headers so the bytes
-     are readable — probed once at boot; until it's available the download UI stays disabled and
-     playback just streams as before (no behaviour change). */
+     Explicit per-album downloads live in AUDIO_SAVED (keyed by Worker URL so CORS fetch can write
+     them). Legacy builds also cached played/prefetched tracks in AUDIO_AUTO. We read BOTH and play
+     any cached track via a local blob: URL — which uses the native media stack directly on the
+     cached bytes (no network, no CORS, no service-worker interception). */
   const AUDIO_SAVED = 'fa-audio-saved-v1';
   const AUDIO_AUTO  = 'fa-audio-auto-v1';
   const DL_CONC = 2;                 // throttle: at most N parallel track fetches, to protect R2
   let offlineOK = null;              // null = probing, true/false after probe resolves
-  let autoCache = false;             // "Download offline when I play" setting
   const dlState = {};                // ai → { total, done, active, abort }
   const openC = n => caches.open(n);
-  // Audio cache keys are the exact URLs the <audio> element fetches — i.e. the proxied media URLs —
-  // so the SW's cache lookups match what the page stores.
   const albumUrls = ai => (ALB[ai]?.tracks || []).filter(t => t.url).map(t => mediaURL(t.url));
 
+  // ── Local cache playback (blob: URLs) ──
+  // Android's native MediaPlayer can fetch https:// media outside Chromium's network stack (bypassing
+  // Service Workers entirely), so offline playback resolves bytes in the page and hands <audio> a
+  // blob: URL. blob: URLs are local, seekable, same-origin, and never touch network or CORS.
+  const AUDIO_CACHE_NAMES = [AUDIO_SAVED, AUDIO_AUTO];   // lookup priority: explicit downloads first
+  const AUDIO_EXT_RE = /\.(mp3|m4a|aac|ogg|opus|flac|wav)$/i;
+  const trackPath = u => { try { return new URL(u).pathname; } catch (e) { return String(u || ''); } };
+  let cachedPathMap = new Map(), audioCacheIndexReady = false, audioCacheIndexP = null;
+  let currentBlobUrl = null, srcToken = 0, cacheFallbackDone = false;
+
+  function refreshAudioCacheIndex(force) {
+    if (audioCacheIndexP && !force) return audioCacheIndexP;
+    audioCacheIndexP = (async () => {
+      const map = new Map();
+      try {
+        if ('caches' in window) {
+          for (const name of AUDIO_CACHE_NAMES) {
+            const c = await openC(name);
+            for (const req of await c.keys()) {
+              try {
+                const p = new URL(req.url).pathname;
+                if (AUDIO_EXT_RE.test(p) && !map.has(p)) map.set(p, { cache: name, key: req.url });
+              } catch (e) {}
+            }
+          }
+        }
+      } catch (e) {}
+      cachedPathMap = map;
+      audioCacheIndexReady = true;
+      audioCacheIndexP = null;
+      return map;
+    })();
+    return audioCacheIndexP;
+  }
+
+  async function findCachedAudio(u) {
+    const p = trackPath(u);
+    if (!p || !('caches' in window)) return null;
+    const known = cachedPathMap.get(p);
+    if (known) {
+      try {
+        const res = await (await openC(known.cache)).match(known.key, { ignoreVary: true });
+        if (res) return res;
+      } catch (e) {}
+    }
+    // Index stale or not built yet → scan both buckets directly by pathname (covers Worker/R2 URL keys).
+    for (const name of AUDIO_CACHE_NAMES) {
+      try {
+        const c = await openC(name);
+        for (const req of await c.keys()) {
+          if (trackPath(req.url) !== p) continue;
+          const res = await c.match(req, { ignoreVary: true });
+          if (res) {
+            cachedPathMap.set(p, { cache: name, key: req.url });
+            audioCacheIndexReady = true;
+            return res;
+          }
+        }
+      } catch (e) {}
+    }
+    return null;
+  }
+
+  async function loadCachedBlobUrl(u) {
+    const res = await findCachedAudio(u);
+    if (!res) return null;
+    try { return URL.createObjectURL(await res.blob()); } catch (e) { return null; }
+  }
+
+  function revokeBlobLater(u) { if (u) setTimeout(() => { try { URL.revokeObjectURL(u); } catch (e) {} }, 5000); }
+  function setAudioSrc(u) {
+    const prev = currentBlobUrl;
+    if (u) audio.src = u; else audio.removeAttribute('src');
+    currentBlobUrl = u && u.indexOf('blob:') === 0 ? u : null;
+    if (prev && prev !== currentBlobUrl) revokeBlobLater(prev);
+  }
+  function isBlobSrc() { return !!currentBlobUrl && audio.src === currentBlobUrl; }
+  function shouldUseLocalCopy(q) {
+    const t = q && ALB[q.ai] && ALB[q.ai].tracks[q.ti];
+    if (!t) return false;
+    return navigator.onLine === false || (audioCacheIndexReady && cachedPathMap.has(trackPath(t.url)));
+  }
+  function applyDirectSource(t, autoplay) {
+    srcToken++;   // invalidate any in-flight cache resolution
+    setAudioSrc(t.url);
+    sourceLoading = true;
+    audio.load();
+    if (autoplay) requestPlayback();
+  }
+  function applyBlobPlayback(url, pos, autoplay, explicit) {
+    cancelPlayAttempt();
+    pendingSeek = (pos && pos >= 1) ? pos : null;
+    setAudioSrc(url);
+    sourceLoading = true; interrupted = false; fatalRetried = false; stallRecoveries = 0;
+    lastCT = pos || 0; lastCTAt = Date.now();
+    wantPlay = !!autoplay;
+    setPlaybackState(wantPlay ? 'loading' : 'paused');
+    audio.load();
+    if (wantPlay) requestPlayback(explicit);
+  }
+  function offlineUnavailable(msg) {
+    sourceLoading = false; wantPlay = false; interrupted = false;
+    setPlaybackState('paused'); saveNowPlaying();
+    toast(msg || 'Track not downloaded — unavailable offline');
+  }
+  function playCachedTrack(q, pos, autoplay, explicit, allowDirect) {
+    const t = q && ALB[q.ai] && ALB[q.ai].tracks[q.ti];
+    if (!t) return false;
+    const token = ++srcToken;
+    sourceLoading = true;
+    audio.pause();
+    setPlaybackState(autoplay && wantPlay ? 'loading' : 'paused');
+    loadCachedBlobUrl(t.url).then(url => {
+      if (token !== srcToken) { revokeBlobLater(url); return; }
+      const shouldPlay = !!autoplay && wantPlay;
+      if (url) {
+        cacheFallbackDone = true;
+        applyBlobPlayback(url, pos, shouldPlay, explicit);
+      } else if (allowDirect && navigator.onLine !== false) {
+        applyDirectSource(t, shouldPlay);
+      } else {
+        offlineUnavailable();
+      }
+    }).catch(() => {
+      if (token !== srcToken) return;
+      const shouldPlay = !!autoplay && wantPlay;
+      if (allowDirect && navigator.onLine !== false) applyDirectSource(t, shouldPlay);
+      else offlineUnavailable();
+    });
+    return true;
+  }
+  // Returns true when it takes full ownership of recovery (offline); online kicks a non-blocking
+  // cache lookup and lets normal error/buffering handling continue unless a local copy is found.
+  function recoverViaLocalCache() {
+    if (cacheFallbackDone) return false;
+    const q = queue[qi]; if (!q) return false;
+    const pos = (pendingSeek != null ? pendingSeek : audio.currentTime) || 0;
+    if (navigator.onLine === false) {
+      cacheFallbackDone = true;
+      playCachedTrack(q, pos, true, false, false);
+      return true;
+    }
+    const t = ALB[q.ai] && ALB[q.ai].tracks[q.ti];
+    if (!t) return false;
+    cacheFallbackDone = true;
+    const token = srcToken;
+    loadCachedBlobUrl(t.url).then(url => {
+      if (!url) return;
+      if (token !== srcToken || !wantPlay) { revokeBlobLater(url); return; }
+      applyBlobPlayback(url, pos, true, false);
+    }).catch(() => {});
+    return false;
+  }
+  // ── End local cache playback ──
+
+  refreshAudioCacheIndex();
+
   async function probeOffline() {
+    refreshAudioCacheIndex(true);
     if (!('caches' in window) || !('serviceWorker' in navigator)) { offlineOK = false; syncOfflineUI(); return; }
     if (!MEDIA) { offlineOK = false; syncOfflineUI(); return; }   // no proxy configured → no offline
     let sample = null;
     for (const a of ALB) { const t = (a.tracks || []).find(x => x.url); if (t) { sample = mediaURL(t.url); break; } }
     if (!sample) { offlineOK = false; syncOfflineUI(); return; }
     try {
+      // fetch() has request destination '' → SW leaves this CORS probe straight on the network.
       const r = await fetch(sample, { method: 'GET', headers: { Range: 'bytes=0-1' }, mode: 'cors', cache: 'no-store' });
       offlineOK = !!(r && (r.ok || r.status === 206));
     } catch (e) { offlineOK = false; }
-    if (offlineOK) { requestPersist(); if (!audio.src) audio.crossOrigin = 'anonymous'; }   // readable media requests → SW can cache + range-serve; persistent → no eviction
-    sendAutoCache(); syncOfflineUI(); syncTopBtn();
-  }
-  function sendAutoCache() {
-    try { navigator.serviceWorker?.ready.then(reg => reg.active?.postMessage({ type: 'autocache', on: !!(autoCache && offlineOK) })); } catch (e) {}
+    if (offlineOK) requestPersist();   // persistent storage protects explicit downloads from eviction
+    syncOfflineUI(); syncTopBtn();
   }
   async function requestPersist() {
     try { if (navigator.storage?.persist && !(await navigator.storage.persisted())) await navigator.storage.persist(); } catch (e) {}
@@ -170,7 +318,7 @@
   async function downloadAlbum(ai) {
     if (!offlineOK || dlState[ai]?.active) return;
     const urls = albumUrls(ai);
-    const saved = await openC(AUDIO_SAVED), auto = await openC(AUDIO_AUTO);
+    const saved = await openC(AUDIO_SAVED);
     const abort = new AbortController();
     const st = dlState[ai] = { total: urls.length, done: 0, active: true, abort };
     const need = [];
@@ -185,15 +333,15 @@
         const u = need[idx++];
         let ok = false;
         try {
-          const fromAuto = await auto.match(u, { ignoreVary: true });          // dedup: reuse an auto-cached copy (no R2 hit)
-          if (fromAuto) { await saved.put(u, fromAuto.clone()); ok = true; }
-          else { const res = await fetch(u, { mode: 'cors', signal: abort.signal, cache: 'no-store' }); if (res && res.ok) { await saved.put(u, res.clone()); ok = true; } }
+          const res = await fetch(u, { mode: 'cors', signal: abort.signal, cache: 'no-store' });
+          if (res && res.ok) { await saved.put(u, res.clone()); ok = true; }
         } catch (e) { if (abort.signal.aborted) return; }   // failed track → skip, keep going
         if (ok) { st.done++; syncTopBtn(); }                 // only real saves count toward progress
       }
     };
     await Promise.all(Array.from({ length: DL_CONC }, worker));
     st.active = false;
+    refreshAudioCacheIndex(true);
     // completion reflects ACTUAL cache state, so a partial/failed run never claims "downloaded"
     const s = await albumSavedState(ai);
     const complete = s.total > 0 && s.done >= s.total;
@@ -208,6 +356,7 @@
     for (const u of albumUrls(ai)) await saved.delete(u, { ignoreVary: true });
     if (ALB[ai].cover_url) await saved.delete(ALB[ai].cover_url, { ignoreVary: true });
     markSaved(ai, false); delete dlState[ai];
+    refreshAudioCacheIndex(true);
     syncTopBtn(); updateStorageInfo();
   }
   async function updateStorageInfo() {
@@ -226,12 +375,15 @@
     Object.keys(dlState).forEach(ai => cancelDownload(+ai));
     try { await caches.delete(AUDIO_SAVED); } catch (e) {}
     save('offline', []);
+    refreshAudioCacheIndex(true);
     syncTopBtn(); updateStorageInfo();
   }
   function syncOfflineUI() {
-    const note = $('#set-offline-note'), tog = $('#set-autocache');
-    if (note) { note.hidden = offlineOK !== false; }
-    if (tog) tog.disabled = !offlineOK;
+    const note = $('#set-offline-note');
+    if (note) {
+      if (navigator.onLine === false) { note.textContent = 'Offline — saved and cached tracks still play.'; note.hidden = false; }
+      else { note.textContent = "Offline saving isn't set up yet."; note.hidden = offlineOK !== false; }
+    }
     updateStorageInfo();
   }
 
@@ -359,7 +511,6 @@
     loopMode = s.loopMode|0; syncLoopBtn();
     // shuffle flag is restored together with the saved queue below
     shuffle = !!s.shuffle; syncShuffleBtn();
-    autoCache = !!s.autoCache; const acx = $('#set-autocache'); if (acx) acx.checked = autoCache; sendAutoCache();
   }
   function restoreNowPlaying() {
     const np = load('np'); if (!np || !np.q || !np.q.length) return;
@@ -730,7 +881,7 @@
   let scrobbleMeta = null;
   let curDur = 0;          // catalog duration of the current track (authoritative when audio.duration is flaky)
   let endHandled = false;  // a track advances exactly once (native 'ended' OR our fallback)
-  let playAttempt = null, playAttemptTimer = null, playRetry = null, playFailures = 0, playGeneration = 0, stallRecoveries = 0;
+  let playAttempt = null, playAttemptTimer = null, playRetry = null, playFailures = 0, playGeneration = 0, stallRecoveries = 0, lastReloadAt = 0;
   let fatalRetried = false;  // one same-track repair is allowed before a fatal error skips the track
   let sourceLoading = false;    // suppress terminal events emitted by the source being replaced
   let playbackState = 'idle'; // idle | loading | buffering | playing | paused | interrupted | blocked | failed
@@ -788,30 +939,8 @@
      persistent interruption (a call) is never fought in a loop. */
   let interruptResumeTimer = null, interruptResumeSpent = false;
   function clearInterruptResume() { if (interruptResumeTimer) { clearTimeout(interruptResumeTimer); interruptResumeTimer = null; } }
-  /* Background boundaries: Chromium can refuse NEW network loads for a backgrounded page
-     (instant error 4, seen in the field playback logs — and it tightens release over release,
-     which is why sessions that once survived songs now die at the first boundary). Ask the
-     service worker to prefetch the next couple of tracks the moment the current one starts
-     playing: the <audio> element's boundary request is then answered from Cache Storage by the
-     worker, with no network involved at all. */
-  let prefetchKeys = Object.create(null);   // per-track-start latch; the SW no-ops cached URLs
-  function prefetchUpcoming() {
-    if (!offlineOK || !queue.length) return;
-    const trySend = q => {
-      const a = q && ALB[q.ai], t = a && a.tracks[q.ti];
-      if (!t || !t.url) return;
-      const url = mediaURL(t.url);
-      if (prefetchKeys[url]) return;
-      prefetchKeys[url] = true;
-      try { navigator.serviceWorker?.controller?.postMessage({ type: 'prefetch', url }); } catch (e) {}
-    };
-    trySend(queue[qi + 1]);
-    trySend(queue[qi + 2]);
-    recordPlayback('prefetch ' + (qi + 1) + ',' + (qi + 2));
-  }
-  // After a background hold, quietly re-attempt the same track a couple of times: the logs show
-  // Chromium's refusal of background source selection clears on its own within a minute or two,
-  // and resuming without making the user foreground the app is worth the patience.
+  // After a background hold, quietly re-attempt the same track a couple of times so a transient
+  // background source-selection failure can clear without making the user reopen the app.
   let holdRetryTimer = null, holdRetries = 0;
   function clearHoldRetry() { if (holdRetryTimer) { clearTimeout(holdRetryTimer); holdRetryTimer = null; } }
   function scheduleInterruptResume() {
@@ -832,9 +961,26 @@
   }
   // Keep the same media element and URL; repair a failed resource only when needed.
   function reloadPlayback(explicit = false) {
-    pendingSeek = pendingSeek ?? (audio.currentTime || 0);
-    cancelPlayAttempt(); sourceLoading = true; setPlaybackState('loading');
+    const pos = audio.currentTime || 0;
+    // Never pin a restart to a sub-second position (a track that barely started plays from 0 cleanly).
+    if (pendingSeek == null && pos >= 1) pendingSeek = pos;
+    cancelPlayAttempt(); sourceLoading = true; lastReloadAt = Date.now(); setPlaybackState('loading');
     recordPlayback('reload'); audio.load(); requestPlayback(explicit);
+  }
+  // Retry transient play() failures with backoff WITHOUT clearing wantPlay. In the background after
+  // repeated failures, park as interrupted so foreground tryResume() owns the next attempt.
+  function schedulePlayRetry() {
+    clearPlayRetry();
+    if (!wantPlay || navigator.onLine === false) return;
+    if (playFailures < 3) {
+      const delay = Math.min(1000 * Math.pow(2, playFailures++), 8000);
+      playRetry = setTimeout(() => { playRetry = null; requestPlayback(); }, delay);
+    } else if (document.hidden) {
+      interrupted = true; setPlaybackState('interrupted');
+    } else {
+      setPlaybackState('failed');
+      playRetry = setTimeout(() => { playRetry = null; playFailures = 0; requestPlayback(); }, 15000);
+    }
   }
   function beginScrobbleCycle() {
     if (!scrobbleMeta) return;
@@ -872,10 +1018,9 @@
     playAttemptTimer = setTimeout(() => {
       if (generation !== playGeneration || playAttempt !== attempt || !wantPlay) return;
       playAttempt = null;
-      if (!audio.paused && audio.readyState >= 3) return;
+      if (!audio.paused) return;   // playback started — a readyState-2 buffering stretch is not a hung play()
       if (navigator.onLine === false) return;
-      if (playFailures >= 3) { wantPlay = false; setPlaybackState('failed'); toast('Could not start this track'); return; }
-      playRetry = setTimeout(() => { playRetry = null; requestPlayback(); }, Math.min(1000 * Math.pow(2, playFailures++), 8000));
+      schedulePlayRetry();
     }, 12000);
     attempt.then(() => {
       if (generation !== playGeneration || playAttempt !== attempt) return;
@@ -891,14 +1036,7 @@
         toast('Playback needs a tap to continue');
         return;
       }
-      if (playFailures >= 3) {
-        wantPlay = false;
-        setPlaybackState('failed');
-        toast('Could not start this track');
-        return;
-      }
-      clearPlayRetry();
-      playRetry = setTimeout(() => { playRetry = null; requestPlayback(); }, Math.min(1000 * Math.pow(2, playFailures++), 8000));
+      schedulePlayRetry();
     }).then(() => { if (playAttempt === attempt) playAttempt = null; });
   }
   function loadCurrent(autoplay, startAt) {
@@ -906,7 +1044,7 @@
     if (excludeInst && q.inst) { pruneInstFromQueue(); return; }
     const a = ALB[q.ai], t = a.tracks[q.ti];
     curDur = t.dur || 0; endHandled = false; seeking = false;
-    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; holdRetries = 0; prefetchKeys = Object.create(null); lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry();
+    playGeneration++; playAttempt = null; playFailures = 0; stallRecoveries = 0; fatalRetried = false; interruptResumeSpent = false; holdRetries = 0; lastCT = -1; lastCTAt = Date.now(); clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry();
     sourceLoading = true; interrupted = false;
     wantPlay = !!autoplay;
     setPlaybackState(autoplay ? 'loading' : 'paused');
@@ -915,13 +1053,18 @@
     // scrobbles match how Last.fm catalogues them and pick up the right page + cover art.
     scrobbleMeta = { artist: a.artist || ART.mediaArtist || ART.name || '', track: t.title, album: a.album || a.title, duration: t.dur || 0, startedAt: 0 };
     if (window.Scrobbler && window.Scrobbler.enabled) window.Scrobbler.track(scrobbleMeta);
-    // Ask the browser to buffer the track. This is a hint, not a guarantee that the OS
-    // will keep the resource or media session alive while the page is backgrounded.
+    // Stream straight from R2 as a native no-cors media request (no crossOrigin → browser media
+    // process, no SW stream proxy). Saved offline tracks are served from Cache Storage by the SW.
     audio.preload = 'auto';
-    if (offlineOK) audio.crossOrigin = 'anonymous';
-    audio.src = mediaURL(t.url);  // via the media proxy when configured (enables offline); else direct R2
-    audio.load();                 // begin selecting the new resource before the play request
-    pendingSeek = (startAt && startAt > 0) ? startAt : null;
+    if (audio.crossOrigin) audio.removeAttribute('crossorigin');
+    cacheFallbackDone = false;
+    const initPos = (startAt && startAt > 0) ? startAt : 0;
+    if (shouldUseLocalCopy(q)) {
+      playCachedTrack(q, initPos, !!autoplay, false, navigator.onLine !== false);
+    } else {
+      applyDirectSource(t, !!autoplay);
+    }
+    pendingSeek = initPos > 0 ? initPos : null;
     npBar.classList.add('show');
     (npTitleIn || npTitle).textContent = disp(t) + (t.instrumental ? ' (inst)' : '');
     npMeta.textContent = a.title + ' · ' + a.year;
@@ -938,7 +1081,6 @@
     setPct(0); setBuf(0);
     document.title = DEFAULT_TITLE + ' | ' + a.title;
     applyMarquee();
-    if (autoplay) requestPlayback();
     setMediaSession(a, t);
     highlightPlaying();
     renderQueue();
@@ -952,8 +1094,8 @@
   }
 
   function stopPlayback() {
-    queue = []; qi = -1; stream = []; streamStart = 0; wantPlay = false;
-    sourceLoading = true; playGeneration++; clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry(); audio.pause(); audio.removeAttribute('src'); audio.load();
+    queue = []; qi = -1; stream = []; streamStart = 0; wantPlay = false; cacheFallbackDone = false;
+    sourceLoading = true; playGeneration++; srcToken++; clearPlayRetry(); clearPlayAttemptTimer(); clearInterruptResume(); clearHoldRetry(); audio.pause(); setAudioSrc(''); audio.load();
     setPlaybackState('idle'); document.title = DEFAULT_TITLE; renderQueue(); save('np', null);
   }
 
@@ -1091,13 +1233,12 @@
   audio.addEventListener('playing', () => {
     if (!wantPlay) { audio.pause(); return; }
     interrupted = false;
-    sourceLoading = false; seeking = false; playFailures = 0; stallRecoveries = 0; fatalRetried = false;
+    sourceLoading = false; seeking = false; playFailures = 0; fatalRetried = false;
     clearInterruptResume(); interruptResumeSpent = false;
     clearHoldRetry(); holdRetries = 0;
     lastCT = audio.currentTime; lastCTAt = Date.now();
     clearPlayRetry(); clearPlayAttemptTimer(); setPlaybackState('playing');
     reassertMediaSession();
-    prefetchUpcoming();   // warm the next two tracks — background boundaries serve from cache
     // Last.fm timestamps describe when audible playback began, not when the queue selected a track.
     if (scrobbleMeta && !scrobbleMeta.startedAt) {
       scrobbleMeta.startedAt = Math.floor(Date.now() / 1000);
@@ -1118,9 +1259,11 @@
   });
   function handleEnd() {
     if (endHandled) return;
-    endHandled = true; setPlaybackState('paused');
-    if (sleepEndOfTrack) { sleepEndOfTrack = false; syncQFoot(); wantPlay = false; audio.pause(); return; }  // sleep: stop after this track
-    if (loopMode === 2) { beginScrobbleCycle(); endHandled = false; audio.currentTime = 0; requestPlayback(); return; }  // loop one
+    endHandled = true;
+    // Do not announce 'paused' to the OS between tracks: on Android that drops the media session's
+    // active playback status at every boundary. Only a real user stop clears 'playing'.
+    if (sleepEndOfTrack) { sleepEndOfTrack = false; wantPlay = false; syncQFoot(); audio.pause(); setPlaybackState('paused'); return; }
+    if (loopMode === 2) { beginScrobbleCycle(); endHandled = false; audio.currentTime = 0; setPlaybackState('loading'); requestPlayback(); return; }
     next();
   }
   audio.addEventListener('ended', () => { if (!sourceLoading && audio.ended && wantPlay) handleEnd(); });
@@ -1128,6 +1271,7 @@
     recordPlayback('error');
     const code = audio.error && audio.error.code;
     if (code === 1) return; // MEDIA_ERR_ABORTED is normal during a source replacement
+    if (wantPlay && recoverViaLocalCache()) return;   // offline → local cache or clean stop, never eternal buffering
     if (code === 2) { if (wantPlay) setPlaybackState('buffering'); return; } // retry network failures, not the next song
     // Chromium on a mobile network often surfaces a transient failure as decode (3) or
     // src-not-supported (4). Re-select the same source once — reloadPlayback preserves the
@@ -1143,6 +1287,7 @@
     // out instantly, while the same URLs load fine once foregrounded), so auto-skip burns the
     // queue one entry per failure — observed walking ten tracks in 700ms. While hidden, HOLD the
     // queue position and let tryResume() reselect this same track on the next foreground instead.
+    if (navigator.onLine === false) { sourceLoading = false; setPlaybackState('buffering'); return; }   // offline → wait for 'online'
     sourceLoading = false; clearPlayRetry();
     if (wantPlay && document.hidden) {
       recordPlayback('background-hold');
@@ -1185,25 +1330,40 @@
       setBuf(audio.buffered.end(audio.buffered.length-1) / audio.duration * 100);
   });
 
-  /* Stall recovery: if playback should be running but currentTime hasn't advanced for a while
-     (e.g. the network dropped near the end and the last bytes never arrived, or after a reconnect),
-     require confirmed completion; otherwise recover the same track and position. */
+  /* Stall recovery: give mobile buffers a real chance (15s without currentTime movement) before
+     intervening. Never clear wantPlay on a stall: try plain play() first when paused, reload at most
+     twice per stall streak, then back off for 30s and keep retrying the same track/position. */
   let lastCT = -1, lastCTAt = Date.now();
   setInterval(() => {
     if (!wantPlay || !queue.length) { lastCT = audio.currentTime; lastCTAt = Date.now(); return; }
-    if (interrupted || navigator.audioSession?.state === 'interrupted' || navigator.onLine === false || seeking || audio.seeking) { lastCTAt = Date.now(); return; }
-    if (Math.abs(audio.currentTime - lastCT) > 0.1) { lastCT = audio.currentTime; lastCTAt = Date.now(); stallRecoveries = 0; return; }  // progressing
-    if (Date.now() - lastCTAt < 8000) return;                 // give a reconnect a few seconds first
+    if (interrupted || navigator.audioSession?.state === 'interrupted' || seeking || audio.seeking || (navigator.onLine === false && isBlobSrc())) { lastCT = audio.currentTime; lastCTAt = Date.now(); return; }
+    if (Math.abs(audio.currentTime - lastCT) > 0.1) {
+      lastCT = audio.currentTime; lastCTAt = Date.now();
+      if (Date.now() - lastReloadAt > 30000) stallRecoveries = 0;
+      return;
+    }
+    if (Date.now() - lastCTAt < 15000) return;
     lastCTAt = Date.now();
-    if (!sourceLoading && audio.ended && !audio.seeking) handleEnd();
-    else if (audio.paused && !audio.error) requestPlayback();
-    else if (stallRecoveries++ < 1) {                           // fetch stalled while the element still claims playback
+    if (navigator.onLine === false && recoverViaLocalCache()) return;
+    if (!sourceLoading && audio.ended && !audio.seeking) { handleEnd(); return; }
+    if (sourceLoading || playAttempt) return;
+    if (audio.paused && !audio.error) { requestPlayback(); return; }
+    if (stallRecoveries < 2) {
+      stallRecoveries++;
       reloadPlayback();
     } else {
-      wantPlay = false; setPlaybackState('failed'); toast('Playback stalled — tap play to retry');
+      clearPlayRetry();
+      playRetry = setTimeout(() => {
+        playRetry = null;
+        if (!wantPlay || interrupted) return;
+        stallRecoveries = 0;
+        reloadPlayback();
+      }, 30000);
     }
   }, 2500);
   window.addEventListener('online', () => {
+    refreshAudioCacheIndex(true);
+    if (offlineOK === false && MEDIA) probeOffline();   // offline launch disabled download UI → re-probe once online
     if (!wantPlay || interrupted || !queue.length) return;
     stallRecoveries = 0; playFailures = 0; lastCTAt = Date.now();
     if (audio.error) {
@@ -1225,7 +1385,7 @@
       p2.querySelector('.i-play').style.display = playing ? 'none' : '';
       p2.querySelector('.i-pause').style.display = playing ? '' : 'none'; }
     npBar.classList.toggle('is-playing', playing);
-    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = wantPlay ? 'playing' : 'paused';
     highlightPlaying();
   }
 
@@ -1247,10 +1407,16 @@
   // Explicit play is allowed to replace a hung attempt. Automatic foreground recovery is not.
   function resumePlayback(explicit = true) {
     if (!queue.length) return;
+    if (explicit) cancelPlayAttempt();
+    playFailures = 0; stallRecoveries = 0; cacheFallbackDone = false;
+    interrupted = false; wantPlay = true; lastCTAt = Date.now();
+    if (shouldUseLocalCopy(queue[qi]) && !isBlobSrc()) {
+      const pos = (pendingSeek != null ? pendingSeek : audio.currentTime) || 0;
+      playCachedTrack(queue[qi], pos, true, explicit, navigator.onLine !== false);
+      return;
+    }
     const repair = !!audio.error || playbackState === 'failed' ||
       (explicit && !audio.paused && playbackState !== 'playing');
-    if (explicit) { cancelPlayAttempt(); playFailures = 0; stallRecoveries = 0; }
-    interrupted = false; wantPlay = true; lastCTAt = Date.now();
     activateOSAudio(); reassertMediaSession();
     if (repair) { reloadPlayback(explicit); return; }
     setPlaybackState('loading'); requestPlayback(explicit);
@@ -1630,27 +1796,37 @@
         position: Math.min(audio.currentTime, audio.duration), playbackRate: audio.playbackRate || 1 });
     } catch (e) {}
   }
+  let lastMetaKey = '', msHandlersBound = false;
   function setMediaSession(a, t) {
     if (!('mediaSession' in navigator)) return;
-    const art = a.cover_url;
-    try { navigator.mediaSession.metadata = new MediaMetadata({
-      title: disp(t) + (t.instrumental ? ' (inst)' : ''), artist: a.artist || ART.mediaArtist || ART.name || '', album: a.title,
-      // Cover URLs are AVIF in the current catalogue. Omitting `type` avoids falsely declaring them JPEG
-      // and lets the OS/browser decode any format it supports.
-      artwork: ['256x256','512x512','1000x1000'].map(s => ({ src: art, sizes: s }))
-    }); } catch (e) { recordPlayback('metadata-unavailable'); }
-    const set = (action, fn) => { try { navigator.mediaSession.setActionHandler(action, fn); } catch (e) {} };
-    set('play',  () => resumePlayback());
-    set('pause', () => {
-      if (navigator.audioSession?.state === 'interrupted' && wantPlay) markInterrupted();
-      else pausePlayback();
-    });
-    set('nexttrack', next);
-    set('previoustrack', prev);
-    set('seekbackward', e => { applySeek(audio.currentTime - (e.seekOffset || 10)); updatePositionState(); });
-    set('seekforward', e => { applySeek(audio.currentTime + (e.seekOffset || 10)); updatePositionState(); });
-    set('stop', pausePlayback);
-    set('seekto', e => { applySeek(e.seekTime); updatePositionState(); });   // lock-screen / Control Center scrubber
+    const ms = navigator.mediaSession;
+    // Rebuilding MediaMetadata on every 'playing' re-fetches artwork and churns on Android.
+    const key = (a.album || a.title || '') + '|' + (a.artist || ART.mediaArtist || ART.name || '') + '|' + (t.title || '');
+    if (key !== lastMetaKey) {
+      lastMetaKey = key;
+      const art = a.cover_url;
+      try { ms.metadata = new MediaMetadata({
+        title: disp(t) + (t.instrumental ? ' (inst)' : ''), artist: a.artist || ART.mediaArtist || ART.name || '', album: a.title,
+        // Cover URLs are AVIF in the current catalogue. Omitting `type` avoids falsely declaring them JPEG
+        // and lets the OS/browser decode any format it supports.
+        artwork: ['256x256','512x512','1000x1000'].map(s => ({ src: art, sizes: s }))
+      }); } catch (e) { recordPlayback('metadata-unavailable'); }
+    }
+    if (!msHandlersBound) {
+      msHandlersBound = true;
+      const set = (action, fn) => { try { ms.setActionHandler(action, fn); } catch (e) {} };
+      set('play',  () => resumePlayback());
+      set('pause', () => {
+        if (navigator.audioSession?.state === 'interrupted' && wantPlay) markInterrupted();
+        else pausePlayback();
+      });
+      set('nexttrack', next);
+      set('previoustrack', prev);
+      set('seekbackward', e => { applySeek(audio.currentTime - (e.seekOffset || 10)); updatePositionState(); });
+      set('seekforward', e => { applySeek(audio.currentTime + (e.seekOffset || 10)); updatePositionState(); });
+      set('stop', pausePlayback);
+      set('seekto', e => { applySeek(e.seekTime); updatePositionState(); });   // lock-screen / Control Center scrubber
+    }
     updatePositionState();
   }
 
@@ -1661,7 +1837,7 @@
     const a = ALB[q.ai]; if (!a) return;
     const t = a.tracks[q.ti]; if (!t) return;
     setMediaSession(a, t);
-    navigator.mediaSession.playbackState = playbackState === 'playing' ? 'playing' : 'paused';
+    navigator.mediaSession.playbackState = wantPlay ? 'playing' : 'paused';
   }
 
   // Resume only when returning to the page, or when a supported Audio Session reports
@@ -1679,7 +1855,8 @@
     else if (interrupted && wantPlay && !document.hidden) resumePlayback(false);
   });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) tryResume(); });
-  window.addEventListener('focus', tryResume);
+  // No window 'focus' handler: on Android, pulling down the notification shade fires focus and must
+  // never kick off a resume/reload while the OS or another app is touching the media session.
   window.addEventListener('pageshow', tryResume);
   let rzT; window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(applyMarquee, 150); });
 
@@ -1819,10 +1996,6 @@
   $('#am-download')?.addEventListener('click', () => { amMenu.hidden = true; topBtn.setAttribute('aria-expanded', 'false'); albumDownloadAction(); });
   $('#am-share')?.addEventListener('click', () => { amMenu.hidden = true; topBtn.setAttribute('aria-expanded', 'false'); copyText(shareUrl(openAlbum)); });
   $('#set-dark')?.addEventListener('change', e => setDark(e.target.checked));
-  $('#set-autocache')?.addEventListener('change', e => {
-    autoCache = e.target.checked; saveSettings(); sendAutoCache();
-    if (autoCache) requestPersist();
-  });
   $('#set-clear')?.addEventListener('click', async () => {
     const n = loadSavedList().size;
     if (await confirmDialog({ title: 'Clear all downloads?', body: `${n} saved album${n > 1 ? 's' : ''} will be removed from this device.`, ok: 'Clear all' })) clearAllDownloads();
@@ -2076,7 +2249,11 @@
      receives the new shell without a flash. */
   if ('serviceWorker' in navigator) {
     const sw = navigator.serviceWorker;
-    const check = () => sw.getRegistration().then(r => r && r.update()).catch(() => {});
+    // Never trigger a worker update swap during an active listening session.
+    const check = () => {
+      if (wantPlay) return;
+      sw.getRegistration().then(r => r && r.update()).catch(() => {});
+    };
     setInterval(check, 30 * 60 * 1000);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
   }
