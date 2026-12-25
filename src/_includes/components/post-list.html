@@ -1,0 +1,28 @@
+{% if posts and posts.length %}
+<div class="post-list">
+    {% for post in posts %}
+    <article class="post-item">
+        <a class="post-row" href="{{ post.url }}">
+            <div class="post-thumb-wrap" aria-hidden="true">
+                {% if post.data.image %}
+                <img class="post-thumb" src="{{ post.data.image }}" alt="" loading="lazy" decoding="async" />
+                {% else %}
+                <span class="post-thumb post-thumb-fallback">{{ post.data.category or "Post" }}</span>
+                {% endif %}
+            </div>
+            <div class="post-main">
+                <h3 class="post-title">{{ post.data.title }}</h3>
+                {% if post.data.description %}<p class="post-desc">{{ post.data.description }}</p>{% endif %}
+            </div>
+            <div class="post-meta">
+                <time datetime="{{ post.date | isoDate }}">{{ post.date | postDate }}</time>
+                {% if post.data.category %}<span class="post-tag">{{ post.data.category }}</span>{% endif %}
+            </div>
+            <span class="post-arrow" aria-hidden="true">→</span>
+        </a>
+    </article>
+    {% endfor %}
+</div>
+{% else %}
+<p class="empty-note">Nothing published here yet — check back soon.</p>
+{% endif %}

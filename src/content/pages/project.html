@@ -1,78 +1,22 @@
 ---
-title: "Projects | Alan Huynh"
-description: "Where I wrote about Data and Machine Learning projects I worked on"
-
-permalink: "project/"
-eleventyNavigation:
-  key: Blog
-  order: 500
+title: "Projects"
+description: "Things I've built, and what each one taught me — project writeups by Alan Huynh."
+permalink: "/project/"
 ---
 
-{% extends "layouts/base.html" %} {% block head %}
-<link rel="stylesheet" href="/assets/css/blog.css" />
-{% endblock %} {% block body %}
-<!-- ============================================ -->
-<!--                    LANDING                   -->
-<!-- ============================================ -->
+{% extends "layouts/base.html" %}
 
-<section id="int-hero">
-  <div class="container">
-    <h1 id="home-h">Projects</h1>
-    <p class="description">Things I've built, and what each one taught me.</p>
-  </div>
+{% block body %}
+<section class="page-hero shell">
+    <p class="mono-label section-kicker">Archive — Project writeups</p>
+    <h1 class="display-heading">Projects</h1>
+    <p class="page-lede">
+        These writeups are also listed in the main <a href="/blog/">blog index</a>.
+    </p>
 </section>
 
-<!-- ============================================ -->
-<!--              Main Blog Content               -->
-<!-- ============================================ -->
-
-<div class="blog-container main-content-wrapper">
-  <!--Main content -->
-  <div class="main-content">
-    <!-- ============================================ -->
-    <!--                 Blog Articles                -->
-    <!-- ============================================ -->
-
-    {% if collections.project | length == 0 %}
-    <h1>No Recent Projects</h1>
-    {% else %} {%- for project in collections.project -%}
-    <article class="recent-articles">
-      <!--Main Article Image-->
-      <picture class="blog-mainImage">
-        <img
-          src="{{ project.data.image }}"
-          alt="{{ project.data.imageAlt }}"
-          width="795"
-          height="400"
-          decoding="async"
-        />
-      </picture>
-      <!--Article Info-->
-      <div class="article-group">
-        <div class="blog-authorGroup">
-          <!--Author Image-->
-          <picture class="blog-author-img">
-            <img
-              src="/assets/images/alan.jpeg"
-              alt="Author Image"
-              width="32"
-              height="32"
-              decoding="async"
-            />
-          </picture>
-          <span class="blog-author">{{ project.data.author }}</span>
-          <span aria-hidden="true" class="blog-dot"></span>
-          <!--Blog Date-->
-          <span class="blog-date"
-            >{{ project.date | date("MMMM D, YYYY") }}</span
-          >
-        </div>
-        <h2 class="blog-h1">{{ project.data.title }}</h2>
-        <p class="blog-desc">{{ project.data.description }}</p>
-        <a href="{{ project.url }}" class="button">View Project</a>
-      </div>
-    </article>
-    {%- endfor -%} {% endif %}
-  </div>
+<div class="shell section-tight">
+    {% set posts = collections.project %}
+    {% include "components/post-list.html" %}
 </div>
 {% endblock %}

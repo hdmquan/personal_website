@@ -1,9 +1,7 @@
 {
     "layout": "layouts/post.html",
     "eleventyComputed": {
-        "preloadImg": "{{ image }}",
-        "permalink": "/blog/{{ url | slug }}/index.html"
+        "permalink": "/blog/{{ (url or page.fileSlug) | slug }}/index.html"
     },
-    "tags": "post",
-    "preloadCSS": "/assets/css/blog.css"
+    "tags": "post"
 }

@@ -1,0 +1,36 @@
+---
+permalink: /category/{{ category | slug }}/
+pagination:
+  data: categories
+  size: 1
+  alias: category
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ category }} — Blog"
+  description: "Posts in {{ category }} by Alan Huynh."
+---
+{% extends "layouts/base.html" %}
+
+{% block body %}
+<section class="page-hero shell">
+    <div class="article-topbar">
+        <a class="text-cta" href="/blog/"><span aria-hidden="true">←</span> All writing</a>
+        <span class="mono-label">Category</span>
+    </div>
+    <h1 class="display-heading tag-heading">{{ category }}</h1>
+</section>
+
+<div class="shell">
+    <nav class="tag-filter tag-filter-page" aria-label="Categories">
+        <a class="tag-chip" href="/blog/">All</a>
+        {% for cat in categories %}
+        <a class="tag-chip{% if cat == category %} active{% endif %}" href="/category/{{ cat | slug }}/"{% if cat == category %} aria-current="page"{% endif %}>{{ cat }}</a>
+        {% endfor %}
+    </nav>
+
+    <div class="section-tight">
+        {% set posts = collections.writing | filterByCategory(category) %}
+        {% include "components/post-list.html" %}
+    </div>
+</div>
+{% endblock %}

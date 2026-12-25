@@ -1,20 +1,54 @@
-<!-- ============================================ -->
-<!--                   Footer                     -->
-<!-- ============================================ -->
+<footer class="site-footer">
+    <div class="footer-topo" aria-hidden="true">
+        {% include "components/topo-contours.html" %}
+    </div>
 
-<footer id="footer">
-  <div class="container">
-    <ul class="ul">
-      <li class="li">
-        <a href="/" class="link">Home</a>
-      </li>
-      <li class="li">
-        <a href="/project" class="link">Projects</a>
-      </li>
-      <li class="li">
-        <a href="/blog" class="link">Blogs</a>
-      </li>
-    </ul>
-    <span class="copyright">Designed and built by me :D © 2024 - {% year %} Copyright</span>
-  </div>
+    <div class="shell footer-inner">
+        <div class="footer-grid">
+            <div>
+                <p class="mono-label footer-kicker">Contact</p>
+                <p class="footer-big">Get in<br />touch</p>
+                <a class="footer-circle-up" href="#top" aria-label="Back to top">↑</a>
+            </div>
+
+            <ul class="footer-links">
+                <li>
+                    <a href="mailto:hdmquan@outlook.com">
+                        <span class="fl-label">Email</span>
+                        <span>hdmquan@outlook.com <span aria-hidden="true">→</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/hdmquan" target="_blank" rel="noopener noreferrer">
+                        <span class="fl-label">LinkedIn</span>
+                        <span>/in/hdmquan <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/hdmquan" target="_blank" rel="noopener noreferrer">
+                        <span class="fl-label">GitHub</span>
+                        <span>@hdmquan <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="/assets/images/resume.pdf" target="_blank" rel="noopener noreferrer">
+                        <span class="fl-label">Resume</span>
+                        <span>PDF <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-wordmark-wrap"><a class="footer-wordmark" href="#top">Alan Huynh</a></div>
+
+        <div class="footer-bottom">
+            <span>© 2024–{% year %} Alan Huynh</span>
+            <span class="footer-coord">37.8136° S, 144.9631° E — Melbourne</span>
+            <div class="footer-bottom-links">
+                <a href="/blog/">Blog</a>
+                <a href="/about/">About</a>
+                <a href="/feed.xml">RSS</a>
+            </div>
+        </div>
+    </div>
 </footer>

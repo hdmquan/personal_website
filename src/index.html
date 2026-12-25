@@ -1,463 +1,105 @@
 ---
-title: "Alan Huynh | Machine Learning & Software Engineer in Melbourne"
-description: "Melbourne-based machine learning and software engineer. Experience in AI, battery research, remote sensing, and web development. Looking for my next engineering role."
+title: "Alan Huynh — AI Engineer"
+description: "Alan Huynh — AI engineer and consultant in Melbourne. Writing on software, AI, ESG, security, and research. AWS and Databricks certified."
 permalink: "/"
 tags: "sitemap"
-eleventyNavigation:
-    key: Home
-    order: 100
 ---
-{% extends "layouts/base.html" %} {% block head %}
-<link rel="stylesheet" href="/assets/css/local.css" />
-<link rel="stylesheet" href="/assets/css/critical.css" />
+{% extends "layouts/base.html" %}
 
-<!-- Script for Netlify Identity -->
-<script
-    defer
-    src="https://identity.netlify.com/v1/netlify-identity-widget.js"
-></script>
-<script defer>
-    if (window.netlifyIdentity) {
-        window.netlifyIdentity.on("init", (user) => {
-            if (!user) {
-                window.netlifyIdentity.on("login", () => {
-                    document.location.href = "/admin/";
-                });
-            }
-        });
-    }
-</script>
-{% endblock %} 
 {% block body %}
+<section class="hero shell">
+    <div class="hero-top">
+        <h1 class="hero-name"><span>Alan</span><span class="hero-name-2">Huynh</span></h1>
 
-<section id="hero">
-    <div class="container">
-        <p class="title">Hi, I'm Alan.</p>
-        <h1 class="text">
-            I’m a <span>machine learning</span><br />
-            and <span>software engineer</span>.
-        </h1>
-        <p class="job-note">Based in Melbourne, currently looking for my next role. If you’re hiring, <a href="mailto:hdmquan@outlook.com">let’s chat :D</a></p>
-        <div class="social-section">
-            <div class="social-icons">
-                <a
-                    href="https://www.linkedin.com/in/hdmquan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="/assets/svgs/linkedin-svgrepo-com.svg"
-                        alt="LinkedIn"
-                        width="40"
-                        height="40"
-                    />
-                </a>
-                <a
-                    href="https://www.github.com/hdmquan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="/assets/svgs/github-svgrepo-com.svg"
-                        alt="GitHub"
-                        width="40"
-                        height="40"
-                    />
-                </a>
-            </div>
-            <a
-                href="/assets/images/resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="button-transparent"
-                ><span class="optional-word">My&nbsp;</span>Resume</a
-            >
+        <div class="hero-aside">
+            <p class="mono-label">AI Engineer · Melbourne</p>
+            <p class="hero-lede">
+                AI engineer and consultant in Melbourne. I like AI most when it works — reliably, in production, and
+                in the hands of real users.
+            </p>
+            <a class="text-cta" href="/blog/">Read the blog <span aria-hidden="true">→</span></a>
+            <p class="coord mono-label">37.8136° S, 144.9631° E</p>
+            <p class="hero-certs mono-label">AWS ML Specialty · Databricks Data Engineer Pro</p>
         </div>
+    </div>
+
+    <div class="hero-band">
+        <img
+            src="/assets/images/talks/physics-informed.png"
+            alt="Alan Huynh presenting Physics-Informed Neural Networks at DDD Melbourne"
+            width="2048"
+            height="1152"
+            fetchpriority="high"
+        />
+        <div class="band-scrim" aria-hidden="true"></div>
+
+        <div class="band-index" aria-hidden="true"><span>01</span><i></i></div>
+        <p class="band-caption">DDD Melbourne — Physics-Informed Neural Networks</p>
     </div>
 </section>
 
-<section id="experience">
-    <script defer src="/assets/js/experience.js"></script>
-    <div class="container">
-        <div class="experience-intro">
-            <span class="topper">Experience</span>
-            <h2 class="title">Professional Work</h2>
-            <p class="text">
-                I’ve been working in ML and software since 2022. A bit of research,
-                a bit of web development, and a lot of things I didn’t expect to
-                be doing when I started. Here are the places I’ve worked.
-            </p>
-            <a
-                href="/assets/images/resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="button-solid"
-                >View My Resume</a
-            >
+<section class="section writing-section" id="writing">
+    <div class="shell">
+        <div class="section-head">
+            <p class="mono-label section-kicker">01 — Latest posts</p>
+            <h2 class="display-heading">Field notes</h2>
+            <a class="section-sub section-link" href="/blog/">Technical writing <span aria-hidden="true">→</span></a>
         </div>
-        <ul class="faq-group experience-list">
-            {% for job in experience %}
-            <li class="experience-item{% if loop.first %} active{% endif %}">
-                <button class="service-button" type="button" aria-expanded="{{ 'true' if loop.first else 'false' }}" aria-controls="experience-detail-{{ loop.index }}">
-                    {% if job.logo %}
-                    <img class="icon" aria-hidden="true" loading="lazy" decoding="async" src="{{ job.logo }}" alt="" width="32" height="32" />
-                    {% else %}
-                    <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="11" width="18" height="14" rx="2"/><path d="M12 11V7h8v4M7 17h18M14 17v3h4v-3"/></svg>
-                    {% endif %}
-                    <span class="button-text">{{ job.company }}<span class="role">{{ job.role }}</span><span class="time-line">{{ job.dates }}</span></span>
-                    <span class="indicator" aria-hidden="true"><span class="indicator-led"></span></span>
-                </button>
-                <div class="item-panel" id="experience-detail-{{ loop.index }}"{% if not loop.first %} hidden{% endif %}>
-                    <p class="item-p">{{ job.description }}</p>
-                    {% if job.image %}
-                    <figure class="experience-figure">
-                        <img
-                            src="{{ job.image }}"
-                            alt="{{ job.imageAlt }}"
-                            width="1200"
-                            height="750"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                    </figure>
-                    {% endif %}
-                </div>
-            </li>
+
+        <nav class="tag-filter" aria-label="Categories">
+            <a class="tag-chip active" href="/blog/">All</a>
+            {% for cat in categories %}
+            <a class="tag-chip" href="/category/{{ cat | slug }}/">{{ cat }}</a>
             {% endfor %}
-        </ul>
-    </div>
-</section>
+        </nav>
 
-<section id="talks" aria-labelledby="talks-title">
-    <div class="container">
-        <div class="talks-intro">
-            <span class="topper">Speaking</span>
-            <h2 class="title" id="talks-title">Talks</h2>
-            <p class="text">Sometimes I get invited to talk about ML. These are the talks I’ve given so far.</p>
-        </div>
-        <ol class="talk-timeline" aria-label="Talks, newest first">
-            <li>
-                <img class="talk-image" src="/assets/images/talks/physics-informed.png" alt="Alan presenting Physics-Informed Neural Networks at DDD Melbourne" width="2048" height="1152" loading="lazy" decoding="async" />
-                <div class="talk-content">
-                    <p class="talk-event">DDD Melbourne</p>
-                    <h3>Physics-Informed Neural Networks: Less Data, More Physics</h3>
-                    <p class="talk-date"><time datetime="2025-09">September 2025</time></p>
-                    <a class="talk-link" href="https://www.youtube.com/watch?v=DP8pss-_6s8" aria-label="Watch Physics-Informed Neural Networks at DDD Melbourne">Watch the talk <span aria-hidden="true">↗</span></a>
-                </div>
-            </li>
-            <li>
-                <img class="talk-image" src="https://i.ytimg.com/vi/LDpGDlyv8W0/hq720.jpg" alt="Thumbnail for Alan’s No ML is (Probably) the Best ML talk" width="1280" height="720" loading="lazy" decoding="async" />
-                <div class="talk-content">
-                    <p class="talk-event">DDD Melbourne</p>
-                    <h3>No ML is (Probably) the Best ML</h3>
-                    <p class="talk-date"><time datetime="2024-12">December 2024</time></p>
-                    <a class="talk-link" href="https://www.youtube.com/watch?v=LDpGDlyv8W0" aria-label="Watch No ML is (Probably) the Best ML at DDD Melbourne">Watch the talk <span aria-hidden="true">↗</span></a>
-                </div>
-            </li>
-            <li>
-                <img class="talk-image" src="/assets/images/talks/aicamp.png" alt="Alan speaking to the audience at AICamp Melbourne" width="1284" height="963" loading="lazy" decoding="async" />
-                <div class="talk-content">
-                    <p class="talk-event">AICamp Melbourne</p>
-                    <h3>No ML is Probably the Best ML</h3>
-                    <p class="talk-date"><time datetime="2024-03">March 2024</time></p>
-                </div>
-            </li>
-        </ol>
-    </div>
-</section>
+        {% set posts = collections.writing.slice(0, 6) %}
+        {% include "components/post-list.html" %}
 
-<!-- {% include "components/tech-ribbon.html" %} -->
-
-<section id="intro">
-    <script defer src="/assets/js/about.js"></script>
-    <div class="container">
-        <div class="content">
-            <span class="topper">What I do</span>
-            <h2 class="title">Things I Work On</h2>
-            <p class="text">
-                Most of my experience is in machine learning, but I also build web
-                apps and have worked on embedded systems. Working in small teams
-                has meant doing a fair bit outside my job title.
-            </p>
-            <ul class="faq-group">
-                <li class="faq-item active">
-                    <button class="service-button">
-                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18"/></svg>
-                        <span class="button-text">
-                            AI Agents &amp; Automation
-                        </span>
-                        <span class="indicator" aria-hidden="true"><span class="indicator-led"></span></span>
-                    </button>
-                    <p class="item-p">
-                        I’ve built a subtitling platform using Claude, Gemini, GPT, and
-                        Deepgram, with people reviewing the output. I also built
-                        an LLM assistant used by 200 students daily.
-                    </p>
-                </li>
-                <li class="faq-item">
-                    <button class="service-button">
-                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                        <span class="button-text">
-                            Web Apps &amp; Internal Tools
-                        </span>
-                        <span class="indicator" aria-hidden="true"><span class="indicator-led"></span></span>
-                    </button>
-                    <p class="item-p">
-                        Mostly Django: automating manual work, integrating payments,
-                        and building internal tools. I also handle deployment
-                        and cloud infrastructure.
-                    </p>
-                </li>
-                <li class="faq-item">
-                    <button class="service-button">
-                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-                        <span class="button-text">
-                            Machine Learning &amp; Research
-                        </span>
-                        <span class="indicator" aria-hidden="true"><span class="indicator-led"></span></span>
-                    </button>
-                    <p class="item-p">
-                        Computer vision, time series, and physics-informed neural networks.
-                        I’ve worked on battery life prediction, wildfire detection,
-                        and modelling airborne microplastics. Mostly in PyTorch.
-                    </p>
-                </li>
-                <li class="faq-item">
-                    <button class="service-button">
-                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                        <span class="button-text">
-                            Remote Sensing &amp; Environmental Data
-                        </span>
-                        <span class="indicator" aria-hidden="true"><span class="indicator-led"></span></span>
-                    </button>
-                    <p class="item-p">
-                        I’ve built pipelines for satellite imagery and models for
-                        emissions and land classification, using tools like
-                        Rasterio, GeoPandas, Spark, and AWS.
-                    </p>
-                </li>
-                <li class="faq-item">
-                    <button class="service-button">
-                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M9 7V4M12 7V4M15 7V4M9 20v-3M12 20v-3M15 20v-3M4 9h3M4 12h3M4 15h3M17 9h3M17 12h3M17 15h3"/></svg>
-                        <span class="button-text">
-                            Embedded Systems &amp; Computer Vision
-                        </span>
-                        <span class="indicator" aria-hidden="true"><span class="indicator-led"></span></span>
-                    </button>
-                    <p class="item-p">
-                        At Lux Aerobot, I built the balloon gondola hardware and firmware,
-                        and got computer vision models running on NVIDIA Jetson.
-                        There was a fair bit of fieldwork too.
-                    </p>
-                </li>
-            </ul>
-            <a href="mailto:hdmquan@outlook.com" class="button-solid"
-                >Get in Touch</a
-            >
+        <div class="section-foot">
+            <a class="pill-btn pill-outline" href="/blog/">All writing <span aria-hidden="true">→</span></a>
         </div>
     </div>
 </section>
 
-<!-- ============================================ -->
-<!--                  Gallery                     -->
-<!-- ============================================ -->
+<section class="section about-strip">
+    <div class="shell">
+        <h2 class="display-heading about-heading">Hello, I'm Alan</h2>
 
-<section id="gallery">
-    <div class="container">
-        <div class="content">
-            <div class="flex">
-                <span class="topper">About Me</span>
-                <h2 class="title">A Few Things <br />I’ve Been Up To</h2>
-            </div>
-            <div class="flex">
-                <p class="text">
-                    Some photos and screenshots from work, side projects, a
-                    hackathon we won, and one or two things that aren’t work at
-                    all LOL.
+        <div class="about-grid">
+            <figure class="about-photo">
+                <img
+                    src="/assets/images/talk.jpeg"
+                    alt="Alan Huynh speaking at DDD Melbourne"
+                    width="1600"
+                    height="1200"
+                    decoding="async"
+                />
+                <figcaption class="mono-label">Melbourne, VIC — DDD Melbourne</figcaption>
+            </figure>
+
+            <div class="about-copy">
+                <p class="lead">
+                    I'm an AI engineer and consultant taking products from problem definition to production — and I
+                    like AI most when it works, reliably.
                 </p>
+                <p>
+                    My work has spanned stratospheric balloon monitoring, National Electricity Market optimisation,
+                    satellite-derived emissions modelling, battery manufacturing, computer vision, and enterprise
+                    software.
+                </p>
+                <p>
+                    I care about the engineering behind reliable AI — system design, evaluation, observability, and
+                    security. Outside work I ride bikes further than is sensible, occasionally talk about ML in
+                    public, and spend too much time on cycling and audio gear.
+                </p>
+                <div class="about-actions">
+                    <a class="text-cta" href="/about/">More about me <span aria-hidden="true">→</span></a>
+                    <a class="text-cta" href="https://www.linkedin.com/in/hdmquan" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a class="text-cta" href="https://github.com/hdmquan" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
             </div>
         </div>
-        <div class="image-group">
-            <a
-                href="https://www.meetup.com/arcaea-melbourne/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="picture picture-1 img-hover"
-            >
-                <img
-                    src="/assets/images/meetup.jpg"
-                    alt="meetup"
-                    width="605"
-                    height="690"
-                />
-                <div class="overlay">
-                    <p class="overlay-text">
-                        Arcaea Melbourne<br />A monthly meetup for a mobile
-                        rhythm game I organize. <br /><br />
-                        Join us! >
-                    </p>
-                </div>
-            </a>
-            <a
-                href="https://github.com/hdmquan/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="picture picture-2 img-hover"
-            >
-                <img
-                    src="/assets/images/compli.jpg"
-                    alt="complications"
-                    width="605"
-                    height="690"
-                />
-                <div class="overlay">
-                    <p class="overlay-text">
-                        My GitHub!<br /><br />Check out my open source projects
-                        and library >
-                    </p>
-                </div>
-            </a>
-
-            <a
-                href="https://www.linkedin.com/feed/update/urn:li:activity:7195318442927824896/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="picture picture-4 img-hover"
-            >
-                <img
-                    src="/assets/images/hackathon.jpeg"
-                    alt="Green Battery Hack first-prize winning team"
-                    width="605"
-                    height="690"
-                />
-                <div class="overlay">
-                    <p class="overlay-text">
-                        Green Battery Hack<br />Our team of 5 won first prize at
-                        the ML energy spot market trading using Deep Learning
-                        and simulation.<br /><br />
-                        Check out the project >
-                    </p>
-                </div>
-            </a>
-            <picture class="picture picture-5 img-hover">
-                <img
-                    src="/assets/images/hike.jpg"
-                    alt="hike"
-                    width="605"
-                    height="690"
-                />
-                <div class="overlay">
-                    <p class="overlay-text">
-                        I love hiking!<br />This particular one is at Werribee
-                        Gorge with my seniors at ITPA<br /><br />Ask me out if
-                        you want company :D
-                    </p>
-                </div>
-            </picture>
-            <picture class="picture picture-6 img-hover">
-                <img
-                    src="/assets/images/gears.jpg"
-                    alt="gears"
-                    width="605"
-                    height="690"
-                />
-                <div class="overlay">
-                    <p class="overlay-text">
-                        Not an audiophile but I love music and my gear :D
-                    </p>
-                </div>
-            </picture>
-        </div>
     </div>
 </section>
-
-<section id="projects">
-    <div class="container">
-        <div class="content">
-            <div class="flex">
-                <span class="topper">My Projects</span>
-                <h2 class="title">What I worked on</h2>
-            </div>
-        </div>
-
-        <ul class="card-group">
-            {% if collections.project | length > 0 %} {%- for project in
-            collections.project | reverse -%}
-            <li class="item">
-                <a class="link" href="{{ project.url }}">
-                    <picture class="picture">
-                        <img
-                            decoding="async"
-                            src="{{ project.data.image }}"
-                            alt="{{ project.data.imageAlt }}"
-                            width="420"
-                            height="420"
-                            aria-hidden="true"
-                        />
-                    </picture>
-                    <div class="item-text">
-                        <p class="topper-small">{{ project.data.tags[2] }}</p>
-                        <h3 class="h4">{{ project.data.title }}</h3>
-                        <p class="desc">{{ project.data.description }}</p>
-                        <span class="button">Read more</span>
-                    </div>
-                </a>
-            </li>
-            {%- endfor -%} {% else %}
-            <p class="error">Something went wrong, no project found.</p>
-            {% endif %}
-        </ul>
-    </div>
-</section>
-
-<section id="blog">
-    <div class="container">
-        <div class="content">
-            <div class="flex">
-                <span class="topper">My Blog</span>
-                <h2 class="title">What I wrote about</h2>
-            </div>
-        </div>
-
-        <ul class="card-group">
-            {% if collections.blog | length > 0 %} {%- for blog in
-            collections.blog | reverse -%}
-            <li class="item">
-                <a class="link" href="{{ blog.url }}">
-                    <picture class="picture">
-                        <img
-                            decoding="async"
-                            src="{{ blog.data.image }}"
-                            alt="{{ blog.data.imageAlt }}"
-                            width="420"
-                            height="420"
-                            aria-hidden="true"
-                        />
-                    </picture>
-                    <div class="item-text">
-                        <p class="topper-small">{{ blog.data.tags[2] }}</p>
-                        <h3 class="h4">{{ blog.data.title }}</h3>
-                        <p class="desc">{{ blog.data.description }}</p>
-                        <span class="button">Read</span>
-                    </div>
-                </a>
-            </li>
-            {%- endfor -%} {% else %}
-            <p class="error">Something went wrong, no blog found.</p>
-            {% endif %}
-        </ul>
-    </div>
-</section>
-
-
-
-<section id="opportunities">
-    <div class="container">
-        <span class="topper">What’s Next</span>
-        <h2 class="title">Looking for My Next Role</h2>
-        <p class="text">I’m looking for a role in machine learning, AI, or software engineering. My resume is above, or you can send me an email if you’d like to talk.</p>
-        <a href="mailto:hdmquan@outlook.com" class="button-solid">Let’s Chat</a>
-    </div>
-</section>
-
 {% endblock %}

@@ -13,57 +13,51 @@ collections:
       folder: "src/content/blog"
       create: true
       slug: "{{slug}}"
+      summary: "{{title}}"
       fields:
           - { label: "Title", name: "title", widget: "string" }
           - {
                 label: "URL Slug",
                 name: "url",
                 widget: "string",
-                hint: 'Specify where the page will be written to. If you use "Blog Post", the post will be accessible from "blog/blog-post"',
+                required: false,
+                hint: 'Optional. Leave blank to generate from the title. If set to "my-post", the post is served at /blog/my-post/.',
             }
-          - { label: "Description", name: "description", widget: "string" }
-          - { label: "Author", name: "author", widget: "string" }
+          - { label: "Description", name: "description", widget: "text", hint: "One or two sentences — shown in post lists, link previews and RSS." }
           - { label: "Date", name: "date", widget: "datetime" }
-          - { label: "Featured Image", name: "image", widget: "image" }
-          - { label: "Image Caption", name: "imageAlt", widget: "string" }
+          - { label: "Updated date", name: "updated", widget: "datetime", required: false }
+          - { label: "Cover image", name: "image", widget: "image", required: false, hint: "Optional — posts without a cover use a clean text header." }
+          - { label: "Image alt text", name: "imageAlt", widget: "string", required: false }
+          - { label: "Category", name: "category", widget: "select", options: ["Software", "AI", "ESG", "Security", "Research", "Random", "Life"], default: "AI" }
+          - { label: "Tags", name: "tags", widget: "list", required: false, label_singular: "Tag", hint: "Optional extra keywords (category is what drives site filters)." }
+          - { label: "Draft (hide from live site)", name: "draft", widget: "boolean", default: false, required: false }
           - { label: "Body", name: "body", widget: "markdown" }
-          - { label: "Tags", name: "tags", widget: "list" }
-          
+
     - name: "project"
-      label: "Project"
+      label: "Project Writeups"
+      label_singular: "Project Writeup"
       folder: "src/content/project"
       create: true
       slug: "{{slug}}"
+      summary: "{{title}}"
       fields:
           - { label: "Title", name: "title", widget: "string" }
           - {
                 label: "URL Slug",
                 name: "url",
                 widget: "string",
-                hint: 'Specify where the page will be written to. If you use "Blog Post", the post will be accessible from "blog/blog-post"',
+                required: false,
+                hint: 'Optional. Leave blank to generate from the title.',
             }
-          - { label: "Description", name: "description", widget: "string" }
-          - { label: "Author", name: "author", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
           - { label: "Date", name: "date", widget: "datetime" }
-          - { label: "Featured Image", name: "image", widget: "image" }
-          - { label: "Image Caption", name: "imageAlt", widget: "string" }
+          - { label: "Cover image", name: "image", widget: "image", required: false }
+          - { label: "Image alt text", name: "imageAlt", widget: "string", required: false }
+          - { label: "Category", name: "category", widget: "select", options: ["Software", "AI", "ESG", "Security", "Research", "Random", "Life"], default: "Research" }
+          - { label: "Tags", name: "tags", widget: "list", required: false, label_singular: "Tag", hint: "Optional extra keywords (category is what drives site filters)." }
+          - { label: "Draft (hide from live site)", name: "draft", widget: "boolean", default: false, required: false }
           - { label: "Body", name: "body", widget: "markdown" }
-          - { label: "Tags", name: "tags", widget: "list" }
 
-    - name: "song"
-      label: "Song"
-      folder: "src/content/song"
-      create: true
-      slug: "{{slug}}"
-      fields:
-          - { label: "Song Title", name: "title", widget: "string" }
-          - { label: "Artist", name: "artist", widget: "string" }
-          - { label: "Album", name: "album", widget: "string" }
-          - { label: "Date", name: "date", widget: "datetime" }
-          - { label: "Featured Image", name: "image", widget: "image" }
-          - { label: "Release Date", name: "releaseDate", widget: "datetime" }
-          - { label: "Song Lyrics", name: "lyrics", widget: "markdown" }
-        
     - name: "album-notes"
       label: "Album Notes"
       label_singular: "Album Note"
@@ -253,6 +247,7 @@ collections:
                     - "だってしょうがないじゃない"
                     - "Niconico 歌ってみた (cover of 鬱P「番凩」)"
                     - "もじもじ ちびっ子魔法学園 ～痛くしちゃイヤだョ～"
+                    - "悪魔の箱 -The Devil's Chest-"
               # </album-options>
           - label: "Note"
             name: "body"
