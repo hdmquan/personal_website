@@ -1,47 +1,62 @@
 [
   {
+    "company": "V2 AI",
+    "role": "AI Engineer",
+    "dates": "Oct 2026 \u2013 Present",
+    "location": "Melbourne, VIC \u00b7 Hybrid",
+    "description": "",
+    "bullets": []
+  },
+  {
     "company": "ProtoFlow",
-    "role": "Consultant",
-    "dates": "Jun 2025 - Present",
-    "logo": "/assets/images/company/protoflow.jpeg",
-    "image": null,
-    "imageAlt": "",
-    "description": "I spend half my time explaining AI to humans, and the other half explaining humans to code. I work with companies to apply technology where it actually provides value. Most of the time it’s AI (I’m known for it lol). So far that’s included subtitling for 1,000+ hours of video across 10 languages, an AEMO energy trading system, and a POS and kiosk platform."
+    "role": "AI Consultant",
+    "dates": "Jun 2025 \u2013 Oct 2026",
+    "location": "Melbourne, VIC \u00b7 On-site",
+    "bullets": [
+      "Deployed a multi-agent AI subtitling platform (AWS ECS/Lambda/SQS, LangChain) evaluating 1,000+ video hours across 10 languages with human-in-the-loop review.",
+      "Built a high-throughput Moodle AI assistant (FastAPI, Celery, Redis) serving 200+ daily student users.",
+      "Scoped and delivered a multi-site F&B POS/kiosk platform for 1,000+ daily users and trained the client ops team for handover.",
+      "Engineered an automated AEMO NEM battery dispatch optimizer, delivering 29% higher revenue over the client benchmark.",
+      "Created 20+ terminal-based benchmark environments to evaluate frontier LLM multi-step reasoning and tool use."
+    ]
   },
   {
     "company": "Math Song",
     "role": "Software Engineer",
-    "dates": "Sep 2024 - Sep 2025",
-    "logo": "/assets/images/company/math_song.jpeg",
-    "image": "/assets/images/company/math_song_image.jpg",
-    "imageAlt": "Software development work at Math Song",
-    "description": "Here I built automations and web apps that solve real problems. Mostly Django, with payment integrations handling $200K+ a month. I also looked after the GCP infrastructure, Docker, Terraform, and deployment pipelines."
+    "dates": "Sep 2024 \u2013 Sep 2025",
+    "location": "Melbourne, VIC \u00b7 Remote",
+    "bullets": [
+      "Architected a real-time, low-latency AI voice system (Twilio, Deepgram, ChatGPT, ElevenLabs).",
+      "Engineered a Django/GCP platform automating accounting operations handling $200K+/month in transactions."
+    ]
   },
   {
     "company": "Fair Dinkum Systems",
     "role": "Machine Learning Engineer",
-    "dates": "Dec 2024 - Feb 2025",
-    "logo": "/assets/images/company/fair_dinkum.jpg",
-    "image": "/assets/images/company/fair_dinkum_image.jpg",
-    "imageAlt": "Battery research at Fair Dinkum Systems",
-    "description": "One of the more exciting times of my career. Plenty of late nights and overnighters developing ML for battery health and lifecycle prediction. Ever heard of anyone trying to get a Vision Transformer to work with spectrograms of large time series? :D Slightly dumb, I know, but that’s half the fun. I also got to dive into the supply chain and talk to a lot of interesting people."
+    "dates": "Dec 2024 \u2013 Feb 2025",
+    "location": "Melbourne, VIC \u00b7 Hybrid",
+    "description": "R&D on ML for battery health and lifecycle prediction using unconventional time-series methods \u2014 including Vision Transformers on spectrograms of large time series. Also worked across the battery manufacturing supply chain to help shape cost-effective, reliable manufacturing systems."
   },
   {
     "company": "AIgorithm",
     "role": "Machine Learning Engineer",
-    "dates": "Feb 2024 - Sep 2024",
-    "logo": "/assets/images/company/aigorithm.jpeg",
-    "image": "/assets/images/company/aigorithm_image.jpg",
-    "imageAlt": "Environmental monitoring work at AIgorithm",
-    "description": "Large-scale remote sensing (NDA). I developed end-to-end ML for environmental monitoring serving banking and retail companies. This included satellite data pipelines, emissions modelling, and adapting land-classification models to Australian conditions."
+    "dates": "Feb 2024 \u2013 Sep 2024",
+    "location": "Melbourne, VIC \u00b7 Hybrid",
+    "bullets": [
+      "Engineered AWS ETL pipelines (Glue, Spark, EMR) processing 100GB+/day of satellite data, delivering emissions metrics across 368k ABS regions for banking and retail clients.",
+      "Deployed SageMaker/Fargate ML pipelines (XGBoost, CNN, LSTM) on NASA MODIS data to estimate carbon and methane exchange.",
+      "Developed computer vision models for multi-spectral imagery to monitor Australian land conditions."
+    ]
   },
   {
     "company": "Lux Aerobot",
     "role": "Data Scientist",
-    "dates": "Jan 2022 - Jan 2024",
-    "logo": "/assets/images/company/lux.jpeg",
-    "image": "/assets/images/company/lux_image.jpg",
-    "imageAlt": "Lux Aerobot high-altitude balloon platform",
-    "description": "My first and most loved role. Here I built high-altitude balloon gondola systems for real-time computer vision on board, for environmental monitoring and early detection. The work included hardware, firmware, MLOps with AWS, fieldwork, and some physics-based software. Basically what you’d expect from a startup haha."
+    "dates": "Jan 2022 \u2013 Jan 2024",
+    "location": "Australia \u00b7 Hybrid",
+    "bullets": [
+      "Engineered end-to-end HAB payload systems (hardware, firmware, field launches in rural Australia) and AWS SageMaker/Neo ML pipelines for cross-border environmental monitoring.",
+      "Built and deployed computer vision models for illegal fishing detection (Canada coast), optimized on NVIDIA Jetson with TensorRT for real-time edge inference.",
+      "Developed core components of an in-house physics simulation engine using C++ and Python."
+    ]
   }
 ]

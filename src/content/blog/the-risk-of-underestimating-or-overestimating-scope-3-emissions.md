@@ -12,6 +12,7 @@ imageAlt: wind-turbine
 tags:
   - esg
   - scope-3
+category: ESG
 ---
 At the start of this year (2025), Australia’s mandatory ESG reporting kicked off through the ASSA 5000 standards, starting with the largest companies first. But eventually, most businesses will be pulled along into carbon accounting. Not just because of the regulation but because your customers will need your carbon data for their own reports. 
 
@@ -31,10 +32,10 @@ Climate reports already carry a lot of uncertainty and especially so with Scope 
 
 For SMEs, this is where it gets tricky:  
  
-	•	You might not have the data  
-	•	You’re not in control of your supply chain  
-	•	You probably don’t have a sustainability team  
-	•	And you're unlikely to hire a life cycle analyst just to track freight emissions 
+- You might not have the data  
+- You’re not in control of your supply chain  
+- You probably don’t have a sustainability team  
+- And you're unlikely to hire a life cycle analyst just to track freight emissions 
  
 So, most companies turn to broad assumptions, default databases, or industry averages. It’s not exactly wrong but it introduces a trade-off between accuracy, defensibility, credibility, and effort. 
 

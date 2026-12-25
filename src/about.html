@@ -1,0 +1,142 @@
+---
+title: "About"
+description: "Alan Huynh — AI engineer and consultant in Melbourne. Experience, certifications, and talks."
+permalink: "/about/"
+tags: "sitemap"
+---
+
+{% extends "layouts/base.html" %}
+
+{% block body %}
+<section class="page-hero shell">
+    <p class="mono-label section-kicker">Profile — Melbourne, Australia</p>
+    <h1 class="display-heading">About me</h1>
+    <p class="page-lede">
+        AI engineer and consultant in Melbourne. AWS &amp; Databricks certified, working across applied AI and
+        production software.
+    </p>
+</section>
+
+<section class="section about-section-tight">
+    <div class="shell">
+        <div class="about-grid">
+            <figure class="about-photo">
+                <img
+                    src="/assets/images/talk.jpeg"
+                    alt="Alan Huynh presenting No ML is (Probably) the Best ML"
+                    width="1600"
+                    height="1200"
+                    decoding="async"
+                />
+                <figcaption class="mono-label">DDD Melbourne — “No ML is (Probably) the Best ML”</figcaption>
+            </figure>
+
+            <div class="about-copy">
+                <p class="lead">
+                    I like AI most when it works. And reliably. I'm an AI engineer and consultant building and
+                    delivering software across machine learning, applied AI, and data-intensive systems.
+                </p>
+                <p>
+                    My work has taken me across an unusual range of domains: environmental monitoring on stratospheric
+                    balloon platforms, energy optimisation in Australia's National Electricity Market,
+                    satellite-derived emissions modelling, battery manufacturing, computer vision, and enterprise
+                    software.
+                </p>
+                <p>
+                    Over the last few years I've focused on taking products from problem definition to production —
+                    understanding business requirements, shaping technical solutions, designing systems,
+                    implementing and evaluating them, and getting them into the hands of actual users.
+                </p>
+                <p>
+                    I care about the engineering behind reliable AI: system design, evaluation, observability,
+                    security, and what it takes to survive beyond a successful demo. I enjoy unfamiliar domains and
+                    challenging initial assumptions. Outside work, I ride bikes considerably further than is probably
+                    sensible, occasionally talk about ML in public, and spend an unreasonable amount of attention on
+                    cycling and audio equipment.
+                </p>
+                <div class="about-actions">
+                    <a class="pill-btn" href="mailto:hdmquan@outlook.com">Email me</a>
+                    <a class="pill-btn pill-outline" href="/assets/images/resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section about-section-tight">
+    <div class="shell">
+        <h2 class="sub-display">Experience</h2>
+        <div class="xp-list">
+            {% for job in experience %}
+            <div class="xp-row">
+                <div>
+                    <p class="mono-label xp-dates">{{ job.dates }}</p>
+                    {% if job.location %}<p class="xp-loc">{{ job.location }}</p>{% endif %}
+                </div>
+                <div>
+                    <h3 class="xp-role">{{ job.role }} <span>· {{ job.company }}</span></h3>
+                    {% if job.bullets and job.bullets.length %}
+                    <ul class="xp-bullets">
+                        {% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}
+                    </ul>
+                    {% elif job.description %}
+                    <p class="xp-desc">{{ job.description }}</p>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section about-section-tight">
+    <div class="shell">
+        <h2 class="sub-display">Certifications</h2>
+        <div class="xp-list">
+            {% for cert in certifications %}
+            <a class="xp-row cert-row" href="{{ cert.url }}" target="_blank" rel="noopener noreferrer">
+                <div class="cert-logo-wrap">
+                    <img class="cert-logo" src="{{ cert.logo }}" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                </div>
+                <div>
+                    <h3 class="xp-role">{{ cert.name }} <span class="cert-ext" aria-hidden="true">↗</span></h3>
+                    <p class="cert-issuer">{{ cert.issuer }}</p>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section about-section-tight">
+    <div class="shell">
+        <h2 class="sub-display">Talks</h2>
+        <div class="talk-list">
+            {% for talk in talks %}
+            <div class="talk-row">
+                <time class="mono-label" datetime="{{ talk.datetime }}">{{ talk.displayDate }}</time>
+                <div>
+                    <h3 class="talk-title">{{ talk.title }}</h3>
+                    <p class="talk-event">{{ talk.event }}</p>
+                </div>
+                {% if talk.url %}
+                <a class="text-cta" href="{{ talk.url }}" target="_blank" rel="noopener noreferrer">Watch <span aria-hidden="true">↗</span></a>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section about-section-tight">
+    <div class="shell">
+        <h2 class="sub-display">Elsewhere</h2>
+        <div class="elsewhere-links">
+            <a class="text-cta" href="https://www.linkedin.com/in/hdmquan" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="text-cta" href="https://github.com/hdmquan" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-cta" href="mailto:hdmquan@outlook.com">hdmquan@outlook.com</a>
+            <a class="text-cta" href="/feed.xml">RSS feed <span aria-hidden="true">→</span></a>
+        </div>
+    </div>
+</section>
+{% endblock %}

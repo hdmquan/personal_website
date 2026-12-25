@@ -1,101 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <!-- Standard meta tags -->
         <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <meta
-            name="description"
-            content="{{ description | default('Melbourne-based Machine Learning Engineer specializing in AI agents, automation systems, and geospatial intelligence.') }}"
-        />
-        <meta
-            name="keywords"
-            content="machine learning, AI, geospatial, climate tech, Melbourne, engineer, Alan Huynh"
-        />
+        {% set pageTitle = title or 'Alan Huynh' %}
+        {% set pageDescription = description or 'Alan Huynh — AI engineer and consultant in Melbourne. Writing on software, AI, ESG, security, and research.' %}
+        {% set ogType = ogType or ('article' if layout == 'layouts/post.html' else 'website') %}
+        {% set shareImage = (ogImage or image or '/assets/images/talks/physics-informed.png') | absoluteUrl %}
+
+        <title>{% if page.url == '/' or pageTitle.indexOf('Alan Huynh') != -1 %}{{ pageTitle }}{% else %}{{ pageTitle }} — Alan Huynh{% endif %}</title>
+        <meta name="description" content="{{ pageDescription }}" />
         <meta name="application-name" content="Alan Huynh" />
         <link rel="canonical" href="{{ client.domain }}{{ page.url }}" />
-
-        <!-- Social Media Display -->
-        <meta
-            property="og:title"
-            content="{{ title | default('Alan Huynh | ML & Software Engineer') }}"
-        />
-        <meta
-            property="og:description"
-            content="{{ description | default('Melbourne-based Machine Learning Engineer specializing in AI agents, automation systems, and geospatial intelligence.') }}"
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="{{ client.domain }}{{ page.url }}" />
-        <meta
-            property="og:image"
-            content="{{ ogImage | default('/assets/favicons/android-chrome-512x512.png') }}"
-        />
-        <meta
-            property="og:image:secure_url"
-            content="{{ ogImage | default('/assets/favicons/android-chrome-512x512.png') }}"
-        />
-
-        <!-- Favicon -->
-        <link
-            rel="apple-touch-icon"
-            sizes="180x180"
-            href="/assets/favicons/apple-touch-icon.png"
-        />
-        <link
-            rel="icon"
-            type="image/png"
-            sizes="32x32"
-            href="/assets/favicons/favicon-32x32.png?v1"
-        />
-        <link
-            rel="icon"
-            type="image/png"
-            sizes="16x16"
-            href="/assets/favicons/favicon-16x16.png"
-        />
-        <link rel="manifest" href="/assets/favicons/site.webmanifest" />
-        <meta name="msapplication-TileColor" content="#da532c" />
         <meta name="theme-color" content="#ffffff" />
 
-        <!-- Preloads -->
-        <link
-            rel="preload"
-            as="font"
-            type="font/ttf"
-            href="/assets/fonts/Nexa-ExtraLight.ttf"
-            crossorigin
-        />
-        <link
-            rel="preload"
-            as="font"
-            type="font/ttf"
-            href="/assets/fonts/Nexa-Heavy.ttf"
-            crossorigin
-        />
-        {% if preloadImg != '' %}
-        <link rel="preload" as="image" href="{{ preloadImg }}" />
+        <meta property="og:site_name" content="Alan Huynh" />
+        <meta property="og:title" content="{{ pageTitle }}" />
+        <meta property="og:description" content="{{ pageDescription }}" />
+        <meta property="og:type" content="{{ ogType }}" />
+        <meta property="og:url" content="{{ client.domain }}{{ page.url }}" />
+        <meta property="og:image" content="{{ shareImage }}" />
+        <meta property="og:image:secure_url" content="{{ shareImage }}" />
+        {% if ogType == 'article' %}
+        <meta property="article:published_time" content="{{ (date or page.date) | isoDate }}" />
+        {% if updated %}<meta property="article:modified_time" content="{{ updated | isoDate }}" />{% endif %}
         {% endif %}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="{{ pageTitle }}" />
+        <meta name="twitter:description" content="{{ pageDescription }}" />
+        <meta name="twitter:image" content="{{ shareImage }}" />
 
-        <!-- Stylesheets & Scripts -->
-        <link rel="stylesheet" href="/assets/css/root.css" />
-        <link rel="stylesheet" href="/assets/css/components/header.css" />
-        <link rel="stylesheet" href="/assets/css/components/footer.css" />
-        <script defer src="/assets/js/nav.js"></script>
+        <link rel="icon" href="/assets/favicons/favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png" />
 
-        <!-- Structured Data -->
+        <link
+            rel="preload"
+            as="font"
+            type="font/woff2"
+            href="/assets/fonts/InterVariable-latin.woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/assets/css/site.css" />
+        <link rel="alternate" type="application/rss+xml" title="Alan Huynh — Blog" href="/feed.xml" />
+
+        {% if ogType == 'article' %}
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "headline": {{ pageTitle | dump | safe }},
+                "description": {{ pageDescription | dump | safe }},
+                "datePublished": "{{ (date or page.date) | isoDate }}",
+                "dateModified": "{{ (updated or date or page.date) | isoDate }}",
+                "image": "{{ shareImage }}",
+                "mainEntityOfPage": "{{ client.domain }}{{ page.url }}",
+                "author": {
+                    "@type": "Person",
+                    "name": "Alan Huynh",
+                    "url": "{{ client.domain }}/"
+                }
+            }
+        </script>
+        {% else %}
         <script type="application/ld+json">
             {
                 "@context": "https://schema.org",
                 "@type": "Person",
                 "name": "Alan Huynh",
-                "url": "{{ client.domain }}",
+                "url": "{{ client.domain }}/",
                 "sameAs": [
                     "https://www.linkedin.com/in/hdmquan",
                     "https://github.com/hdmquan"
                 ],
-                "jobTitle": "Machine Learning & Software Engineer",
+                "jobTitle": "AI Engineer",
                 "address": {
                     "@type": "PostalAddress",
                     "addressLocality": "Melbourne",
@@ -103,24 +83,95 @@
                 }
             }
         </script>
+        {% endif %}
 
         {% block head %}{% endblock %}
-        <title>
-            {{ title | default('Alan Huynh | ML & Software Engineer in
-            Melbourne') }}
-        </title>
+        <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
     </head>
 
-    <body>
-        <a
-            class="skip"
-            aria-label="skip to main content"
-            href="#main"
-            tabindex="1"
-            >Click To Skip To Main Content</a
-        >
+    <body id="top">
+        <a class="skip-link" href="#main">Skip to content</a>
         {% include "components/header.html" %}
         <main id="main">{% block body %}{% endblock %}</main>
         {% include "components/footer.html" %}
+
+        <script>
+            (function () {
+                var btn = document.querySelector('[data-menu-toggle]');
+                var menu = document.getElementById('mobile-menu');
+                if (btn && menu) {
+                    var setOpen = function (open) {
+                        btn.setAttribute('aria-expanded', String(open));
+                        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+                        menu.hidden = !open;
+                        btn.classList.toggle('is-open', open);
+                    };
+                    btn.addEventListener('click', function () {
+                        setOpen(btn.getAttribute('aria-expanded') !== 'true');
+                    });
+                    menu.addEventListener('click', function (e) {
+                        if (e.target.closest('a')) setOpen(false);
+                    });
+                    document.addEventListener('keydown', function (e) {
+                        if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+                            setOpen(false);
+                            btn.focus();
+                        }
+                    });
+                    window.addEventListener('resize', function () {
+                        if (window.innerWidth >= 900) setOpen(false);
+                    });
+                }
+
+                document.addEventListener('click', function (e) {
+                    var copyBtn = e.target.closest('[data-copy]');
+                    if (!copyBtn) return;
+                    var block = copyBtn.closest('.code-block');
+                    var pre = block && block.querySelector('pre');
+                    if (!pre) return;
+                    var text = pre.innerText;
+                    var done = function () {
+                        copyBtn.textContent = 'Copied';
+                        copyBtn.classList.add('copied');
+                        setTimeout(function () {
+                            copyBtn.textContent = 'Copy';
+                            copyBtn.classList.remove('copied');
+                        }, 1600);
+                    };
+                    var legacyCopy = function () {
+                        var ta = document.createElement('textarea');
+                        ta.value = text;
+                        ta.style.position = 'fixed';
+                        ta.style.opacity = '0';
+                        document.body.appendChild(ta);
+                        ta.select();
+                        var ok = false;
+                        try { ok = document.execCommand('copy'); } catch (err) {}
+                        document.body.removeChild(ta);
+                        return ok;
+                    };
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(text).then(done, function () {
+                            if (legacyCopy()) done();
+                        });
+                    } else if (legacyCopy()) {
+                        done();
+                    }
+                });
+            })();
+        </script>
+        <script>
+            window.addEventListener("DOMContentLoaded", function () {
+                if (window.netlifyIdentity) {
+                    window.netlifyIdentity.on("init", function (user) {
+                        if (!user) {
+                            window.netlifyIdentity.on("login", function () {
+                                document.location.href = "/admin/";
+                            });
+                        }
+                    });
+                }
+            });
+        </script>
     </body>
 </html>

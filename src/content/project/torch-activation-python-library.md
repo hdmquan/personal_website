@@ -10,9 +10,8 @@ tags:
   - research
   - machine-learning
   - open-source
+category: AI
 ---
-# Exploring Unconventional Activation Functions - Torch Activation Library
-
 [GitHub](https://github.com/hdmquan/torch_activation) | [PYPI](https://pypi.org/project/torch-activation/) | [ReadTheDocs](https://torch-activation.readthedocs.io/en/latest/index.html)
 
 ## Introduction

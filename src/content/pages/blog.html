@@ -1,70 +1,27 @@
 ---
-title: "Blog | Alan Huynh"
-description: "Where I wrote about machine learning and geospatial stuff!"
-
-permalink: "blog/"
-eleventyNavigation:
-  key: Blog
-  order: 500
+title: "Blog"
+description: "Writing on software, AI, ESG, security, and research by Alan Huynh."
+permalink: "/blog/"
 ---
 
-{% extends "layouts/base.html" %} {% block head %}
-<link rel="stylesheet" href="/assets/css/blog.css" />
-{% endblock %} {% block body %}
+{% extends "layouts/base.html" %}
 
-<section id="int-hero">
-  <div class="container">
-    <h1 id="home-h">Blog</h1>
-    <p class="description">Notes on machine learning, geospatial, and shipping useful tools.</p>
-  </div>
+{% block body %}
+<section class="page-hero shell">
+    <h1 class="display-heading">Blog</h1>
 </section>
 
+<div class="shell">
+    <nav class="tag-filter tag-filter-page" aria-label="Categories">
+        <a class="tag-chip active" href="/blog/" aria-current="page">All</a>
+        {% for cat in categories %}
+        <a class="tag-chip" href="/category/{{ cat | slug }}/">{{ cat }}</a>
+        {% endfor %}
+    </nav>
 
-<div class="blog-container main-content-wrapper">
-  <!--Main content -->
-  <div class="main-content">
-    <!-- ============================================ -->
-    <!--                 Blog Articles                -->
-    <!-- ============================================ -->
-
-    {% if collections.blog | length == 0 %}
-    <h1>No Recent Posts</h1>
-    {% else %} {%- for post in collections.blog -%}
-    <article class="recent-articles">
-      <!--Main Article Image-->
-      <picture class="blog-mainImage">
-      <img
-          src="{{ post.data.image }}"
-          alt="{{ post.data.imageAlt }}"
-          width="795"
-          height="400"
-          decoding="async"
-        />
-      </picture>
-      <!--Article Info-->
-      <div class="article-group">
-        <div class="blog-authorGroup">
-          <!--Author Image-->
-          <picture class="blog-author-img">
-            <img
-              src="/assets/images/alan.jpeg"
-              alt="house"
-              width="32"
-              height="32"
-              decoding="async"
-            />
-          </picture>
-          <span class="blog-author">{{ post.data.author }}</span>
-          <span aria-hidden="true" class="blog-dot"></span>
-          <!--Blog Date-->
-          <span class="blog-date">{{ post.date | postDate }}</span>
-        </div>
-        <h2 class="blog-h1">{{ post.data.title }}</h2>
-        <p class="blog-desc">{{ post.data.description }}</p>
-        <a href="{{ post.url }}" class="button">Continue Reading</a>
-      </div>
-    </article>
-    {%- endfor -%} {% endif %}
-  </div>
+    <div class="section-tight">
+        {% set posts = collections.writing %}
+        {% include "components/post-list.html" %}
+    </div>
 </div>
 {% endblock %}

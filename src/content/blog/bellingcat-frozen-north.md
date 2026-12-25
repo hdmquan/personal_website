@@ -12,6 +12,7 @@ tags:
   - osint
   - satellite-imagery
   - geospatial
+category: Research
 ---
 
 After a project digging up Hatsuki Yura’s career dating back to two decades ago from dead blogs, Wayback Machine, the lot (I’ll write about that another time), I got a taste for archaeological, detective-style work. I still hadn’t really heard of OSINT until this morning, when I lurked on Reddit and found out what Bellingcat is. People using public information to solve problems, exactly what I'm longing for. And better yet, they publish challenges I can try, so what would I be waiting for? Straight to the site I went.
@@ -56,7 +57,7 @@ I already had a date and time from the filename. With sun azimuth ~190° at 09:1
 ![Just me triangulate the thing](/assets/images/blog/bellingcat-frozen-north/suncalc-longitude-east.jpg)
 
 That points us at roughly 50°E longitude. To be safe I used a 45–55°E band for the search later.
-![Should be around here!](/assets/images/blog/bellingcat-frozen-north/suncalc-final.jpeg)
+![Should be around here!](/assets/images/blog/bellingcat-frozen-north/suncalc-longitude-band.jpg)
 
 ## The latitude
 

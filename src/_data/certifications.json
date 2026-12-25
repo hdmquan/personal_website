@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Databricks Certified Data Engineer Professional",
+    "issuer": "Databricks",
+    "logo": "/assets/images/certs/databricks.png",
+    "logoAlt": "Databricks logo",
+    "url": "https://credentials.databricks.com/701b600f-9188-48a0-84be-ca363db76061"
+  },
+  {
+    "name": "Claude Certified Architect \u2013 Foundations",
+    "issuer": "Anthropic",
+    "logo": "/assets/images/certs/anthropic.png",
+    "logoAlt": "Anthropic logo",
+    "url": "https://www.credly.com/badges/33da496e-b89f-467a-93fd-cb54cc188d1d/public_url"
+  },
+  {
+    "name": "AWS Certified Machine Learning \u2013 Specialty",
+    "issuer": "Amazon Web Services",
+    "logo": "/assets/images/certs/aws.png",
+    "logoAlt": "AWS logo",
+    "url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/f0b9bbad8fe745db8711748a5d1b1cfa"
+  }
+]

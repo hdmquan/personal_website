@@ -10,6 +10,7 @@ tags:
   - research
   - machine-learning
   - computer-vision
+category: Research
 ---
 Early 2020s, I joined a team working on launching high-altitude balloons (HABs) for an aerial remote sensing project. The launch were in rural Victoria, Australia and we built everything from payloads to telemetry. 
 

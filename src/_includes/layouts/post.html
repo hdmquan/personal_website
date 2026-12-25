@@ -1,53 +1,61 @@
-{% extends "layouts/base.html" %} {% block head %}
-<link rel="stylesheet" href="/assets/css/blog.css" />
-{% endblock %} {% block body %}
+{% extends "layouts/base.html" %}
 
-<!-- ============================================ -->
-<!--              Main Blog Content               -->
-<!-- ============================================ -->
-
-<div class="blog-container main-content-wrapper">
-  <!--Main content -->
-  <div class="main-content">
-    <!-- ============================================ -->
-    <!--                  Blog Article                -->
-    <!-- ============================================ -->
-
-    <article class="blog-article">
-      <!--Main Article Image-->
-      <picture class="blog-mainImage">
-        <img
-          src="{{ image }}"
-          alt="{{ imageAlt }}"
-          width="795"
-          height="400"
-          decoding="async"
-        />
-      </picture>
-
-      <!--Article Info-->
-      <div class="article-group">
-        <h1 class="blog-h1">{{ title }}</h1>
-        <div class="blog-authorGroup">
-          <!--Author Image-->
-          <picture class="blog-author-img">
-            <img
-              src="/assets/images/alan.jpeg"
-              alt="house"
-              width="32"
-              height="32"
-              decoding="async"
-            />
-          </picture>
-          <span class="blog-author">{{ author }}</span>
-          <span aria-hidden="true" class="blog-dot"></span>
-          <!--Blog Date-->
-          <span class="blog-date">{{ date | postDate }}</span>
+{% block body %}
+<article class="article">
+    <header class="article-header shell-narrow">
+        <div class="article-topbar">
+            <a class="text-cta" href="/blog/"><span aria-hidden="true">←</span> All writing</a>
+            <span class="mono-label">Field notes</span>
         </div>
-      </div>
-      <section id="blog-content">{{ content | safe }}</section>
-    </article>
-  </div>
-  <!-- End .main-content -->
-</div>
+
+        <h1 class="article-title">{{ title }}</h1>
+
+        {% if description %}
+        <p class="article-lede">{{ description }}</p>
+        {% endif %}
+
+        <div class="article-meta">
+            <time datetime="{{ page.date | isoDate }}">{{ page.date | postDate }}</time>
+            <span aria-hidden="true">·</span>
+            <span>{{ content | readingTime }} min read</span>
+            {% if updated %}
+            <span aria-hidden="true">·</span>
+            <span>Updated {{ updated | postDate }}</span>
+            {% endif %}
+        </div>
+
+        {% if category %}
+        <div class="article-tags">
+            <a class="tag-chip" href="/category/{{ category | slug }}/">{{ category }}</a>
+        </div>
+        {% endif %}
+    </header>
+
+    {% if image %}
+    <figure class="article-cover shell-narrow">
+        <img src="{{ image }}" alt="{{ imageAlt or '' }}" loading="eager" decoding="async" />
+    </figure>
+    {% endif %}
+
+    <div class="article-body shell-narrow">
+        <div class="prose">{{ content | safe }}</div>
+
+        {% set adj = collections.writing | adjacentPosts(page.url) %}
+        <nav class="post-nav" aria-label="More posts">
+            {% if adj.newer %}
+            <a class="post-nav-card" href="{{ adj.newer.url }}">
+                <span class="mono-label">← Newer</span>
+                <span class="post-nav-title">{{ adj.newer.data.title }}</span>
+            </a>
+            {% else %}<span></span>{% endif %}
+
+            {% if adj.older %}
+            <a class="post-nav-card right" href="{{ adj.older.url }}">
+                <span class="mono-label">Older →</span>
+                <span class="post-nav-title">{{ adj.older.data.title }}</span>
+            </a>
+            {% endif %}
+        </nav>
+    </div>
+</article>
 {% endblock %}

@@ -1,0 +1,23 @@
+[
+  {
+    "event": "DDD Melbourne",
+    "title": "Physics-Informed Neural Networks: Less Data, More Physics",
+    "displayDate": "September 2025",
+    "datetime": "2025-09",
+    "url": "https://www.youtube.com/watch?v=DP8pss-_6s8"
+  },
+  {
+    "event": "DDD Melbourne",
+    "title": "No ML is (Probably) the Best ML",
+    "displayDate": "December 2024",
+    "datetime": "2024-12",
+    "url": "https://www.youtube.com/watch?v=LDpGDlyv8W0"
+  },
+  {
+    "event": "AICamp Melbourne",
+    "title": "No ML is Probably the Best ML",
+    "displayDate": "March 2024",
+    "datetime": "2024-03",
+    "url": null
+  }
+]
