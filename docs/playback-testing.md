@@ -11,7 +11,7 @@ Record phone model, OS and browser versions, Safari/Chrome tab versus installed 
 3. Pause from the lock screen, wait at least 30 seconds, and resume. Confirm that deliberate pauses do not automatically restart on returning to the archive.
 4. Disconnect the network at track start, middle, and just before the end. Reconnect. Confirm no skipped track, duplicate advancement, or position reset.
 5. Repeat with a downloaded album offline and seek within tracks.
-6. If playback fails, return to the catalogue and select Settings → Download playback report before reloading. If a restart was necessary, the report can include the previous saved interruption/failure snapshot.
+6. If playback fails, return to the catalogue and open Settings, then long-press (or Shift-click) the build stamp at the bottom to download the playback report before reloading. If a restart was necessary, the report can include the previous saved interruption/failure snapshot. (Five quick taps on the build stamp toggles the opt-in next-UI preview for that browser only.)
 
 The report contains a bounded local event history, browser information, playback position, connectivity, visibility, and numeric media errors. It excludes track names, media URLs, and Last.fm credentials. No report is uploaded automatically. Verify file export on the target device; the desktop in-app browser did not expose a download-completion event during testing.
 

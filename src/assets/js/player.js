@@ -900,17 +900,15 @@
     if (playbackLog.length > 100) playbackLog.shift();
     if (['error', 'interrupted', 'failed', 'pagehide', 'interrupt-resume', 'background-hold', 'hold-retry'].includes(event)) save('playback-log', playbackLog);
   }
-  /* Hidden maintainer escape hatch — tap the build stamp in Settings five times quickly to
-     download the internal playback log. No visible UI; regular users never find it. */
+  /* Hidden maintainer controls on the build stamp in Settings:
+     - 5 quick taps toggle the next-UI preview boolean (localStorage 'yura-next-ui') and reload
+       the same /yura/ URL. Off by default, so regular visitors stay on the classic UI.
+     - Long-press (~900ms) or Shift+click downloads the internal playback log. */
   {
     const ver = document.getElementById('set-ver');
-    let taps = 0, tapT = 0;
-    ver?.addEventListener('click', () => {
-      const now = Date.now();
-      taps = (now - tapT < 1200) ? taps + 1 : 1;
-      tapT = now;
-      if (taps < 5) return;
-      taps = 0;
+    const UI_KEY = 'yura-next-ui';
+    let taps = 0, tapT = 0, holdT = null, held = false;
+    function exportPlaybackReport() {
       recordPlayback('report');
       const report = { version: 'playback-recovery-3', browser: navigator.userAgent,
         standalone: window.matchMedia('(display-mode: standalone)').matches || !!navigator.standalone,
@@ -920,6 +918,29 @@
       document.body.appendChild(link); link.click(); link.remove();
       toast('Playback report prepared');
       setTimeout(() => URL.revokeObjectURL(url), 10000);
+    }
+    ver?.addEventListener('pointerdown', () => {
+      held = false;
+      clearTimeout(holdT);
+      holdT = setTimeout(() => { held = true; taps = 0; exportPlaybackReport(); }, 900);
+    });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(ev =>
+      ver?.addEventListener(ev, () => clearTimeout(holdT)));
+    ver?.addEventListener('click', (e) => {
+      if (held) { held = false; return; }
+      if (e.shiftKey) { taps = 0; exportPlaybackReport(); return; }
+      const now = Date.now();
+      taps = (now - tapT < 1200) ? taps + 1 : 1;
+      tapT = now;
+      if (taps < 5) return;
+      taps = 0;
+      let next = true;
+      try {
+        next = localStorage.getItem(UI_KEY) !== '1';
+        localStorage.setItem(UI_KEY, next ? '1' : '0');
+      } catch (err) {}
+      toast(next ? 'Switching to new UI…' : 'Switching to classic UI…');
+      setTimeout(() => location.reload(), 350);
     });
   }
   window.addEventListener('pagehide', () => { recordPlayback('pagehide'); saveNowPlaying(); });

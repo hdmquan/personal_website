@@ -74,7 +74,9 @@ self.addEventListener('fetch', e => {
   }
 
   const isPlayerPage = u.pathname === '/yura' || u.pathname.startsWith('/yura/');
-  const isPlayerAsset = SHELL.includes(u.pathname) || u.pathname.startsWith('/assets/catalogs/');
+  const isPlayerAsset = SHELL.includes(u.pathname) || u.pathname.startsWith('/assets/catalogs/') ||
+    u.pathname.startsWith('/assets/yura/') || u.pathname === '/assets/css/yura-next.css' ||
+    u.pathname === '/assets/js/yura-shell-boot.js';
   if (!isPlayerPage && !isPlayerAsset) return;
 
   // Network-first, bounded: fresh code on every online open, cached copy within ~2.5s on a dead
