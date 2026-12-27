@@ -628,6 +628,16 @@ eleventyExcludeFromCollections: true
     if (libA) libA.addEventListener('click', function () { tabA.click(); });
     if (libO) libO.addEventListener('click', function () { tabO.click(); });
     // Bubble-phase stop on #yura-hero: tab target listeners run first, click never reaches document outside-close handlers
+    var brandLink = document.querySelector('.topbar .brand-link');
+    if (brandLink) brandLink.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (shelfEl && shelfEl.hidden) {
+        var backBtn = document.getElementById('back-btn');
+        if (backBtn) backBtn.click();
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
     var heroEl = document.getElementById('yura-hero');
     if (heroEl) heroEl.addEventListener('click', function (e) { e.stopPropagation(); });
     if (tabA) new MutationObserver(syncLib).observe(tabA, { attributes: true, attributeFilter: ['aria-selected', 'class'] });
@@ -703,8 +713,8 @@ eleventyExcludeFromCollections: true
         var sec = Number(a.album_seconds) || (a.tracks || []).reduce(function (s, t) { return s + (Number(t.dur) || 0); }, 0);
         var min = sec > 0 ? Math.max(1, Math.round(sec / 60)) : null;
         var year = a.year || (a.date ? String(a.date).slice(0, 4) : '');
-        var text = year && min ? (year + ' \u2022 ' + min + ' min') : (year || (min ? min + ' min' : ''));
-        return { text: text, full: a.title || '' };
+        var text = year && min ? (year + ' \u00B7 ' + min + ' min') : (year || (min ? min + ' min' : ''));
+        return { text: text, year: year, min: min, full: a.title || '' };
       });
       syncCardSubs();
     }).catch(function () {});
@@ -718,7 +728,19 @@ eleventyExcludeFromCollections: true
         var info = albumInfo[idx];
         if (!info) continue;
         var sub = card.querySelector('.alb-sub');
-        if (sub && sub.textContent !== info.text) sub.textContent = info.text;
+        if (sub && sub.textContent !== info.text) {
+          if (info.year && info.min) {
+            sub.textContent = '';
+            sub.appendChild(document.createTextNode(info.year + ' '));
+            var dot = document.createElement('span');
+            dot.className = 'alb-dot';
+            dot.textContent = '\u00B7';
+            sub.appendChild(dot);
+            sub.appendChild(document.createTextNode(' ' + info.min + ' min'));
+          } else {
+            sub.textContent = info.text;
+          }
+        }
         if (info.full && card.getAttribute('title') !== info.full) card.setAttribute('title', info.full);
       }
     }
