@@ -260,7 +260,7 @@ html::-webkit-scrollbar-thumb { background: rgba(150, 110, 130, 0.28); border: 2
   margin: .26rem 0 0 !important; min-height: 0 !important;
   color: var(--text); text-align: left; letter-spacing: .01em;
 }
-#shelf .alb-dot { font-size: .48em; vertical-align: .06em; opacity: .75; }
+#shelf .alb-dot { font-size: .7em; vertical-align: .03em; opacity: .85; }
 #shelf .alb-sub {
   display: block !important;
   font-family: var(--mincho); font-weight: 600; font-size: .82rem; line-height: 1.35;
@@ -567,7 +567,7 @@ body .np-c-play:hover { background: var(--accent-hi); box-shadow: none; }
   .topbar-inner { display: flex; align-items: center; justify-content: flex-start; gap: 8px; }
   .pinyon-brand.brand-link { flex: none; justify-self: auto; }
   .topbar-icons { margin-left: auto; }
-  .brand-svg { height: 32px; }
+  .brand-svg { height: clamp(28px, 10vw, 36px); }
   .topbar-search { display: none; }
   #search-toggle-btn { display: inline-flex; }
   .topbar.album-mode .topbar-search, .topbar.album-mode #search-toggle-btn,
@@ -581,16 +581,12 @@ body .np-c-play:hover { background: var(--accent-hi); box-shadow: none; }
 }
 
 @media (max-width: 559px) {
-  .brand-svg { height: 27px; }
   .topbar:not(.album-mode) .topbar-icons > #top-btn { display: none !important; }
   #search-toggle-btn, #filter-btn, #top-btn { width: 36px; height: 36px; }
   .topbar-icons { gap: 5px; }
   .fp-settings-link { display: inline-flex; }
 }
 
-@media (max-width: 340px) {
-  .brand-svg { height: 23px; }
-}
 
 /* Mobile album actions: square Play + Shuffle icons instead of wide text buttons */
 @media (max-width: 600px) {
