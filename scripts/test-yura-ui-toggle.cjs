@@ -92,4 +92,9 @@ for (const [label, html] of [['classic', classicHtml], ['next', nextHtml]]) {
   assert.deepEqual(missing, [], `${label} shell missing player.js IDs: ${missing.join(', ')}`);
 }
 
+const baseCss = fs.readFileSync('src/assets/css/yura.css', 'utf8');
+const blanketIdx = baseCss.indexOf('#queue-panel *, #yura-page * { overscroll-behavior: none; }');
+const overrideIdx = baseCss.indexOf('#queue-panel .np-queue-scroll *,');
+assert(blanketIdx >= 0 && overrideIdx > blanketIdx, 'queue scroll descendants reset overscroll-behavior after blanket rule');
+
 console.log('Yura UI toggle and shell contract checks passed');

@@ -79,6 +79,12 @@ img { -webkit-user-drag: none; -webkit-touch-callout: none; }
   #queue-panel *, #yura-page * { overscroll-behavior: none; }
   input, select, textarea { font-size: max(16px, 1rem); }
 }
+/* Queue scroller: keep overscroll-behavior ONLY on the scroller itself. Applying none to every
+   descendant creates non-scrollable compositor scroll nodes on rows/labels that grab touch pans,
+   fire pointercancel immediately, and block chaining to .np-queue-scroll — zero queue scroll. */
+#queue-panel .np-queue-scroll { overscroll-behavior-x: none; overscroll-behavior-y: contain; }
+#queue-panel .np-queue-scroll *,
+#queue-panel .q-item, #queue-panel .q-row { overscroll-behavior: auto; }
 #yura-page { min-height: 100vh; padding-bottom: 8.5rem; overscroll-behavior: none; }
 
 /* ── Page-load reveal (one orchestrated moment) ──── */
