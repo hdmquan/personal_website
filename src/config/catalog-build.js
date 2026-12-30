@@ -128,6 +128,8 @@ const SLUG_OVERRIDE = {
   '東方万能飲薬': 'touhou-bannou-inyaku',
   '東方年柄年中': 'touhou-nengaranenjuu',
   'だってしょうがないじゃない': 'datte-shouganai-janai',
+  '玻璃の花葬園': 'hari-no-kasouen',
+  '花冠の追憶譜': 'kakan-no-tsuiokufu',
   'もじもじ ちびっ子魔法学園 ～痛くしちゃイヤだョ～': 'mojimoji-chibikko-mahou-gakuen',
   // messy mixed titles whose auto-extracted latin fragment is a poor slug
   'ゆらわーるど -Honey Bee-': 'yura-world-honey-bee',

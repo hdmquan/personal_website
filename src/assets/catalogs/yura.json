@@ -1,8 +1,8 @@
 {
   "artist": "葉月ゆら",
   "base_url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev",
-  "album_count": 109,
-  "track_count": 1077,
+  "album_count": 111,
+  "track_count": 1101,
   "albums": [
     {
       "album": "Aqua Forest",
@@ -28564,16 +28564,570 @@
           }
         }
       ]
+    },
+    {
+      "album": "玻璃の花葬園",
+      "title": "玻璃の花葬園",
+      "year": "2026",
+      "date": "2026-12-30",
+      "cover": "covers/玻璃の花葬園.jpg",
+      "cover_url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/covers-opt/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92.avif",
+      "album_seconds": 2773,
+      "genres": [
+        "Pop"
+      ],
+      "release_types": [
+        "albums"
+      ],
+      "tracks": [
+        {
+          "track": "01",
+          "title": "Nostalgia",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-01 Nostalgia.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-01%20Nostalgia.mp3",
+          "dur": 78,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "02",
+          "title": "花葬献心",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-02 花葬献心.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-02%20%E8%8A%B1%E8%91%AC%E7%8C%AE%E5%BF%83.mp3",
+          "dur": 198,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "sioborn"
+            ],
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "03",
+          "title": "高嶺の薔薇",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-03 高嶺の薔薇.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-03%20%E9%AB%98%E5%B6%BA%E3%81%AE%E8%96%94%E8%96%87.mp3",
+          "dur": 228,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "あ子"
+            ],
+            "music": [
+              "あ子"
+            ],
+            "arrange": [
+              "あ子"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ],
+            "notes": "MIX: Drop"
+          }
+        },
+        {
+          "track": "04",
+          "title": "金細工師と白百合",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-04 金細工師と白百合.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-04%20%E9%87%91%E7%B4%B0%E5%B7%A5%E5%B8%AB%E3%81%A8%E7%99%BD%E7%99%BE%E5%90%88.mp3",
+          "dur": 218,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "葉月ゆら"
+            ],
+            "music": [
+              "松岡美弥子"
+            ],
+            "arrange": [
+              "松岡美弥子"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ],
+            "notes": "MIX: Drop"
+          }
+        },
+        {
+          "track": "05",
+          "title": "Hymn of Lavendula",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-05 Hymn of Lavendula.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-05%20Hymn%20of%20Lavendula.mp3",
+          "dur": 322,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "葉月ゆら"
+            ],
+            "music": [
+              "オッカ"
+            ],
+            "arrange": [
+              "オッカ"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "06",
+          "title": "気高き華への狂奏",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-06 気高き華への狂奏.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-06%20%E6%B0%97%E9%AB%98%E3%81%8D%E8%8F%AF%E3%81%B8%E3%81%AE%E7%8B%82%E5%A5%8F.mp3",
+          "dur": 199,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "葉月ゆら"
+            ],
+            "music": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "arrange": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "07",
+          "title": "Reliquary",
+          "instrumental": false,
+          "file": "audio/玻璃の花葬園/1-07 Reliquary.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-07%20Reliquary.mp3",
+          "dur": 370,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "08",
+          "title": "花葬献心 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/玻璃の花葬園/1-08 花葬献心 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-08%20%E8%8A%B1%E8%91%AC%E7%8C%AE%E5%BF%83%20%5BInstrumental%5D.mp3",
+          "dur": 196,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "09",
+          "title": "高嶺の薔薇 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/玻璃の花葬園/1-09 高嶺の薔薇 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-09%20%E9%AB%98%E5%B6%BA%E3%81%AE%E8%96%94%E8%96%87%20%5BInstrumental%5D.mp3",
+          "dur": 227,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "あ子"
+            ],
+            "arrange": [
+              "あ子"
+            ]
+          }
+        },
+        {
+          "track": "10",
+          "title": "金細工師と白百合 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/玻璃の花葬園/1-10 金細工師と白百合 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-10%20%E9%87%91%E7%B4%B0%E5%B7%A5%E5%B8%AB%E3%81%A8%E7%99%BD%E7%99%BE%E5%90%88%20%5BInstrumental%5D.mp3",
+          "dur": 217,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "松岡美弥子"
+            ],
+            "arrange": [
+              "松岡美弥子"
+            ]
+          }
+        },
+        {
+          "track": "11",
+          "title": "Hymn of Lavendula [Instrumental]",
+          "instrumental": true,
+          "file": "audio/玻璃の花葬園/1-11 Hymn of Lavendula [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-11%20Hymn%20of%20Lavendula%20%5BInstrumental%5D.mp3",
+          "dur": 321,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "オッカ"
+            ],
+            "arrange": [
+              "オッカ"
+            ]
+          }
+        },
+        {
+          "track": "12",
+          "title": "気高き華への狂奏 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/玻璃の花葬園/1-12 気高き華への狂奏 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E7%8E%BB%E7%92%83%E3%81%AE%E8%8A%B1%E8%91%AC%E5%9C%92/1-12%20%E6%B0%97%E9%AB%98%E3%81%8D%E8%8F%AF%E3%81%B8%E3%81%AE%E7%8B%82%E5%A5%8F%20%5BInstrumental%5D.mp3",
+          "dur": 199,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "arrange": [
+              "塚越雄一朗(NanosizeMir)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "album": "花冠の追憶譜",
+      "title": "花冠の追憶譜",
+      "year": "2026",
+      "date": "2026-12-30",
+      "cover": "covers/花冠の追憶譜.jpg",
+      "cover_url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/covers-opt/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C.avif",
+      "album_seconds": 3020,
+      "genres": [
+        "Pop"
+      ],
+      "release_types": [
+        "albums"
+      ],
+      "tracks": [
+        {
+          "track": "01",
+          "title": "Requiescence",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-01 Requiescence.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-01%20Requiescence.mp3",
+          "dur": 73,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "02",
+          "title": "花想献身",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-02 花想献身.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-02%20%E8%8A%B1%E6%83%B3%E7%8C%AE%E8%BA%AB.mp3",
+          "dur": 233,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "sioborn"
+            ],
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "03",
+          "title": "罪の味",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-03 罪の味.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-03%20%E7%BD%AA%E3%81%AE%E5%91%B3.mp3",
+          "dur": 244,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "あ子"
+            ],
+            "music": [
+              "あ子"
+            ],
+            "arrange": [
+              "あ子"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ],
+            "notes": "MIX: Drop"
+          }
+        },
+        {
+          "track": "04",
+          "title": "白百合と金細工師",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-04 白百合と金細工師.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-04%20%E7%99%BD%E7%99%BE%E5%90%88%E3%81%A8%E9%87%91%E7%B4%B0%E5%B7%A5%E5%B8%AB.mp3",
+          "dur": 276,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "葉月ゆら"
+            ],
+            "music": [
+              "松岡美弥子"
+            ],
+            "arrange": [
+              "松岡美弥子"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ],
+            "notes": "MIX: Drop"
+          }
+        },
+        {
+          "track": "05",
+          "title": "Lavendula Nocturne",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-05 Lavendula Nocturne.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-05%20Lavendula%20Nocturne.mp3",
+          "dur": 313,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "葉月ゆら"
+            ],
+            "music": [
+              "オッカ"
+            ],
+            "arrange": [
+              "オッカ"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "06",
+          "title": "白い荷馬車と希望の花",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-06 白い荷馬車と希望の花.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-06%20%E7%99%BD%E3%81%84%E8%8D%B7%E9%A6%AC%E8%BB%8A%E3%81%A8%E5%B8%8C%E6%9C%9B%E3%81%AE%E8%8A%B1.mp3",
+          "dur": 225,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "lyrics": [
+              "葉月ゆら"
+            ],
+            "music": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "arrange": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "vocals": [
+              "葉月ゆら"
+            ]
+          }
+        },
+        {
+          "track": "07",
+          "title": "Elysium",
+          "instrumental": false,
+          "file": "audio/花冠の追憶譜/1-07 Elysium.mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-07%20Elysium.mp3",
+          "dur": 366,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "08",
+          "title": "花想献身 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/花冠の追憶譜/1-08 花想献身 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-08%20%E8%8A%B1%E6%83%B3%E7%8C%AE%E8%BA%AB%20%5BInstrumental%5D.mp3",
+          "dur": 233,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "やっすん"
+            ],
+            "arrange": [
+              "やっすん"
+            ]
+          }
+        },
+        {
+          "track": "09",
+          "title": "罪の味 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/花冠の追憶譜/1-09 罪の味 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-09%20%E7%BD%AA%E3%81%AE%E5%91%B3%20%5BInstrumental%5D.mp3",
+          "dur": 244,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "あ子"
+            ],
+            "arrange": [
+              "あ子"
+            ]
+          }
+        },
+        {
+          "track": "10",
+          "title": "白百合と金細工師 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/花冠の追憶譜/1-10 白百合と金細工師 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-10%20%E7%99%BD%E7%99%BE%E5%90%88%E3%81%A8%E9%87%91%E7%B4%B0%E5%B7%A5%E5%B8%AB%20%5BInstrumental%5D.mp3",
+          "dur": 275,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "松岡美弥子"
+            ],
+            "arrange": [
+              "松岡美弥子"
+            ]
+          }
+        },
+        {
+          "track": "11",
+          "title": "Lavendula Nocturne [Instrumental]",
+          "instrumental": true,
+          "file": "audio/花冠の追憶譜/1-11 Lavendula Nocturne [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-11%20Lavendula%20Nocturne%20%5BInstrumental%5D.mp3",
+          "dur": 313,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "オッカ"
+            ],
+            "arrange": [
+              "オッカ"
+            ]
+          }
+        },
+        {
+          "track": "12",
+          "title": "白い荷馬車と希望の花 [Instrumental]",
+          "instrumental": true,
+          "file": "audio/花冠の追憶譜/1-12 白い荷馬車と希望の花 [Instrumental].mp3",
+          "url": "https://pub-35c05111c2ae48c18bfe65c07895af75.r2.dev/audio/%E8%8A%B1%E5%86%A0%E3%81%AE%E8%BF%BD%E6%86%B6%E8%AD%9C/1-12%20%E7%99%BD%E3%81%84%E8%8D%B7%E9%A6%AC%E8%BB%8A%E3%81%A8%E5%B8%8C%E6%9C%9B%E3%81%AE%E8%8A%B1%20%5BInstrumental%5D.mp3",
+          "dur": 225,
+          "genres": [
+            "Pop"
+          ],
+          "staff": {
+            "music": [
+              "塚越雄一朗(NanosizeMir)"
+            ],
+            "arrange": [
+              "塚越雄一朗(NanosizeMir)"
+            ]
+          }
+        }
+      ]
     }
   ],
   "stats": {
-    "tracks": 1077,
-    "vocal_tracks": 814,
-    "vocal_minutes": 2867,
-    "calculated_at": "2026-10-30"
+    "tracks": 1101,
+    "vocal_tracks": 828,
+    "vocal_minutes": 2923,
+    "calculated_at": "2026-12-30"
   },
   "release_counts": {
-    "albums": 109,
+    "albums": 111,
     "singles": 0,
     "others": 66
   }
