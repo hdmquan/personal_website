@@ -199,9 +199,15 @@ html::-webkit-scrollbar-thumb { background: rgba(150, 110, 130, 0.28); border: 2
 #filter-pop .seg-btn.active { background: var(--rose-soft); color: var(--accent); }
 
 .fp-block { display: flex; flex-direction: column; gap: 7px; }
-.year-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .3rem; }
-.year-cell { border-radius: 0; border-color: var(--gilt-hair); color: var(--text-2); font-family: var(--mincho); font-weight: 600; font-size: .8rem; }
-.year-cell.active { border-color: var(--accent); color: var(--accent); background: var(--rose-soft); }
+.year-trigger, .year-clear { border-radius: 0; border-color: var(--gilt-hair); color: var(--text-2); font-family: var(--mincho); font-weight: 600; font-size: .84rem; letter-spacing: 0; }
+.year-trigger:hover, .year-clear:hover { border-color: var(--gilt-soft); color: var(--text); background: var(--rose-soft); }
+.year-trigger.has-value, .year-trigger[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); background: var(--rose-soft); }
+.year-clear:hover { border-color: var(--accent); color: var(--accent); }
+.year-range::-webkit-slider-runnable-track { border-radius: 0; }
+.year-range::-webkit-slider-thumb { border-radius: 0; }
+.year-range::-moz-range-track, .year-range::-moz-range-progress { border-radius: 0; }
+.year-range::-moz-range-thumb { border-radius: 0; }
+.year-range-ends { font-family: var(--mincho); font-weight: 600; font-size: .72rem; letter-spacing: .02em; text-transform: none; }
 
 .fp-switch { cursor: pointer; position: relative; }
 .fp-switch input:checked ~ .sw { background: var(--accent); }
@@ -328,6 +334,7 @@ html::-webkit-scrollbar-thumb { background: rgba(150, 110, 130, 0.28); border: 2
 .set-note, .set-storage, .set-ver, .set-clear, .set-install { font-family: var(--mincho); font-weight: 600; letter-spacing: 0; text-transform: none; }
 .set-note { font-size: .8rem; color: var(--text-3); }
 .set-storage, .set-ver { font-size: .74rem; color: var(--text-3); opacity: 1; }
+.set-ver { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .set-install, .set-clear { border-radius: 0; border-color: var(--gilt-hair); font-size: .84rem; color: var(--text-2); }
 .set-foot { border-top-color: var(--rule); flex-wrap: wrap; }
 

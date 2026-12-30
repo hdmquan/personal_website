@@ -551,19 +551,60 @@
   const albGenres = a => a.genres || [];                    // album-level top-level genres
   const trkHasGenre = t => !genreFilter || (t.genres||[]).includes(genreFilter);
   function buildFilters() {
-    // Year — our own tap grid (5 across) instead of a native <select>, so there's no OS picker to
-    // scroll through and every year is one tap away. "All" clears the filter.
+    // Year — a compact trigger showing "All" or the selected year. Clicking it reveals a slider
+    // below (0 = All, then every year oldest → newest); the X button resets to All.
     const ygrid = $('#year-grid');
     if (ygrid) {
-      const years = [...new Set(ALB.map(yearOf).filter(Boolean))].sort((a, b) => b - a);
-      ygrid.innerHTML = `<button type="button" class="year-cell active" data-year="">All</button>` +
-        years.map(y => `<button type="button" class="year-cell" data-year="${y}">${y}</button>`).join('');
-      ygrid.addEventListener('click', e => {
-        const btn = e.target.closest('.year-cell'); if (!btn) return;
-        yearFilter = btn.dataset.year;
-        ygrid.querySelectorAll('.year-cell').forEach(b => b.classList.toggle('active', b.dataset.year === yearFilter));
-        updateFilterBadge(); renderShelf();
+      const years = [...new Set(ALB.map(yearOf).filter(Boolean))].sort((a, b) => a - b);
+      const yearAt = v => (v > 0 && years[v - 1]) || '';
+      ygrid.innerHTML = `
+        <div class="year-control">
+          <button type="button" class="year-trigger" aria-expanded="false" aria-controls="year-slider" aria-label="Filter by year">
+            <span class="year-trigger-label">All</span>
+            <svg class="year-trigger-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <button type="button" class="year-clear" aria-label="Clear year filter" title="Show all years" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="year-slider" id="year-slider" hidden>
+          <input type="range" class="year-range" id="year-range" min="0" max="${years.length}" step="1" value="0" aria-label="Year" />
+          <div class="year-range-ends"><span>All</span><span>${years.length ? years[years.length - 1] : ''}</span></div>
+        </div>`;
+      const trigger = ygrid.querySelector('.year-trigger');
+      const label = ygrid.querySelector('.year-trigger-label');
+      const clearBtn = ygrid.querySelector('.year-clear');
+      const sliderWrap = ygrid.querySelector('.year-slider');
+      const range = ygrid.querySelector('.year-range');
+      function syncYearUI() {
+        const y = yearAt(Number(range.value));
+        label.textContent = y || 'All';
+        trigger.classList.toggle('has-value', !!y);
+        clearBtn.hidden = !y;
+        range.setAttribute('aria-valuetext', y || 'All');
+      }
+      function applyYear(v) {
+        range.value = String(v);
+        yearFilter = yearAt(v);
+        syncYearUI();
+        updateFilterBadge();
+        renderShelf();
+      }
+      trigger.addEventListener('click', e => {
+        e.stopPropagation();
+        const open = sliderWrap.hidden;
+        sliderWrap.hidden = !open;
+        trigger.setAttribute('aria-expanded', String(open));
       });
+      range.addEventListener('input', () => applyYear(Number(range.value)));
+      clearBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        applyYear(0);
+        sliderWrap.hidden = true;
+        trigger.setAttribute('aria-expanded', 'false');
+      });
+      sliderWrap.addEventListener('click', e => e.stopPropagation());
+      syncYearUI();
     }
 
     const gsel = $('#genre-filter');
