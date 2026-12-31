@@ -1,0 +1,49 @@
+{{Album
+ | title = 幻恋楼閣談集
+ | artist = Yura Hatsuki
+ | released = 31 December 2011
+ | image = [[File:Yura Hatsuki - 幻恋楼閣談集.jpg|250px]]
+ | genre = Electronic, Pop, Stage & Screen
+ | catalogue = ROSE-003
+ | event = C81
+}}
+[https://hatukiyura.sakura.ne.jp/genren/ ''幻恋楼閣談集''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2011. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/genren/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "金魚恋想歌" also appears on [[金魚恋想歌]].
+
+== Track listing ==
+{{Tracks
+|track 1=這出る物達の宴
+|writer 1=Composition: キラ星ひかる / Arrangement: キラ星ひかる
+|length 1=2:22
+|track 2=夕闇ノ殺メ唄
+|writer 2=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 2=3:54
+|track 3=金魚恋想歌
+|writer 3=Lyrics: 葉月ゆら, たまごまご / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 3=5:10
+|track 4=独毒
+|writer 4=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 4=4:40
+|track 5=紅
+|writer 5=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 5=4:07
+|track 6=願い唄
+|writer 6=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 6=5:44
+|track 7=儚き華達の終焉
+|writer 7=Composition: キラ星ひかる / Arrangement: キラ星ひかる
+|length 7=2:00
+|total length=27:57
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/genren/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 幻恋楼閣談集 -->
+[[Category:Albums]]

@@ -1,0 +1,56 @@
+{{Album
+ | title = Phantom of the Flame
+ | artist = Yura Hatsuki
+ | released = 25 October 2015
+ | image = [[File:Yura Hatsuki - Phantom of the Flame.jpg|250px]]
+ | genre = Pop, Rock, Stage & Screen
+ | catalogue = SEFU-008
+ | event = M3-36
+}}
+[https://hatukiyura.sakura.ne.jp/phantomflame/ ''Phantom of the Flame''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 25 October 2015. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/phantomflame/ Official release information]</ref>
+
+
+== Background ==
+Yura described ''Phantom of the Flame'' in two ways during the week before M3. She first called it a kayō-jazz-flavoured album, then presented it as a dark Märchen CD by 清風明月.<ref>[https://x.com/yura_hatuki/status/656121138481795072 Yura's special-site announcement, 19 October 2015]</ref><ref>[https://x.com/yura_hatuki/status/657528426136342528 Yura's M3 announcement, 23 October 2015]</ref> A preview was published through Yura's SoundCloud on 16 October.<ref>[https://x.com/yura_hatuki/status/656037204104314880 Yura's preview announcement, 16 October 2015]</ref>
+== Other appearances ==
+* A version of "Wicked" also appears on [[WICKED]].
+
+== Track listing ==
+{{Tracks
+|track 1=薄羽蜉蝣
+|writer 1=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=4:14
+|track 2=螺旋式ノスタルジー
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:17
+|track 3=Dark Prince
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=4:19
+|track 4=菫ノ宴
+|writer 4=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=0:39
+|track 5=Wicked
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=4:13
+|track 6=Phantom of the Flame
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:03
+|track 7=朱の宵月
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:31
+|total length=22:16
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/phantom-of-the-flame}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/phantomflame/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Phantom of the Flame -->
+[[Category:Albums]]

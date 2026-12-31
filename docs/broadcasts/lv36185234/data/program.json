@@ -1,0 +1,64 @@
+{
+  "program_id": "lv36185234",
+  "title": "歌い手：葉月ゆら　と　絵師：朽木キリヒト（くろみん）が忘年会的に同人とか色々なことを雑談してます。",
+  "description": "歌い手：葉月ゆら　と　絵師：朽木キリヒトが一年を振り返って雑談してますか。おとめちっくに。",
+  "status": "ENDED",
+  "provider_type": "community",
+  "supplier": {
+    "name": "葉月ゆら",
+    "page_url": "https://www.nicovideo.jp/user/13052309",
+    "program_provider_id": "13052309",
+    "account_type": "premium"
+  },
+  "open_time_unix": 1293716281,
+  "begin_time_unix": 1293716313,
+  "end_time_unix": 1293718113,
+  "vpos_base_time_unix": 1293716281,
+  "statistics": {
+    "watchCount": 59,
+    "commentCount": 88,
+    "timeshiftReservationCount": 0
+  },
+  "tags": [
+    {
+      "text": "一般(その他)",
+      "type": "category",
+      "locked": true
+    },
+    {
+      "text": "エセ外国人？",
+      "type": "",
+      "locked": false
+    },
+    {
+      "text": "1枠目は音量調整が鉄板な放送",
+      "type": "",
+      "locked": false
+    },
+    {
+      "text": "ぷん",
+      "type": "",
+      "locked": false
+    },
+    {
+      "text": "今回は調整ほぼ不要。",
+      "type": "",
+      "locked": false
+    }
+  ],
+  "watch_page_url": "https://live.nicovideo.jp/watch/lv36185234",
+  "gate_page_url": "https://live.nicovideo.jp/gate/lv36185234",
+  "thumbnail": {
+    "small": "https://secure-dcdn.cdn.nimg.jp/comch/community-icon/64x64/404.jpg"
+  },
+  "media_server_type": "DMC",
+  "is_private": false,
+  "comment_follower_only_mode": {
+    "isEnabled": false
+  },
+  "has_archive_in_metadata": false,
+  "begin_jst": "2010-12-30 22:38:33 JST",
+  "end_jst": "2010-12-30 23:08:33 JST",
+  "open_jst": "2010-12-30 22:38:01 JST",
+  "duration_seconds": 1800
+}

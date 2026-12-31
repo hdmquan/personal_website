@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Felsic Mirage.jpg
+ | title = Felsic Mirage
+ | circle = [[EastNewSound]]
+ | released = 14 August 2010
+ | catalogue = ENS-0009
+}}
+''Felsic Mirage'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 78 on 14 August 2010. Yura sings “nothing guilty”, track 2, arranged by 黒鳥 with lyrics by くまりす.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Titleless Sights
+|-
+| 2 || nothing guilty
+|-
+| 3 || 終奏叙情曲 -lycoris-
+|-
+| 4 || 花は幻想の果てに
+|-
+| 5 || アクセル・オーバー
+|-
+| 6 || 囚-トラワレ-
+|-
+| 7 || etching summary
+|-
+| 8 || Lazy kiss
+|-
+| 9 || intense
+|-
+| 10 || 幽音絶花、繚乱ノ彩
+|-
+| 11 || White Wish
+|-
+| 12 || princess coronation
+|}
+
+== References ==
+* [https://musicbrainz.org/release/e309ec7f-7a6d-4017-bfb0-2b1c7b04d49e MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

@@ -1,0 +1,10 @@
+<infobox type="Song">
+<title source="name"/>
+<image source="image"><caption source="imagecaption"/></image>
+<data source="artist"><label>Artist</label></data>
+<data source="released"><label>Released</label></data>
+<data source="album"><label>Release</label></data>
+</infobox>
+<noinclude>
+This is the infobox used on song pages.
+</noinclude>

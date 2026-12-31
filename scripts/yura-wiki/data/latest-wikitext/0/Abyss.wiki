@@ -1,0 +1,65 @@
+{{Album
+ | title = Abyss
+ | artist = Yura Hatsuki
+ | released = 31 December 2025
+ | image = [[File:Yura Hatsuki - Abyss.jpg|250px]]
+ | genre = Classical, Pop, Electronic, Stage & Screen
+ | catalogue = HATU-064 or HATU-065
+ | event = C107
+}}
+[https://hatukiyura.sakura.ne.jp/abyss/ ''Abyss''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2025. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/abyss/ Official release information]</ref>
+
+== Related release ==
+''Abyss'' was released with [[Luminous|''Luminous'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=魔陣
+|writer 1=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 1=1:07
+|track 2=プリマ
+|writer 2=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 2=3:28
+|track 3=敬虔なる背信者の聖典
+|writer 3=Lyrics: sioborn / Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 3=3:02
+|track 4=無垢なる聖約
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=4:20
+|track 5=Desert Rose
+|writer 5=Lyrics: 葉月ゆら / Composition: 松岡美弥子 / Arrangement: 松岡美弥子 / Vocals: 葉月ゆら
+|length 5=3:27
+|track 6=FAKE LAND
+|writer 6=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 6=3:33
+|track 7=黒憧の光
+|writer 7=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 7=1:33
+|track 8=プリマ Instrumental
+|length 8=3:28
+|track 9=敬虔なる背信者の聖典 Instrumental
+|length 9=3:03
+|track 10=無垢なる聖約 Instrumental
+|length 10=4:20
+|track 11=Desert Rose Instrumental
+|length 11=3:26
+|track 12=FAKE LAND Instrumental
+|length 12=3:32
+|total length=38:20
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yurahatuki/abyss}}
+
+{{#ev:youtube|r3fbBHceeXA}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/abyss/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Abyss -->
+[[Category:Albums]]

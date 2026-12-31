@@ -1,0 +1,18 @@
+{{Infobox song
+ | name = Dance & Chance
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 2007
+ | type = Game song
+ | album = CRハイパー海物語
+}}
+
+"Dance & Chance" is a song for ''CRハイパー海物語''. Yura is credited for vocals.<ref name="works">[https://hatukiyura.sakura.ne.jp/works.html Yura's official works list]</ref>
+
+== References ==
+<references />
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

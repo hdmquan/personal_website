@@ -1,0 +1,46 @@
+{{Album
+ | title = Gothika III
+ | artist = Yura Hatsuki
+ | released = 31 December 2013
+ | image = [[File:Yura Hatsuki - Gothika III.jpg|250px]]
+ | genre = Pop, Rock, Electronic
+ | catalogue = HATU-018
+ | event = C85
+}}
+[https://hatukiyura.sakura.ne.jp/gothikanew/ ''Gothika III''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2013. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/gothikanew/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=ネクロフィリア・ロマンサー
+|writer 1=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 1=4:01
+|track 2=蜜纏いし白の姫君 ～Snow White～
+|writer 2=Lyrics: 葉月ゆら / Composition: 白戸佑輔 / Arrangement: 白戸佑輔 / Vocals: 葉月ゆら / Chorus: 白戸佑輔
+|length 2=5:31
+|track 3=スリークイーンズ
+|writer 3=Lyrics: いーえるＰ / Composition: いーえるＰ / Arrangement: いーえるＰ / Vocals: このり・葉月ゆら
+|length 3=5:07
+|track 4=フタリゴト
+|writer 4=Lyrics: 海兎(EastNewSound) / Composition: 黒鳥(EastNewSound) / Arrangement: 黒鳥(EastNewSound) / Vocals: 葉月ゆら
+|length 4=6:34
+|track 5=聖痕サクリファイス
+|writer 5=Lyrics: 葉月ゆら / Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 5=4:32
+|track 6=双星と立ち枯れの森
+|writer 6=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 6=3:58
+|track 7=イノチ蝕ムアイ
+|writer 7=Lyrics: 葉月ゆら / Composition: 松本慎一郎 / Arrangement: 松本慎一郎 / Vocals: 葉月ゆら
+|length 7=4:22
+|total length=34:05
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/gothikanew/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Gothika III -->
+[[Category:Albums]]

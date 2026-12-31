@@ -1,0 +1,63 @@
+{{Infobox song
+ | name = しおさば
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 25 June 2004
+ | album = [[ゆらわーるど -Honey Bee-]], [[Honey Bee]]
+ | image = [[File:しおさば Flash.jpg|250px]]
+ | imagecaption = A still from Junjun's 2004 Flash
+}}
+[https://web.archive.org/web/20040803152222/http://www2.tokai.or.jp/junjun3/shiosaba.html ''しおさば''] is Yura's earliest documented original song. She uploaded it anonymously to 2ch on 25 June 2004 and wrote that it was the first time she had written lyrics, composed music and sung a song herself.<ref name="thread">[https://kako.5ch.io/test/read.cgi/swf/1085585253/ Flash職人さんとDTM職人さんと作品と, thread 1085585253]</ref>
+
+The song led directly to her first known collaboration and the first public recognition of her music. じゅんじゅん made it into a Flash animation, which won a gold prize and was later selected for the 17th DoGA CG Animation Contest 外伝 programme.<ref name="junjun">[https://web.archive.org/web/20040803152222/http://www2.tokai.or.jp/junjun3/shiosaba.html Junjun's archived しおさば page]</ref><ref name="doga">[http://doga.jp/contest/con17/html/17_e4.htm DoGA CG Animation Contest 17 外伝]</ref>
+
+== Origin on 2ch ==
+The surviving conversation begins at 11.48 pm on 24 June 2004 in the 2ch thread ''Flash職人さんとDTM職人さんと作品と''. An unnamed visitor appeared as post 611 and asked if someone might make a Flash to accompany a song. The regulars replied that they needed to hear it first. At midnight, the same poster returned as 611 and uploaded an MP3 named "しおさば" in post 615.<ref name="thread" />
+
+The recording was quiet. One listener suggested normalisation or compression. Yura did not yet know what normalisation meant and apologised for her lack of technical knowledge. In post 617 she explained why. This was her first attempt to write the words, compose the music and sing the finished song. Another poster raised the volume for her while listeners responded to the comic story and the loose home recording. Yura stayed in the conversation, thanked them and said that the response had made it a good day.<ref name="thread" />
+
+At 7.52 am, the poster later identified as じゅんじゅん asked for permission to make a Flash. The song had caught their attention, though the animation existed only as a rough storyboard and might never be finished. Yura recorded the song again that afternoon. She thought the replacement was better, though removing the noise had made her voice sound slightly electronic. Both versions were offered to the animators.<ref name="thread" />
+
+== Junjun's Flash ==
+じゅんじゅん finished the animation on 2 July and posted it back to the thread early on 3 July. The message thanked “611, the composer” and the listener who had worked on the audio. Yura had never given a name, so the finished page could not credit her as 葉月ゆら. It simply said that the animation used a song by post 611.<ref name="thread" /><ref name="junjun" />
+
+<div style="text-align:center; margin:1.5em 0">[[File:Shiosaba Flash animation.mp4|900px]]<br><small>The complete 2004 Flash animation by じゅんじゅん</small></div>
+
+The Flash is a rough black and white animation drawn around the song's small domestic story. A girl plans to buy mackerel for dinner, opens the door and discovers that her bicycle has vanished apart from its saddle. Junjun wrote that the work took about a day and a half. The loose drawing was easy to produce and seemed well suited to distribution on the web.<ref name="junjun" />
+
+That speed mattered. Eight days passed between Yura's first question and the completed work. Neither person knew the other's name, and there was no label, release plan or formal commission. The song, the volunteer audio edit and the animation were all made in view of the thread's readers. The exchange is the earliest surviving record of the way Yura would work throughout the following year.
+
+== Recognition ==
+The Flash received a gold prize in the general section of a web animation competition on 3 November 2004. It was later chosen for the 外伝 selection attached to the 17th DoGA CG Animation Contest. DoGA used the section for unusual or interesting work outside the main programme and included the selected pieces on a compilation DVD.<ref name="blog200505">[https://web.archive.org/web/20111210142057/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200505 Archived May 2005 blog]</ref><ref name="doga" />
+
+When Yura began her surviving blog in May 2005, the first entry opened with news of "しおさば". She reported the earlier gold prize, the DoGA selection and the forthcoming DVD. The post treated じゅんじゅん as the maker of the work because the Flash, rather than the MP3 by itself, had carried the song into contests and screenings.<ref name="blog200505" />
+
+Yura registered the song on muzie on 26 May 2005, where it became the first item on her archived profile.<ref name="muzie">[https://web.archive.org/web/20081223150357/http://www.muzie.co.jp/artist/a031932/ Archived muzie profile]</ref> It remained closely identified with her listeners. In 2006 it placed first in a favourite song vote. Yura answered by making "こねこのおさんぽ" as its promised successor.<ref name="blog200605">[https://web.archive.org/web/20111210135234/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200605 Archived May 2006 blog]</ref>
+
+== Contemporary webpages ==
+<div style="text-align:center; margin:1.5em 0">[[File:Shiosaba DoGA still 2.jpg|900px]]<br><small>A second still selected for the DoGA contest page</small></div>
+
+<div style="text-align:center; margin:1.5em 0">[[File:Junjun Shiosaba webpage 3 August 2004.png|900px]]<br><small>Junjun's 2004 page for the Flash</small></div>
+
+<div style="text-align:center; margin:1.5em 0">[[File:DoGA Contest 17 Shiosaba category listing.png|900px]]<br><small>The DoGA 外伝 category listing</small></div>
+
+<div style="text-align:center; margin:1.5em 0">[[File:DoGA Contest 17 Shiosaba entry.png|900px]]<br><small>DoGA's individual entry, with the runtime, production time and Junjun's note</small></div>
+
+== Album appearances ==
+"しおさば" is track seven on [[ゆらわーるど -Honey Bee-|''ゆらわーるど -Honey Bee-'']], the handmade album sent to buyers in September 2005. It returned as track seven on [[Honey Bee|''Honey Bee'']] when Aspasia released the commercial album on 27 January 2006. The two album copies have slightly different running times, so they are not identical digital files. Both retain the short home-recorded character of the song.
+
+The song was selected for チャクチャク・エンタメ mobile distribution in April 2006.<ref name="blog200604">[https://web.archive.org/web/20111210142152/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200604 Archived April 2006 blog]</ref> Later that year, the Flash was included in the print collection [https://ndlsearch.ndl.go.jp/books/R100000002-I000008252499 ''ウェブアニメーション大百科''].
+
+== Credits ==
+* Yura　lyrics, composition and vocals
+* じゅんじゅん　Flash animation
+* Post 176　audio edit for the 2ch project
+
+== References ==
+<references />
+
+== External links ==
+* [https://kako.5ch.io/test/read.cgi/swf/1085585253/ Original 2ch thread]
+* [https://web.archive.org/web/20040803152222/http://www2.tokai.or.jp/junjun3/shiosaba.html Junjun's archived Flash page]
+* [http://doga.jp/contest/con17/html/17_e4.htm DoGA CG Animation Contest 17 外伝]
+
+[[Category:Songs]]

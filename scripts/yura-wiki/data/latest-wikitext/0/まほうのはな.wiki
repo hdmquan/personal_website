@@ -1,0 +1,55 @@
+{{Album
+ | title = まほうのはな
+ | artist = Yura Hatsuki
+ | released = 26 April 2026
+ | image = [[File:Yura Hatsuki - まほうのはな.jpg|250px]]
+ | genre = Stage & Screen, Pop, Classical, Rock
+ | catalogue = Not documented
+ | event = M3 2026 Spring
+}}
+[https://hatukiyura.sakura.ne.jp/mahounohana/ ''まほうのはな''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 26 April 2026. It contains 10 tracks.<ref>[https://hatukiyura.sakura.ne.jp/mahounohana/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=ちいさなふしぎ
+|writer 1=Composition: Drop / Arrangement: Drop
+|length 1=0:37
+|track 2=Living doll
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 2=5:00
+|track 3=まほうのはな
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 3=4:10
+|track 4=勇者と海の魔女
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 4=4:29
+|track 5=Phantasm
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 5=2:37
+|track 6=きせきのたまご
+|writer 6=Composition: Drop / Arrangement: Drop
+|length 6=0:45
+|track 7=Living doll Instrumental
+|length 7=5:00
+|track 8=まほうのはな Instrumental
+|length 8=4:11
+|track 9=勇者と海の魔女 Instrumental
+|length 9=4:30
+|track 10=Phantasm Instrumental
+|length 10=2:39
+|total length=33:58
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:youtube|lGMzlDqxWaE}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/mahounohana/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: まほうのはな -->
+[[Category:Albums]]

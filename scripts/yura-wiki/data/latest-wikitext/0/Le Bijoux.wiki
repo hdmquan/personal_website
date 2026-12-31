@@ -1,0 +1,50 @@
+{{Album
+ | title = Le Bijoux
+ | artist = Yura Hatsuki
+ | released = 30 April 2012
+ | image = [[File:Yura Hatsuki - Le Bijoux.jpg|250px]]
+ | genre = Pop, Rock
+ | catalogue = SIFU-005
+ | event = M3-29
+}}
+[https://hatukiyura.sakura.ne.jp/lebijoux/ ''Le Bijoux''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 April 2012. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/lebijoux/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=etoile
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:44
+|track 2=Le Bijoux
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=2:22
+|track 3=黒翼の聖女
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=4:10
+|track 4=Transmigration
+|writer 4=Lyrics: YAICHI / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=4:37
+|track 5=荒野に咲く花
+|writer 5=Lyrics: YAICHI / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=4:12
+|track 6=Red Wonderland
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:19
+|track 7=ombre
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:37
+|total length=20:01
+}}
+
+== Media ==
+=== Track ===
+{{#ev:youtube|uuy_32rxxPI}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/lebijoux/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Le Bijoux -->
+[[Category:Albums]]

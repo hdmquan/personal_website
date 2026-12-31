@@ -1,0 +1,53 @@
+{{Album
+ | title = WICKED
+ | artist = Yura Hatsuki
+ | released = 26 October 2014
+ | image = [[File:Yura Hatsuki - WICKED.jpg|250px]]
+ | genre = Classical, Pop, Rock, Electronic
+ | catalogue = HATU-019
+ | event = M3-34
+}}
+[https://hatukiyura.sakura.ne.jp/wicked/ ''WICKED''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 26 October 2014. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/wicked/ Official release information]</ref>
+
+
+== Background ==
+Yura introduced ''WICKED'' as a gothic fairy-tale release and said that its special site included previews. She also expressed her happiness at the group of creators who had taken part.<ref>[https://x.com/yura_hatuki/status/524458264688226304 Yura's special-site announcement, 16 October 2014]</ref> Her final pre-release post again pointed listeners to the previews and called the album a gothic fairy-tale world.<ref>[https://x.com/yura_hatuki/status/525581084709240832 Yura's release announcement, 24 October 2014]</ref>
+== Other appearances ==
+* A version of "Twilight of the Dead" also appears on [[Mystic Girl]].
+* A version of "Wicked" also appears on [[Phantom of the Flame]].
+
+== Track listing ==
+{{Tracks
+|track 1=TRICK or TREAT
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:39
+|track 2=[Identity crisis]
+|writer 2=Lyrics: 光ノ巣 / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 2=4:14
+|track 3=仄白き俤の鎖に軋む秘め事
+|writer 3=Lyrics: 胡桃坂庵 / Composition: 胡桃坂庵 / Arrangement: 胡桃坂庵 / Vocals: 葉月ゆら
+|length 3=4:42
+|track 4=Twilight of the Dead
+|writer 4=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 4=5:48
+|track 5=紅の魔女姫
+|writer 5=Lyrics: 月棘苑子 / Composition: Paspal / Arrangement: Paspal / Vocals: 葉月ゆら
+|length 5=4:37
+|track 6=WICKED
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:13
+|track 7=真夜中の羊達
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:33
+|total length=24:46
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/wicked/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: WICKED -->
+[[Category:Albums]]

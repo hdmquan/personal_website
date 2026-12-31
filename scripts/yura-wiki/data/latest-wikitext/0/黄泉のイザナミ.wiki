@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 黄泉のイザナミ
+ | artist = [[Yura Hatsuki]]
+ | released = 2017
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2017
+
+== Credits ==
+* [[Yura Hatsuki]] — lyrics (with Giwa)
+* Vocals: Takane Yabuki and Aya Mano.
+
+== Gameplay ==
+{{#ev:youtube|aZ6i6uIvWTY|800|center|Taiko no Tatsujin chart view}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

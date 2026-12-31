@@ -1,0 +1,182 @@
+<mainpage-leftcolumn-start />
+<infobox type="musical artist"> <title source="name"><default>Yura Hatsuki</default></title> <data source="native_name"><label>Japanese name</label><default>葉月ゆら</default></data> <data source="born"><label>Born</label><default>17 September</default></data> <data source="origin"><label>Origin</label><default>Kobe, Hyōgo, Japan</default></data> <data source="occupation"><label>Occupation</label><default>Singer; lyricist; producer</default></data> <data source="genres"><label>Genres</label><default>Gothic; folk; doujin music; jazz; kayōkyoku</default></data> <data source="years_active"><label>Years active</label><default>2004–present</default></data> <data source="labels"><label>Labels / affiliations</label><default>Quartier Latin; pro-net / Aspasia; Macaron Vox; Team Entertainment; Mint Forest</default></data> <data source="website"><label>Website</label><default>[http://hatukiyura.sakura.ne.jp/ Quartier Latin]</default></data> </infobox>
+Yura Hatsuki (Japanese: 葉月ゆら; born 17 September) is a Japanese singer, lyricist and producer from Kobe, Hyōgo. She first became known through Japan's early-2000s web-music and Flash-animation communities, later developing a large catalogue of gothic, folk, jazz, dark-fantasy and narrative doujin music. Her circle and official website are named [[Quartier Latin|''Quartier Latin'']] (カルチェラタン).<ref name="mint">[http://mint-forest.co.jp/creator/hatsuki Mint Forest creator profile]</ref><ref name="site2005">[https://web.archive.org/web/20050619025726/http://hatukiyura.sakura.ne.jp:80/ Earliest archived Quartier Latin website, 19 June 2005]</ref>
+
+Alongside her own releases, she has provided lyrics and vocals for anime, games, and rhythm games. Her commercial credits include but not lokited to ''Taiko no Tatsujin'', ''GekiChuMai series'' and numerous visual novels.<ref name="works">[https://web.archive.org/web/20260501175754/http://hatukiyura.sakura.ne.jp/works.html Archived official works list]</ref>
+
+== Early life and interests ==
+Yura agency profile gives Kobe, Hyōgo as her place of origin and says that an early interest in idol music led her to become a vocalist.<ref name="mint" /> Older profile material also describes an interest in cats and horror imagery, both became recurring subjects in her lyrics and releases.
+
+== Career ==
+=== Origins in web music and Flash (2004–2005) ===
+[[File:Quartier Latin homepage 19 June 2005.png|thumb|Quartier Latin on 19 June 2005]]
+
+On 24 June 2004, an anonymous participant later identifiable with her work posted as message [https://kako.5ch.io/test/read.cgi/swf/1085585253/ ''>>611''] in the 2ch thread ''Flash職人さんとDTM職人さんと作品と'', asking for a Flash animator of her first song. Shortly after midnight on 25 June 2004, the poster uploaded the song "しおさば". Animator [https://web.archive.org/web/20040803152222/http://www2.tokai.or.jp/junjun3/shiosaba.html ''junjun''] requested permission and published a completed Flash on 3 July, crediting the  "611".<ref name="2ch">[https://kako.5ch.io/test/read.cgi/swf/1085585253/ Archived 2ch thread 1085585253]</ref><ref name="junjun">[https://web.archive.org/web/20040803152222/http://www2.tokai.or.jp/junjun3/shiosaba.html Junjun's archived “しおさば” page, 3 August 2004]</ref>
+
+The Flash later received a gold award in a separate web-animation contest and was subsequently selected for the [http://doga.jp/contest/con17/html/17_e4.htm ''17th DoGA CG Animation Contest 外伝''] collection of notable works outside the main selection.<ref name="shiosabaswf">[https://web.archive.org/web/20060108235450/http://www2.tokai.or.jp/junjun3/shiosaba.swf Archived “しおさば” Flash]</ref><ref name="doga">[http://doga.jp/contest/con17/html/17_e4.htm DoGA CG Animation Contest 17 外伝 selection page]</ref>
+
+Yura opened Quartier Latin on 26 July 2004. Within the following months she sang "どきどきぱたぱた", the opening theme of the PC game [https://web.archive.org/web/20041031005223/http://www.oz-game.jp/carol/mojimoji.html ''もじもじ ちびっ子魔法学園 ～痛くしちゃイヤだョ～''], and continued publishing songs online.<ref name="mojimoji">[https://web.archive.org/web/20041031005223/http://www.oz-game.jp/carol/mojimoji.html Archived official game page]</ref> Her later site and blog show a working method in which she usually wrote lyrics and sang while collaborators handled composition, arrangement or mixing.
+
+By 2005, other creators were building Flash animations and rhythm-game charts around her songs. Her ''[https://web.archive.org/web/20111210142057/http://geocities.yahoo.co.jp/gl/hatukiyura/ first blog month]'' records the [http://doga.jp/contest/con17/html/17_e4.htm ''DoGA selection''], a Yahoo BB Magazine feature for 浦島's animation of [https://web.archive.org/web/20260107103433/https://hatukiyura.sakura.ne.jp/music.html ''"遠恋の歌"''], airplay on Hokkaido station FM Moeru, growing site traffic and multiple fan-made animations of "こねこのぜんしん".<ref name="blog2005">[https://web.archive.org/web/20111210142057/http://geocities.yahoo.co.jp/gl/hatukiyura/ Archived ゆらのお砂場 blog]</ref> She registered on the music-hosting service [[muzie|''muzie'']] on 30 May 2005 and posted 7 tracks within a week, including "冷蔵庫", "こねこのぜんしん", "薔薇と弾丸" and "clover".<ref name="muzie2005">[https://web.archive.org/web/20051123132718/http://www.muzie.co.jp/cgi-bin/artist.cgi?id=a031932 Archived 2005 muzie profile]</ref> The profile also records small units and collaborations including nano*pico with CHEEBOW, WhiteRoseGarden with しゃな and Rise♪Berry with CHRIS.<ref name="muzie2011">[https://web.archive.org/web/20110930184547/http://www.muzie.ne.jp/artist/a031932 Archived 2011 muzie profile]</ref> Its public guestbook had at least 46 messages by November 2005, including a listener who had found Yura's music through classmates.<ref name="muziebbs">[https://web.archive.org/web/20051112052854/http://www.muzie.co.jp/cgi-bin/abbs/a031932/bbs.cgi Archived muzie guestbook]</ref>
+
+=== First CDs and pro-net (2005–2006) ===
+
+[[File:Yura blog - 2006 New Year drawing.jpg|thumb|A New Year drawing posted by Yura on 1 January 2006]]
+
+Her first physical release was [[ゆらわーるど -Honey Bee-|''ゆらわーるど -Honey Bee-'']], issued on her birthday, 17 September 2005. It was a hand-assembled mail-order edition limited to 200 copies and sold out through pre-orders. She bagged the discs herself and added hand-drawn stickers. The album collected songs from the web/Flash period, including "しおさば" and "遠恋の歌".<ref name="blog2005" />
+
+In January 2006 she made an indie-label debut through pro-net inc. Two 17-track albums, [[Honey Bee|''Honey Bee'']] and [[Clover|''Clover'']], were released on 27 January, largely re-recording songs that had already circulated online. [[はつ恋|''はつ恋'']] was released through the same agency on 7 July 2006.<ref name="hatsukoi">[https://web.archive.org/web/20060603203820/http://hatukiyura.sakura.ne.jp/hatsukoi.html Archived official はつ恋 page]</ref> During this period her Flash-associated work also appeared in the print collections [https://ndlsearch.ndl.go.jp/books/R100000002-I000008252499 ''ウェブアニメーション大百科''] and [https://websitemap.sakura.ne.jp/monograph/monograph10.html ''かーずSP選FLASH大全VOL.01''].
+
+Yura also published cover recordings through Yamaha's [[Players' Kingdom|''Players' Kingdom'']]. She opened account (ID: 113889) on 14 July 2006 and initially called it 桜乃宮麗華一号. On 30 September she changed the display name back to 葉月ゆら. Her diary explains that listeners could not find 麗華 in search and that she had never developed a deep setting for the character.<ref name="pkprofile">[https://web.archive.org/web/20061207001724/http://players.music-eclub.com/?action=user_detail%26user_id=113889 Archived Players' Kingdom profile]</ref><ref name="pkdiary">[https://web.archive.org/web/20070911000000/http://players.music-eclub.com/?action=user_diary%26user_id=113889 Archived Players' Kingdom diary]</ref> Four covers appeared on the account in 2007 web archive. "IT'S MY LIFE" and "Livin' On A Prayer" paired her with Northern Brastorm. "ひぐらしのなく頃に" was arranged and mixed by Ryou, while "シャングリラ" was performed and programmed by 高見龍. Her blog also records "シカゴ", "ラムのラブソング" and "恋のマジックポーション". The friends list connects the account to BLUE HAWAII, Natural-Rain, CHEEBOW and kyun. Yura had previously described kyun as an artist she respected when introducing the kyun composition "akihaba☆lover".<ref name="playerskingdom">[https://web.archive.org/web/20070911000000/http://players.music-eclub.com/?action=user_song%26user_id=113889 Archived Players' Kingdom works list]</ref><ref name="pkfriends">[https://web.archive.org/web/20070911000000/http://players.music-eclub.com/?action=user_friend%26user_id=113889 Archived Players' Kingdom friends list]</ref><ref name="blogkyun">[https://web.archive.org/web/20111210142852/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200507 Archived July 2005 blog]</ref> Players' Kingdom later became MySound User Space and closed in 2009. Its streamed audio cannot be recovered.
+
+Her 2006 blog discussed a planned gothic and ''tanbi'' project and a classical-gothic album; "Amadeus" on [[はつ恋|''はつ恋'']] was conceived around a Jeanne-d'Arc-like heroine.
+
+=== Macaron Vox and independent production (2007–2009) ===
+In 2007–2008 Yura was affiliated with [https://vgmdb.net/album/6640 ''株式会社マカロンボックス / Macaron Vox''], the imprint associated with composer [https://vgmdb.net/album/6640 ''Hyakutarō Tsukumo'']. She guest-sang one track on Tsukumo's largely instrumental album [https://vgmdb.net/album/6640 ''Claymore'']. Her own [[The Beautiful World|''The Beautiful World'']] followed in December 2007 and [[金魚恋想歌|''金魚恋想歌'']] in February 2008. The surviving credits show that she continued writing much of her own material during this period; she had not surrendered authorship to the label.<ref>[https://www.dojin-music.info/cd/545 The Beautiful World release credits]</ref><ref>[https://www.dojin-music.info/cd/546 金魚恋想歌 release credits]</ref>
+
+She also worked as a guest vocalist across the doujin scene, including [https://www.dojin-music.info/cd/64 ''releases by 少女病''], and provided chorus or vocal work for commercial PC games. A May 2007 entry records a feature and interview on Kodansha's [https://websitemap.sakura.ne.jp/monograph/monograph10.html ''MouRa website in its CloseUpFlash section''].<ref name="blog2005" />
+
+By March 2008 she had begun issuing work through her own imprints, including [[Lunna＊Musique|''Lunna＊Musique'']] (`HATU-001`). Later that year she formed the duo [[a la mode|''La Bella Luna'']] with singer [https://www.tsukiko-voice.com/ ''Tsukiko''], releasing [[a la mode|''a la mode'']] in December. She and Akiko Watanabe wrote the lyrics for [https://open.spotify.com/playlist/5Dqw2LSznWV99frCb7wNxz ''"絶対love×love宣言!!"''], the first ending theme of the anime [https://en.wikipedia.org/wiki/Psychic_Squad ''Zettai Karen Children'']. Tsukiko and Yura later recorded an arranged cover together for Tsukiko's 2010 album [https://www.tsukiko-voice.com/sdm_cd_BrilliantOrange.html ''Brilliant Orange''].<ref name="brilliantorange">[https://www.tsukiko-voice.com/sdm_cd_BrilliantOrange.html Brilliant Orange official release page]</ref>
+
+On 12 August 2009, [https://www.team-e.co.jp/kdsd-00298/ ''Team Entertainment''] released [[少女標本-maiden collector-|''少女標本 -maiden collector-'']] (`KDSD-00298`), her major-label debut. Yura was credited as vocalist, lyricist and producer.<ref>[https://www.team-e.co.jp/kdsd-00298/ Team Entertainment release page]</ref> In an [https://www.animatetimes.com/news/details.php?id=1250504576 ''Animate Times interview''], she contrasted the album's in-person studio work with her earlier method of exchanging recordings with collaborators online.<ref>[https://www.animatetimes.com/news/details.php?id=1250504576 Animate Times interview]</ref>
+
+=== Quartier Latin and mature circle work (2010–present) ===
+From 2010 onward, most of Yura's catalogue has appeared through [https://web.archive.org/web/20260302235023/http://hatukiyura.sakura.ne.jp/circle.html ''Quartier Latin''] around events such as [https://www.comiket.co.jp/ ''Comiket''], [https://www.m3net.jp/ ''M3''] and [https://reitaisai.com/ ''Reitaisai'']. Her releases frequently use gothic fantasy, horror, fairy-tale and dramatic narrative concepts, alongside jazz, cabaret, kayōkyoku and electronic pop.<ref name="circle">[https://web.archive.org/web/20260302235023/http://hatukiyura.sakura.ne.jp/circle.html Archived official circle discography]</ref>
+
+Several parallel projects continued within this catalogue. [https://www.dojin-music.info/circle/820 ''清風明月''] is her folk-oriented unit with composer [https://www.dojin-music.info/circle/820 ''Drop'']; [[a la mode|''La Bella Luna'']] is her partnership with [https://www.tsukiko-voice.com/ ''Tsukiko'']. She has also maintained a long guest-vocal relationship with [https://e-ns.net/ ''EastNewSound''] and contributed to other circles and compilations. See [[Collaborations]].
+
+== Commercial work ==
+=== Games, anime and pachinko ===
+Yura has recorded extensively for Sanyo Bussan's ''Umi Monogatari'' pachinko and pachislot series, providing songs associated with the character Marine. Her official works list also documents lyrics or vocals for game companies and franchises including Bandai Namco, Colopl and Movic.<ref name="works" />
+
+Her rhythm-game catalogue includes songs for ''Taiko no Tatsujin'', ''CHUNITHM'', ''REFLEC BEAT'', ''maimai'' and BMS events. Her roles vary by track: some feature her vocals, while others credit her only for lyrics. See [[Collaborations]] for track-level distinctions.
+
+== Style and working method ==
+Yura is commonly associated with gothic and folk music, but her catalogue also includes jazz, cabaret, kayōkyoku, children's songs and electronic pop. Cats, dolls, witches, vampires, fairy tales and horror recur throughout her work.
+
+Her early blog documents a collaborative remote-production method. She sometimes made complete demos herself, but increasingly retained lyrics, vocals and concept development while exchanging files with composers and arrangers. She also took control of her own infrastructure: in May 2005 she began maintaining the website previously handled by her friend Yumeno, and by 2008 she was releasing through her own imprint.<ref name="blog2005" />
+
+Among the artistic interests named in her surviving posts are Alphonse Mucha, Rilke, early-Shōwa vocabulary and Japanese dictionaries used to expand her lyric-writing language.
+
+
+<!-- ALBUM_GRID_START -->
+== Album ==
+
+<gallery mode="packed" widths="128" heights="128" captionalign="center">
+File:Yura Hatsuki - Aqua Forest.jpg|[[Aqua Forest|Aqua Forest]]<br>16 August 2026
+File:Yura Hatsuki - まほうのはな.jpg|[[まほうのはな|まほうのはな]]<br>26 April 2026
+File:Yura Hatsuki - Luminous.jpg|[[Luminous|Luminous]]<br>31 December 2025
+File:Yura Hatsuki - Abyss.jpg|[[Abyss|Abyss]]<br>31 December 2025
+File:Yura Hatsuki - Night Bloom.jpg|[[Night Bloom|Night Bloom]]<br>26 October 2025
+File:Yura Hatsuki - La Fata.jpg|[[La Fata|La Fata]]<br>17 August 2025
+File:Yura Hatsuki - まぼろしせかい.jpg|[[まぼろしせかい|まぼろしせかい]]<br>27 April 2025
+File:Yura Hatsuki - 灰白Apostle.jpg|[[灰白Apostle|灰白Apostle]]<br>30 December 2024
+File:Yura Hatsuki - 昏黒Raptor.jpg|[[昏黒Raptor|昏黒Raptor]]<br>30 December 2024
+File:Yura Hatsuki - Shadow Shape.jpg|[[Shadow Shape|Shadow Shape]]<br>27 October 2024
+File:Yura Hatsuki - まおうのしろ.jpg|[[まおうのしろ|まおうのしろ]]<br>12 August 2024
+File:Yura Hatsuki - Precious Blood.jpg|[[Precious Blood|Precious Blood]]<br>28 April 2024
+File:Yura Hatsuki - Mell Sweet.jpg|[[Mell Sweet|Mell Sweet]]<br>30 December 2023
+File:Yura Hatsuki - Laura Bitter.jpg|[[Laura Bitter|Laura Bitter]]<br>30 December 2023
+File:Yura Hatsuki - Enchanté.jpg|[[Enchanté|Enchanté]]<br>30 December 2023
+File:Yura Hatsuki - Spooktacular.jpg|[[Spooktacular|Spooktacular]]<br>29 October 2023
+File:Yura Hatsuki - やみのものがたり.jpg|[[やみのものがたり|やみのものがたり]]<br>13 August 2023
+File:Yura Hatsuki - Labyrinth.jpg|[[Labyrinth|Labyrinth]]<br>30 April 2023
+File:Yura Hatsuki - Shamanite.jpg|[[Shamanite|Shamanite]]<br>30 December 2022
+File:Yura Hatsuki - Achroite.jpg|[[Achroite|Achroite]]<br>30 December 2022
+File:Yura Hatsuki - ばらいろのあくむ.jpg|[[ばらいろのあくむ|ばらいろのあくむ]]<br>30 October 2022
+File:Yura Hatsuki - Lost Eden.jpg|[[Lost Eden|Lost Eden]]<br>13 August 2022
+File:Yura Hatsuki - 夜想陽炎.jpg|[[夜想陽炎|夜想陽炎]]<br>24 April 2022
+File:Yura Hatsuki - Mistletoe -黄昏の妖精歌-.jpg|[[Mistletoe -黄昏の妖精歌-|Mistletoe -黄昏の妖精歌-]]<br>24 April 2022
+File:Yura Hatsuki - まよなかのうた.jpg|[[まよなかのうた|まよなかのうた]]<br>31 December 2021
+File:Yura Hatsuki - Arcana -The Blood of Fortune-.jpg|[[Arcana -The Blood of Fortune-|Arcana -The Blood of Fortune-]]<br>31 October 2021
+File:Yura Hatsuki - Witchcraft.jpg|[[Witchcraft|Witchcraft]]<br>25 April 2021
+File:Yura Hatsuki - Oracle.jpg|[[Oracle|Oracle]]<br>25 April 2021
+File:Yura Hatsuki - Asymmetry.jpg|[[Asymmetry|Asymmetry]]<br>25 October 2020
+File:Yura Hatsuki - Secret Rose Garden.jpg|[[Secret Rose Garden|Secret Rose Garden]]<br>13 June 2020
+File:Yura Hatsuki - Cherry Melody.jpg|[[Cherry Melody|Cherry Melody]]<br>01 March 2020
+File:Yura Hatsuki - Tanzanite.jpg|[[Tanzanite|Tanzanite]]<br>31 December 2019
+File:Yura Hatsuki - Fluorite.jpg|[[Fluorite|Fluorite]]<br>31 December 2019
+File:Yura Hatsuki - 夢幻妖夜行.jpg|[[夢幻妖夜行|夢幻妖夜行]]<br>27 October 2019
+File:Yura Hatsuki - Cauchemar.jpg|[[Cauchemar|Cauchemar]]<br>27 October 2019
+File:Yura Hatsuki - Fairy Ring.jpg|[[Fairy Ring|Fairy Ring]]<br>12 August 2019
+File:Yura Hatsuki - Mirage Dolls.jpg|[[Mirage Dolls|Mirage Dolls]]<br>28 April 2019
+File:Yura Hatsuki - Snow Veil.jpg|[[Snow Veil|Snow Veil]]<br>30 December 2018
+File:Yura Hatsuki - Onyx Veil.jpg|[[Onyx Veil|Onyx Veil]]<br>30 December 2018
+File:Yura Hatsuki - Sweet Halloween.jpg|[[Sweet Halloween|Sweet Halloween]]<br>28 October 2018
+File:Yura Hatsuki - Dragon Slayer -黒竜の騎士編-.jpg|[[Dragon Slayer -黒竜の騎士編-|Dragon Slayer -黒竜の騎士編-]]<br>10 August 2018
+File:Yura Hatsuki - 虚構の楽園.jpg|[[虚構の楽園|虚構の楽園]]<br>29 April 2018
+File:Yura Hatsuki - White Princess.jpg|[[White Princess|White Princess]]<br>29 December 2017
+File:Yura Hatsuki - Black Princess.jpg|[[Black Princess|Black Princess]]<br>29 December 2017
+File:Yura Hatsuki - 妖華語り.jpg|[[妖華語り|妖華語り]]<br>29 October 2017
+File:Yura Hatsuki - FairiA ～幻想妖精絵本～.jpg|[[FairiA ～幻想妖精絵本～|FairiA ～幻想妖精絵本～]]<br>11 August 2017
+File:Yura Hatsuki - Ghost Sense.jpg|[[Ghost Sense|Ghost Sense]]<br>30 April 2017
+File:Yura Hatsuki - Silver Blanchette.jpg|[[Silver Blanchette|Silver Blanchette]]<br>31 December 2016
+File:Yura Hatsuki - Emerald Alice.jpg|[[Emerald Alice|Emerald Alice]]<br>31 December 2016
+File:Yura Hatsuki - ORGIA.jpg|[[ORGIA|ORGIA]]<br>30 October 2016
+File:Yura Hatsuki - Halloween of the Dead.jpg|[[Halloween of the Dead|Halloween of the Dead]]<br>30 October 2016
+File:Yura Hatsuki - Shadows ～影色妖精絵本～.jpg|[[Shadows ～影色妖精絵本～|Shadows ～影色妖精絵本～]]<br>14 August 2016
+File:Yura Hatsuki - 紅夜に詠う少女の禁忌.jpg|[[紅夜に詠う少女の禁忌|紅夜に詠う少女の禁忌]]<br>24 April 2016
+File:Yura Hatsuki - -The Clockwork Rose- 時計仕掛けの薔薇少女.jpg|[[-The Clockwork Rose- 時計仕掛けの薔薇少女|-The Clockwork Rose- 時計仕掛けの薔薇少女]]<br>24 April 2016
+File:Yura Hatsuki - 罪に濡れた魔女.jpg|[[罪に濡れた魔女|罪に濡れた魔女]]<br>31 December 2015
+File:Yura Hatsuki - Vanilla Mode.jpg|[[Vanilla Mode|Vanilla Mode]]<br>31 December 2015
+File:Yura Hatsuki - Secret de Chat Noir.jpg|[[Secret de Chat Noir|Secret de Chat Noir]]<br>25 October 2015
+File:Yura Hatsuki - Phantom of the Flame.jpg|[[Phantom of the Flame|Phantom of the Flame]]<br>25 October 2015
+File:Yura Hatsuki - Queen A’rcadia.jpg|[[Queen A’rcadia|Queen A’rcadia]]<br>16 August 2015
+File:Yura Hatsuki - Dark Matter.jpg|[[Dark Matter|Dark Matter]]<br>26 April 2015
+File:Yura Hatsuki - WICKED.jpg|[[WICKED|WICKED]]<br>26 October 2014
+File:Yura Hatsuki - Eclipse Parade.jpg|[[Eclipse Parade|Eclipse Parade]]<br>17 August 2014
+File:Yura Hatsuki - 蒼炎の姫君.jpg|[[蒼炎の姫君|蒼炎の姫君]]<br>27 April 2014
+File:Yura Hatsuki - 竜と炎の物語.jpg|[[竜と炎の物語|竜と炎の物語]]<br>31 December 2013
+File:Yura Hatsuki - Gothika III.jpg|[[Gothika III|Gothika III]]<br>31 December 2013
+File:Yura Hatsuki - 少女と儚き薔薇の葬列.jpg|[[少女と儚き薔薇の葬列|少女と儚き薔薇の葬列]]<br>27 October 2013
+File:Yura Hatsuki - PLATINUM.jpg|[[PLATINUM|PLATINUM]]<br>12 August 2013
+File:Yura Hatsuki - AQUA WAVE.jpg|[[AQUA WAVE|AQUA WAVE]]<br>12 August 2013
+File:Yura Hatsuki - ヴァルプルギスの夜の夢.jpg|[[ヴァルプルギスの夜の夢|ヴァルプルギスの夜の夢]]<br>29 April 2013
+File:Yura Hatsuki - 蜜薬ランガージュ.jpg|[[蜜薬ランガージュ|蜜薬ランガージュ]]<br>31 December 2012
+File:Yura Hatsuki - 流転の巫女 ～魂ノ緒～.jpg|[[流転の巫女 ～魂ノ緒～|流転の巫女 ～魂ノ緒～]]<br>28 October 2012
+File:Yura Hatsuki - 夢、麗しく闇を奏でる.jpg|[[夢、麗しく闇を奏でる|夢、麗しく闇を奏でる]]<br>28 October 2012
+File:Yura Hatsuki - BABEL.jpg|[[BABEL|BABEL]]<br>28 October 2012
+File:Yura Hatsuki - RAPT AQUARIUM.jpg|[[RAPT AQUARIUM|RAPT AQUARIUM]]<br>11 August 2012
+File:Yura Hatsuki - Fromage.jpg|[[Fromage|Fromage]]<br>11 August 2012
+File:Yura Hatsuki - Le Bijoux.jpg|[[Le Bijoux|Le Bijoux]]<br>30 April 2012
+File:Yura Hatsuki - 幻恋楼閣談集.jpg|[[幻恋楼閣談集|幻恋楼閣談集]]<br>31 December 2011
+File:Yura Hatsuki - Mystic Girl.jpg|[[Mystic Girl|Mystic Girl]]<br>30 October 2011
+File:Yura Hatsuki - 少女と背徳の欠片.jpg|[[少女と背徳の欠片|少女と背徳の欠片]]<br>13 August 2011
+File:Yura Hatsuki - Gothika 2 ~御伽影牢館~.jpg|[[Gothika 2 ~御伽影牢館~|Gothika 2 ~御伽影牢館~]]<br>13 August 2011
+File:Yura Hatsuki - 宵闇恋想奇譚.jpg|[[宵闇恋想奇譚|宵闇恋想奇譚]]<br>01 May 2011
+File:Yura Hatsuki - ELECTRIC GIRL.jpg|[[ELECTRIC GIRL|ELECTRIC GIRL]]<br>31 December 2010
+File:Yura Hatsuki - サロン・ド・シャノワール.jpg|[[サロン・ド・シャノワール|サロン・ド・シャノワール]]<br>31 October 2010
+File:Yura Hatsuki - La Pucelle.jpg|[[La Pucelle|La Pucelle]]<br>31 October 2010
+File:Yura Hatsuki - 少女の秘密と鍵穴.jpg|[[少女の秘密と鍵穴|少女の秘密と鍵穴]]<br>14 August 2010
+File:Yura Hatsuki - Iconostasis.jpg|[[Iconostasis|Iconostasis]]<br>05 May 2010
+File:Yura Hatsuki - Garnet Bride.jpg|[[Garnet Bride|Garnet Bride]]<br>05 May 2010
+File:Yura Hatsuki - 東方来夢来人Ⅱ～ポップン・ティアラ～.jpg|[[東方来夢来人Ⅱ～ポップン・ティアラ～|東方来夢来人Ⅱ～ポップン・ティアラ～]]<br>14 March 2010
+File:Yura Hatsuki - 東方幻想奇談 ～闇色硝子～.jpg|[[東方幻想奇談 ～闇色硝子～|東方幻想奇談 ～闇色硝子～]]<br>14 March 2010
+File:Yura Hatsuki - HAMELN Limitedver.jpg|[[HAMELN Limitedver|HAMELN Limitedver]]<br>30 December 2009
+File:Yura Hatsuki - 幻燈パレード ～phantasm parade～.jpg|[[幻燈パレード ～phantasm parade～|幻燈パレード ～phantasm parade～]]<br>11 October 2009
+File:Yura Hatsuki - HAMELN.jpg|[[HAMELN|HAMELN]]<br>11 October 2009
+File:Yura Hatsuki - 東方来夢来人.jpg|[[東方来夢来人|東方来夢来人]]<br>15 August 2009
+File:Yura Hatsuki - 少女標本-maiden collector-.jpg|[[少女標本-maiden collector-|少女標本-maiden collector-]]<br>12 August 2009
+File:Yura Hatsuki - Gothika ～赤羊音戯箱～.jpg|[[Gothika ～赤羊音戯箱～|Gothika ～赤羊音戯箱～]]<br>03 May 2009
+File:Yura Hatsuki - 聖童話工房.jpg|[[聖童話工房|聖童話工房]]<br>29 December 2008
+File:Yura Hatsuki - a la mode.jpg|[[a la mode|a la mode]]<br>29 December 2008
+File:Yura Hatsuki - Snow Flower.jpg|[[Snow Flower|Snow Flower]]<br>13 October 2008
+File:Yura Hatsuki - Origin Notes.jpg|[[Origin Notes|Origin Notes]]<br>13 October 2008
+File:Yura Hatsuki - 闇童話工房.jpg|[[闇童話工房|闇童話工房]]<br>09 March 2008
+File:Yura Hatsuki - Strawberry Paradox.jpg|[[Strawberry Paradox|Strawberry Paradox]]<br>09 March 2008
+File:Yura Hatsuki - Lunna＊Musique.jpg|[[Lunna＊Musique|Lunna＊Musique]]<br>09 March 2008
+File:Yura Hatsuki - 金魚恋想歌.jpg|[[金魚恋想歌|金魚恋想歌]]<br>08 February 2008
+File:Yura Hatsuki - The Beautiful World.jpg|[[The Beautiful World|The Beautiful World]]<br>07 December 2007
+File:Yura Hatsuki - はつ恋.jpg|[[はつ恋|はつ恋]]<br>07 July 2006
+File:Yura Hatsuki - Honey Bee.jpg|[[Honey Bee|Honey Bee]]<br>27 January 2006
+File:Yura Hatsuki - Clover.jpg|[[Clover|Clover]]<br>27 January 2006
+File:Yura Hatsuki - ゆらわーるど -Honey Bee-.jpg|[[ゆらわーるど -Honey Bee-|ゆらわーるど -Honey Bee-]]<br>17 September 2005
+</gallery>
+
+== References ==
+<references />
+
+== External links ==
+[http://hatukiyura.sakura.ne.jp/ Official website]
+[http://hatukiyura.blog.fc2.com/ Official blog]
+[https://vgmdb.net/artist/2154 Hatsuki Yura at VGMdb]

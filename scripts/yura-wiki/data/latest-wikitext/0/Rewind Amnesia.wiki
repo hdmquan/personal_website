@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Rewind Amnesia.jpg
+ | title = Rewind Amnesia
+ | circle = [[EastNewSound]]
+ | released = 12 August 2013
+ | catalogue = ENS-0026
+}}
+''Rewind Amnesia'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 84 on 12 August 2013. Yura sings “夢～KAGEROU～”, track 9, arranged by 天音.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || A.M.2：14
+|-
+| 2 || Firefly Phenomenon
+|-
+| 3 || Inscribe your soul
+|-
+| 4 || iconic
+|-
+| 5 || Endless～また逢えるから～
+|-
+| 6 || separation
+|-
+| 7 || 幾千夢想～serving to begin～
+|-
+| 8 || 恋スルキモチ
+|-
+| 9 || 夢～KAGEROU～
+|-
+| 10 || imaginary number
+|-
+| 11 || 皇悠麗洞～Repeat of the World～
+|-
+| 12 || the Law of Cause and Effect
+|}
+
+== References ==
+* [https://musicbrainz.org/release/e730497a-3277-43b1-b12b-3b8f9c017008 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

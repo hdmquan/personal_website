@@ -1,0 +1,18 @@
+{{Infobox song
+ | name = 奇跡の光
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 2020
+ | type = Game song
+ | album = 放置少女
+}}
+
+"奇跡の光" is a song for ''放置少女''. Yura is credited for lyrics and vocals.<ref name="works">[https://hatukiyura.sakura.ne.jp/works.html Yura's official works list]</ref>
+
+== References ==
+<references />
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

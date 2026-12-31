@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Dione Aggregation.jpg
+ | title = Dione Aggregation
+ | circle = [[EastNewSound]]
+ | released = 30 December 2011
+ | catalogue = ENS-0016
+}}
+''Dione Aggregation'' is [[EastNewSound]]'s part of the three-circle Touhou project ''Aggregation'', released with こなぐすり and Amateras Records at Comiket 81 on 30 December 2011. Yura sings “時の檻”, track 10, arranged by きりん.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Steady night
+|-
+| 2 || Long time ago
+|-
+| 3 || 星霜輪廻～Repeat～
+|-
+| 4 || [人]人～ひと～
+|-
+| 5 || 桜∞friendship (きりん Shining Summer Remix)
+|-
+| 6 || effulgence
+|-
+| 7 || Star Light
+|-
+| 8 || I：solation
+|-
+| 9 || Everlasting
+|-
+| 10 || 時の檻
+|-
+| 11 || Starry heavens
+|-
+| 12 || Loop Vision
+|}
+
+== References ==
+* [https://musicbrainz.org/release/854fc336-2906-4570-b2e9-cdbadbd677b7 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

@@ -1,0 +1,57 @@
+{{Album
+ | title = Garnet Bride
+ | artist = Yura Hatsuki
+ | released = 5 May 2010
+ | image = [[File:Yura Hatsuki - Garnet Bride.jpg|250px]]
+ | genre = Electronic, Classical, Stage & Screen, Pop
+ | catalogue = HACW-AP1001
+ | event = M3-25
+}}
+[https://hatukiyura.sakura.ne.jp/garnet/ ''Garnet Bride''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 5 May 2010. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/garnet/ Official release information]</ref>
+
+
+
+
+== Background ==
+''Garnet Bride'' grew from the classical gothic vampire album Yura announced while writing lyrics in April 2010. She made it with ARA of 趣味工房にんじんわいん and released it at the same spring M3 as ''Iconostasis''.<ref name="blog201004">[https://web.archive.org/web/20111210141826/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201004 Archived April 2010 blog]</ref>
+
+The eight-song sequence follows its vampire idea from coffin and innocence through sacrifice, exile, nocturne and a final blood wedding. Yura linked a promotional video immediately before the event, referring to the project simply as her gothic CD while the finished title was already visible in its jacket image.<ref name="blog201005">[https://web.archive.org/web/20111210141200/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201005 Archived May 2010 blog]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Coffin [愛の棺]
+|writer 1=Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 1=3:39
+|track 2=Innocence [白い少女]
+|writer 2=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 2=5:30
+|track 3=Sacrifice's [華嫁は紅い羊の夢を見る]
+|writer 3=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 3=5:18
+|track 4=Intelligence [楽園追放の果実]
+|writer 4=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 4=5:18
+|track 5=Nocturne [月の舞踏会]
+|writer 5=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 5=5:13
+|track 6=Pieta buio [闇の悲壮]
+|writer 6=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 6=5:51
+|track 7=Labyrinth [迷えし者に闇を]
+|writer 7=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 7=5:56
+|track 8=Garnet Bride [血婚葬送曲]
+|writer 8=Lyrics: 葉月ゆら / Composition: 荒芳樹 / Vocals: 葉月ゆら
+|length 8=9:00
+|total length=45:45
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/garnet/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Garnet Bride -->
+[[Category:Albums]]

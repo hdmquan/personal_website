@@ -1,0 +1,49 @@
+{{Album
+ | title = AQUA WAVE
+ | artist = Yura Hatsuki
+ | released = 12 August 2013
+ | image = [[File:Yura Hatsuki - AQUA WAVE.jpg|250px]]
+ | genre = Electronic, Pop, Rock
+ | catalogue = HATE-004
+ | event = C84
+}}
+[https://hatukiyura.sakura.ne.jp/aquawave/ ''AQUA WAVE''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 12 August 2013. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/aquawave/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "恋が熱くて" also appears on [[サロン・ド・シャノワール]].
+
+== Track listing ==
+{{Tracks
+|track 1=Aqua Wave
+|writer 1=Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 1=2:04
+|track 2=Flying Star
+|writer 2=Lyrics: 月棘苑子 / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 2=4:24
+|track 3=Black Cat
+|writer 3=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=4:02
+|track 4=S.W.A.K (Sealed with a kiss)
+|writer 4=Lyrics: Hiroyo / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 4=4:23
+|track 5=ROSY ROSE
+|writer 5=Lyrics: 月棘苑子 / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 5=3:38
+|track 6=恋が熱くて
+|writer 6=Lyrics: 夕野ヨシミ (IOSYS) / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 6=3:35
+|track 7=キミトアルク。
+|writer 7=Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 7=4:39
+|total length=26:44
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/aquawave/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: AQUA WAVE -->
+[[Category:Albums]]

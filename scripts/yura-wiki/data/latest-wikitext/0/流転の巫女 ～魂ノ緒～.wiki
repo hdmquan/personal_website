@@ -1,0 +1,46 @@
+{{Album
+ | title = 流転の巫女 ～魂ノ緒～
+ | artist = Yura Hatsuki
+ | released = 28 October 2012
+ | image = [[File:Yura Hatsuki - 流転の巫女 ～魂ノ緒～.jpg|250px]]
+ | genre = Electronic, Pop, Stage & Screen, Jazz, Rock
+ | catalogue = YHHS-0002
+ | event = M3-30
+}}
+[https://hatukiyura.sakura.ne.jp/rutenmik/ ''流転の巫女 ～魂ノ緒～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 28 October 2012. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/rutenmik/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=三面鏡ラビリンス
+|writer 1=Lyrics: 翡翠 / Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 1=6:29
+|track 2=死、導く舞
+|writer 2=Lyrics: 葉月ゆら / Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 2=3:44
+|track 3=古びたゴンドラのインテルメッツォ
+|writer 3=Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 3=3:00
+|track 4=冥への生贄
+|writer 4=Lyrics: 葉月ゆら / Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 4=12:34
+|track 5=草原と星の雫
+|writer 5=Lyrics: 葉月ゆら / Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 5=4:00
+|track 6=死を願う巫女の宴
+|writer 6=Lyrics: 葉月ゆら / Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 6=10:19
+|track 7=アニマ・エピローグ
+|writer 7=Composition: 翡翠 / Arrangement: 翡翠 / Vocals: 葉月ゆら
+|length 7=2:29
+|total length=42:35
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/rutenmik/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 流転の巫女 魂ノ緒 -->
+[[Category:Albums]]

@@ -1,0 +1,65 @@
+{{Album
+ | title = 夜想陽炎
+ | artist = Yura Hatsuki
+ | released = 24 April 2022
+ | image = [[File:Yura Hatsuki - 夜想陽炎.jpg|250px]]
+ | genre = Stage & Screen, Pop, Electronic
+ | catalogue = Not documented
+ | event = M3 2022 Spring
+}}
+[https://hatukiyura.sakura.ne.jp/yasou_kagerou/ ''夜想陽炎''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 24 April 2022. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/yasou_kagerou/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "琥珀と忘却の旅人" also appears on [[Dragon Slayer -黒竜の騎士編-]].
+
+== Track listing ==
+{{Tracks
+|track 1=森羅
+|writer 1=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 1=1:09
+|track 2=琥珀と忘却の旅人 [Full Version]
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 2=3:36
+|track 3=閃光ヴァルキュリア [Full Version]
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 3=4:47
+|track 4=雪の咲く丘
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 4=4:08
+|track 5=夜想陽炎
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 5=3:29
+|track 6=宵闇花火 -神隠しの森-
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 6=5:06
+|track 7=竜胆
+|writer 7=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 7=0:54
+|track 8=琥珀と忘却の旅人 [Full Version] (Instrumental)
+|length 8=3:37
+|track 9=閃光ヴァルキュリア [Full Version] (Instrumental)
+|length 9=4:48
+|track 10=雪の咲く丘 (Instrumental)
+|length 10=4:09
+|track 11=夜想陽炎 (Instrumental)
+|length 11=3:30
+|track 12=宵闇花火 -神隠しの森- (Instrumental)
+|length 12=5:08
+|total length=44:21
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/19hvh1piuait}}
+
+{{#ev:youtube|TZbfB1ZCtTA}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/yasou_kagerou/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 夜想陽炎 -->
+[[Category:Albums]]

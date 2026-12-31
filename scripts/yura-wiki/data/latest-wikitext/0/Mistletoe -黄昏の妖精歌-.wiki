@@ -1,0 +1,62 @@
+{{Album
+ | title = Mistletoe -黄昏の妖精歌-
+ | artist = Yura Hatsuki
+ | released = 24 April 2022
+ | image = [[File:Yura Hatsuki - Mistletoe -黄昏の妖精歌-.jpg|250px]]
+ | genre = Folk, World, & Country, Electronic, Pop
+ | catalogue = Not documented
+ | event = M3 2022 Spring
+}}
+[https://hatukiyura.sakura.ne.jp/mistletoe/ ''Mistletoe -黄昏の妖精歌-''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 24 April 2022. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/mistletoe/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Mistletoe
+|writer 1=Composition: Drop / Vocals: 葉月ゆら
+|length 1=1:39
+|track 2=ライアローグ
+|writer 2=Lyrics: 海兎 / Composition: オッカ / Vocals: 葉月ゆら
+|length 2=4:16
+|track 3=ブルーベルの森
+|writer 3=Lyrics: 7chi子♪ / Composition: 矢野トモ / Vocals: 葉月ゆら
+|length 3=3:56
+|track 4=契約の花束
+|writer 4=Lyrics: 夕野ヨシミ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:56
+|track 5=新世界へ
+|writer 5=Lyrics: 海兎 / Composition: とろまる / Vocals: 葉月ゆら
+|length 5=4:50
+|track 6=王と精霊の剣
+|writer 6=Lyrics: 葉月ゆら / Composition: 塚越雄一朗 / Vocals: 葉月ゆら
+|length 6=3:40
+|track 7=小さな隣人
+|writer 7=Composition: Drop / Vocals: 葉月ゆら
+|length 7=1:10
+|track 8=ライアローグ (Instrumental)
+|length 8=4:19
+|track 9=ブルーベルの森 (Instrumental)
+|length 9=3:57
+|track 10=契約の花束 (Instrumental)
+|length 10=3:57
+|track 11=新世界へ (Instrumental)
+|length 11=4:51
+|track 12=王と精霊の剣 (Instrumental)
+|length 12=3:40
+|total length=44:10
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/mistletoe}}
+
+{{#ev:youtube|3ip39V6J1ho}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/mistletoe/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Mistletoe .黄昏の妖精歌_ -->
+[[Category:Albums]]

@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Auxiliary Brightness.jpg
+ | title = Auxiliary Brightness
+ | circle = [[EastNewSound]]
+ | released = 30 December 2012
+ | catalogue = ENS-0023
+}}
+''Auxiliary Brightness'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 83 on 30 December 2012. Yura sings “Replay & Review”, track 2, an arrangement of “Corpse Voyage ~ Be of good cheer!”.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 絶炎～Burning Beat～
+|-
+| 2 || Replay & Review
+|-
+| 3 || contrivance
+|-
+| 4 || 有色透明・無色透明
+|-
+| 5 || Fly away
+|-
+| 6 || 詠奏妖華～明鏡止水～
+|-
+| 7 || MELTY MELTY
+|-
+| 8 || Desire
+|-
+| 9 || stillness ～死が二人を分かつまで～
+|-
+| 10 || 理 ～Just dreamy～
+|-
+| 11 || Beat-Spiral-Beat
+|-
+| 12 || 蒲公英
+|}
+
+== References ==
+* [https://musicbrainz.org/release/cd56b3c1-518b-4fa9-adbf-8dc439a6191c MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

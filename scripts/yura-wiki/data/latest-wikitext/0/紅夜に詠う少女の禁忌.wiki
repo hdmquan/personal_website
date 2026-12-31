@@ -1,0 +1,50 @@
+{{Album
+ | title = 紅夜に詠う少女の禁忌
+ | artist = Yura Hatsuki
+ | released = 24 April 2016
+ | image = [[File:Yura Hatsuki - 紅夜に詠う少女の禁忌.jpg|250px]]
+ | genre = Classical, Pop, Electronic
+ | catalogue = HASE-002
+ | event = M3-37
+}}
+[https://hatukiyura.sakura.ne.jp/utaushojo/ ''紅夜に詠う少女の禁忌''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 24 April 2016. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/utaushojo/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=薄紅の唇
+|writer 1=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 1=0:47
+|track 2=血宴 -Vampire's Banquet-
+|writer 2=Lyrics: 夕野ヨシミ / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら＆海紅
+|length 2=4:11
+|track 3=Diana
+|writer 3=Lyrics: 葉月ゆら / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら＆海紅
+|length 3=4:22
+|track 4=Enmity Love
+|writer 4=Lyrics: 夕野ヨシミ / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら＆海紅
+|length 4=4:03
+|track 5=呪血のアリストラクシー
+|writer 5=Lyrics: 光ノ巣 / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら＆海紅
+|length 5=4:59
+|track 6=Klema
+|writer 6=Lyrics: 海紅 / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら＆海紅
+|length 6=4:21
+|track 7=蠱惑の指先
+|writer 7=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 7=0:27
+|total length=23:10
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/xnto5730zxax}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/utaushojo/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 紅夜に詠う少女の禁忌 -->
+[[Category:Albums]]

@@ -1,0 +1,65 @@
+{{Album
+ | title = Lost Eden
+ | artist = Yura Hatsuki
+ | released = 13 August 2022
+ | image = [[File:Yura Hatsuki - Lost Eden.jpg|250px]]
+ | genre = Pop, Electronic, Stage & Screen, Rock
+ | catalogue = HATU-051
+ | event = C100
+}}
+[https://hatukiyura.sakura.ne.jp/losteden/ ''Lost Eden''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 13 August 2022. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/losteden/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "UFO☆UFO -ボクのともだち-" also appears on [[Enchanté]].
+
+== Track listing ==
+{{Tracks
+|track 1=UFO☆UFO -ボクのともだち-
+|writer 1=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=3:36
+|track 2=続編未遂
+|writer 2=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 2=3:37
+|track 3=終末のワンルーム
+|writer 3=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=3:13
+|track 4=Paradise
+|writer 4=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=0:56
+|track 5=華恋遊女
+|writer 5=Lyrics: 葉月ゆら / Composition: とろまる(Parasol Pig) / Arrangement: とろまる(Parasol Pig) / Vocals: 葉月ゆら
+|length 5=3:35
+|track 6=The Other Side - Evil Succubus -
+|writer 6=Lyrics: 海兎＆葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 塚越雄一朗(NanosizeMir)
+|length 6=4:15
+|track 7=Lost
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=1:09
+|track 8=UFO☆UFO -ボクのともだち Instrumental
+|length 8=3:35
+|track 9=続編未遂 Instrumental
+|length 9=3:39
+|track 10=終末のワンルーム Instrumental
+|length 10=3:14
+|track 11=華恋遊女 Instrumental
+|length 11=3:35
+|track 12=The Other Side - Evil Succubus -Instrumental
+|length 12=4:15
+|total length=38:40
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/lost-eden}}
+
+{{#ev:youtube|BpX244pyclU}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/losteden/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Lost Eden -->
+[[Category:Albums]]

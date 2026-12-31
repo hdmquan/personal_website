@@ -1,0 +1,63 @@
+{{Album
+ | title = 夢幻妖夜行
+ | artist = Yura Hatsuki
+ | released = 27 October 2019
+ | image = [[File:Yura Hatsuki - 夢幻妖夜行.jpg|250px]]
+ | genre = Electronic, Pop, Rock, Folk, World, & Country, Stage & Screen
+ | catalogue = HATU-042
+ | event = M3-44
+}}
+[https://hatukiyura.sakura.ne.jp/mugen_a_yakou/ ''夢幻妖夜行''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 27 October 2019. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/mugen_a_yakou/ Official release information]</ref>
+
+== Related release ==
+''夢幻妖夜行'' was released with [[Cauchemar|''Cauchemar'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=髑髏街道
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=1:19
+|track 2=花魁夜行
+|writer 2=Lyrics: 月棘苑子 / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 2=4:46
+|track 3=戀廻 -Renkai-
+|writer 3=Lyrics: 海兎 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 3=4:01
+|track 4=妖刀 雷紅斬
+|writer 4=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 4=4:37
+|track 5=欲心の怪
+|writer 5=Lyrics: 夕野ヨシミ(IOSYS) / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 5=4:43
+|track 6=夜叉天狗と幽世の森
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:03
+|track 7=躯鳥
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:15
+|track 8=花魁夜行 (instrumental)
+|length 8=4:46
+|track 9=戀廻 -RENKAI- (instrumental)
+|length 9=4:01
+|track 10=妖刀 雷紅斬 (instrumental)
+|length 10=4:37
+|track 11=欲心の怪 (instrumental)
+|length 11=4:43
+|track 12=夜叉天狗と幽世の森 (instrumental)
+|length 12=4:03
+|total length=46:54
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/ouuufmaagfwx}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/mugen_a_yakou/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 夢幻妖夜行 -->
+[[Category:Albums]]

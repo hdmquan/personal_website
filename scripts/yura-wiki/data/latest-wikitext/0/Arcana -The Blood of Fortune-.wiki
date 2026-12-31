@@ -1,0 +1,62 @@
+{{Album
+ | title = Arcana -The Blood of Fortune-
+ | artist = Yura Hatsuki
+ | released = 31 October 2021
+ | image = [[File:Yura Hatsuki - Arcana -The Blood of Fortune-.jpg|250px]]
+ | genre = Pop, Electronic, Stage & Screen
+ | catalogue = Not documented
+ | event = M3 2021 Autumn
+}}
+[https://hatukiyura.sakura.ne.jp/arcana/ ''Arcana -The Blood of Fortune-''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 October 2021. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/arcana/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=崩れる塔
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:35
+|track 2=イデアの偶像 Arcana Version
+|writer 2=Lyrics: sioborn / Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 2=4:31
+|track 3=Fall to the dark side
+|writer 3=Lyrics: 海兎 / Composition: 矢野トモ(WIZARD ODYSSEY) / Arrangement: 矢野トモ(WIZARD ODYSSEY) / Vocals: 葉月ゆら
+|length 3=4:19
+|track 4=キューピッド
+|writer 4=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 4=3:44
+|track 5=Arcana -XV-
+|writer 5=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 5=4:18
+|track 6=ジゼル
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:06
+|track 7=忘却の聖杯
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:44
+|track 8=デアの偶像 Arcana Version -Instrumental-
+|length 8=4:32
+|track 9=Fall to the dark side -Instrumental-
+|length 9=4:20
+|track 10=キューピッド -Instrumental-
+|length 10=3:44
+|track 11=Arcana -XV- -Instrumental-
+|length 11=4:18
+|track 12=ジゼル -Instrumental-
+|length 12=4:08
+|total length=43:19
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/arcana-the-blood-of-fortune}}
+
+{{#ev:youtube|28tWWKcjTnU}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/arcana/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Arcana .The Blood of Fortune_ -->
+[[Category:Albums]]

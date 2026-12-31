@@ -1,0 +1,58 @@
+
+
+{{Guest release
+ | image = GIRL-0007.jpg
+ | title = reverence
+ | circle = [[少女病]]
+ | released = 11 August 2006
+ | catalogue = GIRL-0007
+}}
+''reverence'' is the second of [[少女病]]'s I've Sound tribute albums, released alongside ''admiration'' at Comiket 70 on 11 August 2006. Yura sings “Take me high”.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || IMMORAL
+|-
+| 2 || Leaf ticket
+|-
+| 3 || birthday eve
+|-
+| 4 || Undying Love
+|-
+| 5 || Take me high
+|-
+| 6 || eclipse
+|-
+| 7 || 夏草の線路
+|-
+| 8 || Imaginary affair
+|}
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || IMMORAL
+|-
+| 2 || Leaf ticket
+|-
+| 3 || birthday eve
+|-
+| 4 || Undying Love
+|-
+| 5 || Take me high
+|-
+| 6 || eclipse
+|-
+| 7 || 夏草の線路
+|-
+| 8 || Imaginary affair
+|}
+
+== References ==
+* [https://musicbrainz.org/release/e6f7aaa9-e3db-449e-aa5f-ee6df76264bf MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

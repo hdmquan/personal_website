@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 女帝 ～インバラトゥーラ～
+ | artist = [[Yura Hatsuki]]
+ | released = 2017
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2017
+
+== Credits ==
+* [[Yura Hatsuki]] — lyrics (with Giwa)
+* Vocals: Saori Terai.
+
+== Gameplay ==
+{{#ev:youtube|MfNUzz1d0Ho|800|center|Taiko no Tatsujin chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

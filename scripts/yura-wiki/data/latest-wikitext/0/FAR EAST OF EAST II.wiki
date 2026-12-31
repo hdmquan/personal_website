@@ -1,0 +1,13 @@
+[[File:Tatsh - FAR EAST OF EAST II.jpg|250px|cover art]]
+
+{{Guest release
+ | title = FAR EAST OF EAST II
+ | circle = [[Tatsh|TatshMusicCircle]]
+ | released = 30 December 2009
+ | catalogue = TMCCD-005
+}}
+
+''FAR EAST OF EAST II'' is a TatshMusicCircle Touhou arrangement album distributed at Comiket 77. Yura sings "Eternal Wind".
+
+[[Category:Collaborations]]
+[[Category:Albums]]

@@ -1,0 +1,13 @@
+[[File:Tatsh - FAR EAST OF EAST.jpg|250px|cover art]]
+
+{{Guest release
+ | title = FAR EAST OF EAST
+ | circle = [[Tatsh|TatshMusicCircle]]
+ | released = 15 August 2009
+ | catalogue = TMCCD-003
+}}
+
+''FAR EAST OF EAST'' is a TatshMusicCircle Touhou arrangement album distributed at Comiket 76. Yura sings "幻想の空".
+
+[[Category:Collaborations]]
+[[Category:Albums]]

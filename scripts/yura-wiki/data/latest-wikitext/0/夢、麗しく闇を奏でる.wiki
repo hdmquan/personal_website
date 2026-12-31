@@ -1,0 +1,43 @@
+{{Album
+ | title = 夢、麗しく闇を奏でる
+ | artist = Yura Hatsuki
+ | released = 28 October 2012
+ | image = [[File:Yura Hatsuki - 夢、麗しく闇を奏でる.jpg|250px]]
+ | genre = Electronic, Rock, Children's, Non-Music, Folk, World, & Country
+ | catalogue = Not documented
+ | event = M3-30
+}}
+[https://hatukiyura.sakura.ne.jp/yumegoth/ ''夢、麗しく闇を奏でる''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 28 October 2012. It contains 6 tracks.<ref>[https://hatukiyura.sakura.ne.jp/yumegoth/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Prelude ~clavis~
+|writer 1=Composition: 甲斐ユウ / Arrangement: 甲斐ユウ
+|length 1=0:37
+|track 2=夢、麗しく闇を奏でる
+|writer 2=Lyrics: 葉月ゆら / Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: このり, 凪 佳ニ, 月子, 葉月ゆら
+|length 2=3:43
+|track 3=月子の言葉
+|writer 3=Vocals: 月子
+|length 3=5:29
+|track 4=凪の言葉
+|writer 4=Vocals: 凪 佳ニ
+|length 4=4:24
+|track 5=葉月の言葉
+|writer 5=Vocals: 葉月ゆら
+|length 5=5:33
+|track 6=このりの言葉
+|writer 6=Vocals: このり
+|length 6=5:15
+|total length=25:01
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/yumegoth/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 夢麗しく闇を奏でる -->
+[[Category:Albums]]

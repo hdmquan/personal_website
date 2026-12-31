@@ -1,0 +1,62 @@
+{{Album
+ | title = Spooktacular
+ | artist = Yura Hatsuki
+ | released = 29 October 2023
+ | image = [[File:Yura Hatsuki - Spooktacular.jpg|250px]]
+ | genre = Pop, Electronic, Stage & Screen
+ | catalogue = Not documented
+ | event = M3 2023 Autumn
+}}
+[https://hatukiyura.sakura.ne.jp/spooktacular/ ''Spooktacular''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 29 October 2023. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/spooktacular/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=選ばれた悪夢
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=1:13
+|track 2=心臓裁判
+|writer 2=Lyrics: sioborn(創作堂さくら紅葉) / Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 2=3:46
+|track 3=ツギハギ男爵と欲張りメイド
+|writer 3=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 3=3:06
+|track 4=My Little Lady
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=4:16
+|track 5=マリッジ・トゥルー
+|writer 5=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 5=3:33
+|track 6=Spooktacular
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:46
+|track 7=眠りの時間
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=1:00
+|track 8=心臓裁判 Instrumental
+|length 8=3:46
+|track 9=ツギハギ男爵と欲張りメイド Instrumental
+|length 9=3:07
+|track 10=My Little Lady Instrumental
+|length 10=4:16
+|track 11=マリッジ・トゥルー Instrumental
+|length 11=3:33
+|track 12=Spooktacular Instrumental
+|length 12=3:48
+|total length=39:10
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/spooktacular}}
+
+{{#ev:youtube|ShYxp17z9kQ}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/spooktacular/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Spooktacular -->
+[[Category:Albums]]

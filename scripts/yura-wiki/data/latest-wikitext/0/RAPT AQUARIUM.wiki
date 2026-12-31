@@ -1,0 +1,49 @@
+{{Album
+ | title = RAPT AQUARIUM
+ | artist = Yura Hatsuki
+ | released = 11 August 2012
+ | image = [[File:Yura Hatsuki - RAPT AQUARIUM.jpg|250px]]
+ | genre = Electronic
+ | catalogue = HATE-003
+ | event = C82
+}}
+[https://hatukiyura.sakura.ne.jp/rapt/ ''RAPT AQUARIUM''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 11 August 2012. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/rapt/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=SKY FLOAT
+|writer 1=Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 1=2:15
+|track 2=LUNATIC LOLITA
+|writer 2=Lyrics: くろみん / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 2=5:57
+|track 3=DATA Soda Traveller
+|writer 3=Lyrics: くろみん / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=5:40
+|track 4=DEEP SPACE
+|writer 4=Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 4=6:57
+|track 5=RAPT AQUARIUM
+|writer 5=Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 5=3:31
+|track 6=Egoist Mermaid
+|writer 6=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 6=6:01
+|track 7=空白のレーゲンシルム
+|writer 7=Lyrics: くろみん / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 7=6:01
+|track 8=Enchant Plantarium
+|writer 8=Lyrics: くろみん / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 8=5:57
+|total length=42:19
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/rapt/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: RAPT AQUARIUM -->
+[[Category:Albums]]

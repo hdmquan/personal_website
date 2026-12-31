@@ -283,6 +283,9 @@ html::-webkit-scrollbar-thumb { background: rgba(150, 110, 130, 0.28); border: 2
 #yura-colophon .col-stat { display: none !important; }
 #yura-colophon .col-credit { font-family: var(--mincho); font-weight: 600; font-size: .86rem; color: var(--text-2); line-height: 1.7; margin-top: 0; }
 #yura-colophon .stat-tip { left: auto; right: 0; font-family: var(--mincho); font-size: .78rem; border-radius: 0; }
+#yura-colophon .col-wiki a { font-family: var(--mincho); font-weight: 600; font-size: .86rem; color: var(--accent); border-bottom-color: var(--gilt-soft); }
+#yura-colophon .col-wiki a:hover { color: var(--accent-hi); border-bottom-color: var(--gilt); }
+.top-icon-btn.wiki-top-link { width: auto; padding: 0 11px; font-family: var(--mincho); font-weight: 600; font-size: .8rem; letter-spacing: .06em; text-decoration: none; }
 
 /* ── Album detail (980 container) ── */
 #album-view { max-width: var(--max-w); padding-top: calc(env(safe-area-inset-top) + .9rem); }

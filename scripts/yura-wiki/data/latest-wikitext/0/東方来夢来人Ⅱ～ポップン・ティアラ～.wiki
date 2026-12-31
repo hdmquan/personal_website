@@ -1,0 +1,52 @@
+{{Album
+ | title = 東方来夢来人Ⅱ～ポップン・ティアラ～
+ | artist = Yura Hatsuki
+ | released = 14 March 2010
+ | image = [[File:Yura Hatsuki - 東方来夢来人Ⅱ～ポップン・ティアラ～.jpg|250px]]
+ | genre = Pop, Electronic
+ | catalogue = HATO-002
+ | event = Reitaisai 7
+}}
+[https://hatukiyura.sakura.ne.jp/lime2/ ''東方来夢来人Ⅱ～ポップン・ティアラ～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 14 March 2010. It contains 9 tracks.<ref>[https://hatukiyura.sakura.ne.jp/lime2/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=リリーの花粉最前線！
+|writer 1=Lyrics: 溝口ゆうま (Innocent Key) / Arrangement: yohine(Innocent Key) / Vocals: ココ(Innocent Key)
+|length 1=4:16
+|track 2=天上天下唯我love song
+|writer 2=Lyrics: 夕野ヨシミ(IOSYS) / Arrangement: MiYAMO(こなぐすり) / Vocals: 葉月ゆら
+|length 2=4:09
+|track 3=それは素敵なことだから ～ Shoot the Scandal!!
+|writer 3=Lyrics: 夕野ヨシミ（IOSYS） / Arrangement: Tetsushi（REd Hot HouSe） / Vocals: 葉月ゆら
+|length 3=5:15
+|track 4=昨日のケンカ、今日のアメ。明日はハレ！
+|writer 4=Lyrics: 夕野ヨシミ（IOSYS） / Arrangement: CHEEBOW（くじら音楽部） / Vocals: 月子（stretta di mano）
+|length 4=3:35
+|track 5=届け恋のマジックミサイル
+|writer 5=Lyrics: たまごまご（たまごまごごはん） / Arrangement: 天音（Rolling Contact） / Vocals: 都築きせの
+|length 5=4:59
+|track 6=ロマンス飛行
+|writer 6=Lyrics: めらみぽっぷ（こすもぽりたん） / Arrangement: KAISE（Fine Feeling） / Vocals: めらみぽっぷ（こすもぽりたん）
+|length 6=4:23
+|track 7=こんなに綺麗な月夜だからきっと甘いミルク味
+|writer 7=Lyrics: 夕野ヨシミ(IOSYS) / Arrangement: MiYAMO(こなぐすり) / Vocals: ココ(Innocent Key), 月子(stretta di mano), 都築きせの, 葉月ゆら
+|length 7=3:30
+|track 8=こんなに綺麗な腋だからきっと甘いミルク味
+|writer 8=Lyrics: 夕野ヨシミ（IOSYS） / Arrangement: MiYAMO（こなぐすり） / Vocals: 砂吹・凪圭二・森井ケンシロウ
+|length 8=3:35
+|track 9=[こんなに綺麗な月夜だからきっと甘いミルク味]
+|writer 9=Lyrics: 夕野ヨシミ(IOSYS) / Arrangement: MiYAMO(こなぐすり) / Vocals: ココ(Innocent Key), 月子(stretta di mano), 都築きせの, 葉月ゆら
+|length 9=6:33
+|total length=40:15
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/lime2/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 東方来夢来人Ⅱ ポップン.ティアラ -->
+[[Category:Albums]]

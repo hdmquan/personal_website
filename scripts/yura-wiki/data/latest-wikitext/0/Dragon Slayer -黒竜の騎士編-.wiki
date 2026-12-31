@@ -1,0 +1,64 @@
+{{Album
+ | title = Dragon Slayer -黒竜の騎士編-
+ | artist = Yura Hatsuki
+ | released = 10 August 2018
+ | image = [[File:Yura Hatsuki - Dragon Slayer -黒竜の騎士編-.jpg|250px]]
+ | genre = Pop, Rock, Stage & Screen
+ | catalogue = HATU-036
+ | event = C94
+}}
+[https://hatukiyura.sakura.ne.jp/dragonslayer/ ''Dragon Slayer -黒竜の騎士編-''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 10 August 2018. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/dragonslayer/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "琥珀と忘却の旅人" also appears on [[夜想陽炎]].
+
+== Track listing ==
+{{Tracks
+|track 1=眠れる森の少女
+|writer 1=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=3:44
+|track 2=magia★magia
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗（NanosizeMir） / Arrangement: 塚越雄一朗（NanosizeMir） / Vocals: 葉月ゆら
+|length 2=3:39
+|track 3=黒い柩のメニエ
+|writer 3=Lyrics: 月棘 苑子 / Composition: 五十嵐芳樹 / Arrangement: 五十嵐芳樹 / Vocals: 葉月ゆら
+|length 3=4:21
+|track 4=それは夜明けの夢のような
+|writer 4=Lyrics: 夕野ヨシミ（IOSYS） / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:36
+|track 5=真夏のロミオ
+|writer 5=Lyrics: 夕野ヨシミ（IOSYS） / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=4:18
+|track 6=Dragon Slayer 黒竜の騎士編
+|writer 6=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=1:24
+|track 7=琥珀と忘却の旅人
+|writer 7=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=2:07
+|track 8=彼の地からの誘い
+|writer 8=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 8=1:09
+|track 9=magia★magia -Instrumental Version-
+|length 9=3:40
+|track 10=黒い柩のメニエ -Instrumental Version-
+|length 10=4:23
+|track 11=それは夜明けの夢のような -Instrumental Version-
+|length 11=3:36
+|track 12=真夏のロミオ -Instrumental Version-
+|length 12=4:18
+|total length=40:15
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/dragon-slayer_shicyou}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/dragonslayer/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Dragon Slayer .黒竜の騎士編_ -->
+[[Category:Albums]]

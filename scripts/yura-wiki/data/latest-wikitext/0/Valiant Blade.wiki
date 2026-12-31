@@ -1,0 +1,41 @@
+
+
+{{Guest release
+ | image = Guest cover - Valiant Blade.jpg
+ | title = Valiant Blade
+ | circle = [[EastNewSound]]
+ | released = 06 May 2018
+ | catalogue = ENS-0058
+}}
+''Valiant Blade'' is an album by [[EastNewSound]], released at Reitaisai 15 on 6 May 2018. Yura sings the opening track, “終焉のセレナーデ”, arranged by 黒鳥 with lyrics by くまりす.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 終焉のセレナーデ
+|-
+| 2 || Springtime
+|-
+| 3 || 迷夢ソウル
+|-
+| 4 || true end
+|-
+| 5 || Material
+|-
+| 6 || ホワイトウォーター
+|-
+| 7 || pain syndrome
+|-
+| 8 || 同じ景色
+|-
+| 9 || Dependence
+|-
+| 10 || split second
+|}
+
+== References ==
+* [https://musicbrainz.org/release/a2354792-11bb-456c-b3c3-fddb41444ed6 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

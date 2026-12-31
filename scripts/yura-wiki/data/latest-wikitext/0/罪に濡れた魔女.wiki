@@ -1,0 +1,56 @@
+{{Album
+ | title = 罪に濡れた魔女
+ | artist = Yura Hatsuki
+ | released = 31 December 2015
+ | image = [[File:Yura Hatsuki - 罪に濡れた魔女.jpg|250px]]
+ | genre = Electronic, Pop, Rock
+ | catalogue = HATU-023
+ | event = C89
+}}
+[https://hatukiyura.sakura.ne.jp/tumiwi/ ''罪に濡れた魔女''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2015. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/tumiwi/ Official release information]</ref>
+
+== Related release ==
+''罪に濡れた魔女'' was released with [[Vanilla Mode|''Vanilla Mode'']] as a linked pair.
+
+== Other appearances ==
+* A version of "罪に濡れた魔女" also appears on [[Enchanté]].
+
+== Track listing ==
+{{Tracks
+|track 1=禁断の林檎
+|writer 1=Composition: 梨山虎次郎 / Arrangement: 梨山虎次郎 / Vocals: 葉月ゆら
+|length 1=0:34
+|track 2=罪に濡れた魔女
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗（NanosizeMir） 作詞：葉月ゆら / Arrangement: 塚越雄一朗（NanosizeMir） 作詞：葉月ゆら / Vocals: 葉月ゆら
+|length 2=3:57
+|track 3=RED LUNACY
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=4:04
+|track 4=死神と鳥籠少女
+|writer 4=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=4:01
+|track 5=Black Masquerade
+|writer 5=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 白戸佑輔 / Arrangement: 白戸佑輔 / Vocals: 葉月ゆら
+|length 5=4:06
+|track 6=球体関節人形
+|writer 6=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 6=3:32
+|track 7=未完全な月
+|writer 7=Composition: 梨山虎次郎 / Arrangement: 梨山虎次郎 / Vocals: 葉月ゆら
+|length 7=0:37
+|total length=20:51
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/mmudt0twmunw}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/tumiwi/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 罪に濡れた魔女 -->
+[[Category:Albums]]

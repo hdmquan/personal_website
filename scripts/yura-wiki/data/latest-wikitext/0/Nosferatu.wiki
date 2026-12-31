@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = Nosferatu
+ | artist = [[Yura Hatsuki]]
+ | released = 2024
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2024
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+* Released under Seifuu Meigetsu (Drop × Yura Hatsuki).
+
+== Gameplay ==
+{{#ev:youtube|5VnDqUXgnNs|800|center|Taiko no Tatsujin chart view}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

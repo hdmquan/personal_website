@@ -1,0 +1,63 @@
+{{Album
+ | title = Emerald Alice
+ | artist = Yura Hatsuki
+ | released = 31 December 2016
+ | image = [[File:Yura Hatsuki - Emerald Alice.jpg|250px]]
+ | genre = Jazz, Pop, Electronic, Rock
+ | catalogue = HATU-027
+ | event = C91
+}}
+[https://hatukiyura.sakura.ne.jp/emalice/ ''Emerald Alice''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2016. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/emalice/ Official release information]</ref>
+
+== Related release ==
+''Emerald Alice'' was released with [[Silver Blanchette|''Silver Blanchette'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=Down the Rabbit Hole
+|writer 1=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 1=1:38
+|track 2=Emerald Alice
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:11
+|track 3=Replant
+|writer 3=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 3=4:18
+|track 4=Selfish Charm
+|writer 4=Lyrics: 夕野ヨシミ(IOSYS) / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=3:59
+|track 5=歌壇少女
+|writer 5=Lyrics: 一斗まる / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=4:08
+|track 6=炎恋
+|writer 6=Lyrics: 葉月ゆら / Composition: 塚越雄一朗 / Arrangement: 塚越雄一朗 / Vocals: 葉月ゆら
+|length 6=4:39
+|track 7=眠れるおとぎ話
+|writer 7=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 7=0:34
+|track 8=Emerald Alice-Instrumental Version-
+|length 8=4:12
+|track 9=Replant-Instrumental Version-
+|length 9=4:18
+|track 10=Selfish Charm-Instrumental Version-
+|length 10=3:59
+|track 11=少女歌壇-Instrumental Version-
+|length 11=4:09
+|track 12=炎恋-Instrumental Version-
+|length 12=4:38
+|total length=44:44
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/emerald-alice}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/emalice/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Emerald Alice -->
+[[Category:Albums]]

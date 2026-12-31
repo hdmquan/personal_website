@@ -1,0 +1,21 @@
+{{Infobox song
+ | name = Caterpillar Song
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 24 September 2010
+ | type = BMS competition entry
+ | album = [[Gothika 2 ~御伽影牢館~]]
+}}
+[[File:Bitplane - Alice's Adventures in Wonderland.jpg|250px|cover art]]
+
+"Caterpillar Song" was created by Bitplane with Yura on vocals for THE BMS OF FIGHTERS 2010. It placed eighth in the event's individual-score ranking with 124,037 points from 129 impressions.<ref>[https://www.bmsoffighters.net/bof2010/result.html THE BMS OF FIGHTERS 2010 results]</ref>
+
+Yura described it as an ''Alice in Wonderland'' song about the Caterpillar. She compared its vocal delivery to muttering or rap and uploaded a full version to her website in February 2011.<ref>[https://web.archive.org/web/20111210143044/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201009 Archived September 2010 blog]</ref><ref>[https://web.archive.org/web/20111210142520/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201102 Archived February 2011 blog]</ref> It appeared as track four on ''[[Gothika 2 ~御伽影牢館~]]'' in August 2011. A longer 5:56 version was released on Bitplane's ''Alice's Adventures in Wonderland'' in 2012.<ref>[https://bitplane.bandcamp.com/album/alices-adventures-in-wonderland ''Alice's Adventures in Wonderland'' on Bandcamp]</ref> The song later entered ''maimai UNiVERSE PLUS''.
+
+== Gameplay ==
+{{#ev:youtube|q6LryQVwBy8|800|center|BMS chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

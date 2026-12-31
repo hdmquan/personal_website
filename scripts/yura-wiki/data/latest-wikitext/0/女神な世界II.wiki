@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 女神な世界II
+ | artist = [[Yura Hatsuki]]
+ | released = 2017
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2017
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals (with Hisui)
+* Lyrics: Giwa.
+
+== Gameplay ==
+{{#ev:youtube|AzMTi8jJ8HA|800|center|Official Taiko no Tatsujin chart video}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

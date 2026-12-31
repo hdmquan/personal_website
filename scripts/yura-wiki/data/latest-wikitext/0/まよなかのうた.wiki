@@ -1,0 +1,47 @@
+{{Album
+ | title = まよなかのうた
+ | artist = Yura Hatsuki
+ | released = 31 December 2021
+ | image = [[File:Yura Hatsuki - まよなかのうた.jpg|250px]]
+ | genre = Jazz, Pop, Electronic
+ | catalogue = Not documented
+ | event = C99
+}}
+[https://hatukiyura.sakura.ne.jp/mayonaka_no_uta/ ''まよなかのうた''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2021. It contains 6 tracks.<ref>[https://hatukiyura.sakura.ne.jp/mayonaka_no_uta/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=きれいなよる
+|writer 1=Composition: Drop / Arrangement: Drop
+|length 1=0:52
+|track 2=まよなかのうた-Night of the Dead-
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=3:55
+|track 3=やみのいきもの
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=3:20
+|track 4=ぼくらのせかい
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 4=0:46
+|track 5=まよなかのうた-Night of the Dead-(inst)
+|length 5=3:56
+|track 6=やみのいきもの(inst)
+|length 6=3:20
+|total length=16:09
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/zigpaanalux9}}
+
+{{#ev:youtube|Xh_v9r4uQcM}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/mayonaka_no_uta/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: まよなかのうた -->
+[[Category:Albums]]

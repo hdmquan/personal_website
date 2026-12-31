@@ -1,0 +1,65 @@
+{{Album
+ | title = Luminous
+ | artist = Yura Hatsuki
+ | released = 31 December 2025
+ | image = [[File:Yura Hatsuki - Luminous.jpg|250px]]
+ | genre = Classical, Pop
+ | catalogue = HATU-064 or HATU-065
+ | event = C107
+}}
+[https://hatukiyura.sakura.ne.jp/luminous/ ''Luminous''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2025. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/luminous/ Official release information]</ref>
+
+== Related release ==
+''Luminous'' was released with [[Abyss|''Abyss'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=聖架
+|writer 1=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 1=1:08
+|track 2=コレオを追って
+|writer 2=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 2=3:41
+|track 3=放浪たる忠誠者の青天
+|writer 3=Lyrics: sioborn / Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 3=3:31
+|track 4=燦爛たる約束
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=4:15
+|track 5=Iblis
+|writer 5=Lyrics: 葉月ゆら / Composition: 松岡美弥子 / Arrangement: 松岡美弥子 / Vocals: 葉月ゆら
+|length 5=3:16
+|track 6=Never Land
+|writer 6=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 6=3:44
+|track 7=純潔の灰
+|writer 7=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 7=1:13
+|track 8=コレオを追って -inst-
+|length 8=3:40
+|track 9=放浪たる忠誠者の青天 -inst-
+|length 9=3:31
+|track 10=燦爛たる約束 -inst-
+|length 10=4:16
+|track 11=Iblis -inst-
+|length 11=3:15
+|track 12=Never Land -inst-
+|length 12=3:45
+|total length=39:16
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yurahatuki/luminous}}
+
+{{#ev:youtube|nX06dEXBRuA}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/luminous/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Luminous -->
+[[Category:Albums]]

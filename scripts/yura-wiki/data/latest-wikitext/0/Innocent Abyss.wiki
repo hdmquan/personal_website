@@ -1,0 +1,43 @@
+
+
+{{Guest release
+ | image = Guest cover - Innocent Abyss.jpg
+ | title = Innocent Abyss
+ | circle = [[EastNewSound]]
+ | released = 30 December 2015
+ | catalogue = ENS-0039
+}}
+''Innocent Abyss'' is an album by [[EastNewSound]], released at Comiket 89 on 30 December 2015. Yura sings “夢と光”, track 2, arranged by 黒鳥 with lyrics by くまりす.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Adrasteia
+|-
+| 2 || 夢と光
+|-
+| 3 || clear vision
+|-
+| 4 || LOVE&HAPPY!
+|-
+| 5 || 遠く舞う華
+|-
+| 6 || noise canceller
+|-
+| 7 || raging waves
+|-
+| 8 || Crescunt Falsa
+|-
+| 9 || Cherish Days
+|-
+| 10 || 自己＝証明
+|-
+| 11 || 儚
+|}
+
+== References ==
+* [https://musicbrainz.org/release/d9fa0d51-8f76-4d9c-9658-648e1d99217a MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

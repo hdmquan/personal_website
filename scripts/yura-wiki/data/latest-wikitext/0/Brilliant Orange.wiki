@@ -1,0 +1,33 @@
+{{Album
+ | image = Stretta di mano - Brilliant Orange.jpg
+ | title = Brilliant Orange
+ | artist = Tsukiko
+ | released = 5 May 2010
+ | catalogue = SDM-005
+ | event = M3-25
+}}
+[https://www.tsukiko-voice.com/sdm_cd_BrilliantOrange.html ''Brilliant Orange''] is the first album in [[Tsukiko]]'s [[Stretta di mano|stretta di mano]] colour project, released at M3-25 on 5 May 2010. Yura and Tsukiko sing track 6, an arrangement of “絶対love×love宣言!!” with lyrics by Akiko Watanabe and Yura, music by Tetsushi, and arrangement by じゅん.<ref name="official">[https://www.tsukiko-voice.com/sdm_cd_BrilliantOrange.html ''Brilliant Orange'' official release page]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Sunburst!
+|writer 1=Composition: 杉田“おにおに”浩史 / Arrangement: KAISE / Vocals: 月子
+|track 2=Vacation
+|writer 2=Composition: shingo / Vocals: 月子
+|track 3=HighwayDrive
+|writer 3=Composition: Tetsushi / Vocals: 月子, 凪佳二
+|track 4=おうちへ帰ろう
+|writer 4=Composition: 白戸佑輔 / Vocals: 月子
+|track 5=乙女よ大志を抱け!!
+|writer 5=Lyrics: yura / Composition: 白戸佑輔 / Arrangement: なみへい / Vocals: 月子
+|track 6=絶対love×love宣言!!
+|writer 6=Lyrics: 渡邊亜希子, 葉月ゆら / Composition: 江並哲志 / Arrangement: じゅん / Vocals: 月子, 葉月ゆら
+}}
+
+== External links ==
+* [https://www.tsukiko-voice.com/sdm_cd_BrilliantOrange.html Official release page]
+
+== References ==
+<references />
+
+[[Category:Guest releases]]

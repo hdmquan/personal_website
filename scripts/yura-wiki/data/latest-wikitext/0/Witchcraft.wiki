@@ -1,0 +1,66 @@
+{{Album
+ | title = Witchcraft
+ | artist = Yura Hatsuki
+ | released = 25 April 2021
+ | image = [[File:Yura Hatsuki - Witchcraft.jpg|250px]]
+ | genre = Electronic, Pop, Jazz, Non-Music
+ | catalogue = HATU-048
+ | event = M3-47
+}}
+[https://hatukiyura.sakura.ne.jp/witchcraft/ ''Witchcraft''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 25 April 2021. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/witchcraft/ Official release information]</ref>
+
+== Related release ==
+''Witchcraft'' was released with [[Oracle|''Oracle'']] as a linked pair.
+
+== Other appearances ==
+* A version of "夢の果て" also appears on [[Achroite]].
+
+== Track listing ==
+{{Tracks
+|track 1=闇と虚
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=1:11
+|track 2=薄明のネキュイア
+|writer 2=Lyrics: 月棘苑子 / Composition: INN / Arrangement: INN / Vocals: 葉月ゆら
+|length 2=4:13
+|track 3=鱗、装う偽り姫
+|writer 3=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 3=4:48
+|track 4=深哀 ～クロの魔女とクロい猫～
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=3:57
+|track 5=Love is Darkness
+|writer 5=Lyrics: 夕野ヨシミ(IOSYS) / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=3:57
+|track 6=Witchcraft
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:06
+|track 7=夢の果て
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:07
+|track 8=薄明のネキュイア -Instrumental-
+|length 8=4:13
+|track 9=鱗、装う偽り姫 -Instrumental-
+|length 9=4:48
+|track 10=深哀 ～クロの魔女とクロい猫～ -Instrumental-
+|length 10=3:57
+|track 11=Love is Darkness -Instrumental-
+|length 11=3:57
+|track 12=Witchcraft -Instrumental-
+|length 12=4:06
+|total length=44:20
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/witchcraft}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/witchcraft/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Witchcraft -->
+[[Category:Albums]]

@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 撥条少女時計
+ | artist = [[Yura Hatsuki]]
+ | released = 2018
+ | type = rhythm game
+ | album = Taiko no Tatsujin / #コンパス
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin / #コンパス'''
+* Released: 2018
+
+== Credits ==
+* [[Yura Hatsuki]] — lyrics
+* Also appears in ONGEKI as a #COMPASS crossover.
+
+== Gameplay ==
+{{#ev:youtube|OsbUXX6diRU|800|center|Taiko no Tatsujin chart view}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

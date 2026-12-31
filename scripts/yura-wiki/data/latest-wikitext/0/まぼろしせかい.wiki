@@ -1,0 +1,57 @@
+{{Album
+ | title = まぼろしせかい
+ | artist = Yura Hatsuki
+ | released = 27 April 2025
+ | image = [[File:Yura Hatsuki - まぼろしせかい.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = Not documented
+ | event = M3 2025 Spring
+}}
+[https://hatukiyura.sakura.ne.jp/maboroshisekai/ ''まぼろしせかい''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 27 April 2025. It contains 10 tracks.<ref>[https://hatukiyura.sakura.ne.jp/maboroshisekai/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=だれもしらない
+|writer 1=Composition: Drop / Arrangement: Drop
+|length 1=0:41
+|track 2=まぼろしせかい：魔女の繭
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 2=4:39
+|track 3=ボタンの瞳の騎士
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 3=4:15
+|track 4=真珠の初恋
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 4=4:02
+|track 5=Shadow Shape まぼろしver
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら / Chorus: 葉月ゆら
+|length 5=4:18
+|track 6=おいしいつき
+|writer 6=Composition: Drop / Arrangement: Drop
+|length 6=1:18
+|track 7=まぼろしせかい：魔女の繭 (Instrumental)
+|length 7=4:39
+|track 8=ボタンの瞳の騎士 (Instrumental)
+|length 8=4:14
+|track 9=真珠の初恋 (Instrumental)
+|length 9=4:03
+|track 10=Shadow Shape まぼろしver (Instrumental)
+|length 10=4:19
+|total length=36:28
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/gs3omlmmzfho}}
+
+{{#ev:youtube|RDvNAH2iX00}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/maboroshisekai/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: まぼろしせかい -->
+[[Category:Albums]]

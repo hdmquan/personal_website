@@ -1,0 +1,62 @@
+{{Album
+ | title = Night Bloom
+ | artist = Yura Hatsuki
+ | released = 26 October 2025
+ | image = [[File:Yura Hatsuki - Night Bloom.jpg|250px]]
+ | genre = Rock, Pop, Stage & Screen
+ | catalogue = Not documented
+ | event = M3 2025 Autumn
+}}
+[https://hatukiyura.sakura.ne.jp/nightbloom/ ''Night Bloom''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 26 October 2025. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/nightbloom/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=忍び寄る夜
+|writer 1=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 1=0:55
+|track 2=Night Bloom
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:22
+|track 3=冥界へ連れ立って
+|writer 3=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 3=3:16
+|track 4=No exit
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=3:52
+|track 5=黄金の魔人
+|writer 5=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 5=3:22
+|track 6=残響
+|writer 6=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 6=1:14
+|track 7=テアートルの怪人
+|writer 7=Lyrics: sioborn / Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 7=3:54
+|track 8=Night Bloom (Instrumental)
+|length 8=4:23
+|track 9=冥界へ連れ立って (Instrumental)
+|length 9=3:16
+|track 10=No exit (Instrumental)
+|length 10=3:52
+|track 11=黄金の魔人 (Instrumental)
+|length 11=3:22
+|track 12=テアートルの怪人 (Instrumental)
+|length 12=3:55
+|total length=39:44
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yurahatuki/nightbloom}}
+
+{{#ev:youtube|wAWcMKxfmKA}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/nightbloom/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Night Bloom -->
+[[Category:Albums]]

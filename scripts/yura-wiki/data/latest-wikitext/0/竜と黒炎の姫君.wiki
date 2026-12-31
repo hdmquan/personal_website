@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 竜と黒炎の姫君
+ | artist = [[Yura Hatsuki]]
+ | released = 2016
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2016
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+
+
+== Gameplay ==
+{{#ev:youtube|fBauH8GJiZ4|800|center|Taiko no Tatsujin chart view}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

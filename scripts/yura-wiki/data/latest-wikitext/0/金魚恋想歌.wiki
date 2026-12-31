@@ -1,0 +1,86 @@
+{{Album
+ | title = 金魚恋想歌
+ | artist = Yura Hatsuki
+ | released = 8 February 2008
+ | image = [[File:Yura Hatsuki - 金魚恋想歌.jpg|250px]]
+ | genre = Pop, Electronic, Rock, Reggae, Children's
+ | catalogue = MCVX-0002
+ | event = Retail release
+}}
+[https://web.archive.org/web/20080418001410/http://hatukiyura.sakura.ne.jp/ ''金魚恋想歌''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 8 February 2008. It contains 15 tracks.<ref>[https://web.archive.org/web/20080418001410/http://hatukiyura.sakura.ne.jp/ Official release information]</ref>
+
+
+
+
+== Background ==
+Yura announced reservations for ''金魚恋想歌'' in January 2008, with the retail release set for 8 February. 朽木キリヒト created the artwork, continuing a working relationship that reached back to her handmade debut.<ref name="blog200801">[https://web.archive.org/web/20111210140231/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200801 Archived January 2008 blog]</ref>
+
+Several songs had already passed through her website. "本の旅人" was composed by 友蔵 from words Yura wrote with たまごまご. "happy☆day" came from her work with vin-PRAD. "羽衣" pairs her with 星見蒼人, who also composed the song. The title track was previewed in July 2007, seven months before the album appeared. The record also gathers "運命のワルツ" and the full version of "Childlike Wish", both of which began as web releases in 2006.<ref name="blog200703">[https://web.archive.org/web/20111210135404/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200703 Archived March 2007 blog]</ref><ref name="blog200706">[https://web.archive.org/web/20111210135426/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200706 Archived June 2007 blog]</ref><ref name="blog200707">[https://web.archive.org/web/20111210143250/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200707 Archived July 2007 blog]</ref><ref name="blog200708">[https://web.archive.org/web/20111210143432/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200708 Archived August 2007 blog]</ref>
+
+== Other appearances ==
+* A version of "天使の羽" also appears on [[La Pucelle]].
+* A version of "金魚恋想歌" also appears on [[幻恋楼閣談集]].
+* "happy☆day" was registered on [[Muzie|muzie]] on 22 March 2007 as a short version.
+* "金魚恋想歌" was registered on [[Muzie|muzie]] on 12 July 2007 as a short version.
+* "Night messenger" was registered on [[Muzie|muzie]] on 19 August 2007 as a short version.
+* "MOON" was registered on [[Muzie|muzie]] on 13 October 2007 as a short version.
+
+== Track listing ==
+{{Tracks
+|track 1=happy☆day
+|writer 1=Lyrics: vin-PRAD / Composition: vin-PRAD / Arrangement: vin-PRAD / Vocals: 葉月ゆら / Chorus: RIKO
+|length 1=3:51
+|track 2=天使の羽
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:48
+|track 3=本の旅人
+|writer 3=Lyrics: 葉月ゆら, たまごまご / Composition: 友蔵 / Vocals: 葉月ゆら
+|length 3=3:04
+|track 4=kiss me kiss me
+|writer 4=Lyrics: 葉月ゆら / Composition: tetsushi / Vocals: 葉月ゆら
+|length 4=5:17
+|track 5=運命のワルツ
+|writer 5=Lyrics: 葉月ゆら / Composition: harunosuke / Vocals: 葉月ゆら
+|length 5=3:43
+|track 6=Childlike Wish ～永遠と瞬間のあいだで～fullver
+|writer 6=Lyrics: 新堂いつき / Composition: 虹音 / Vocals: 葉月ゆら
+|length 6=5:24
+|track 7=MOON
+|writer 7=Lyrics: 葉月ゆら / Composition: K-MASERA / Vocals: 葉月ゆら
+|length 7=4:41
+|track 8=Shining Star
+|writer 8=Lyrics: 葉月ゆら / Composition: Tsukasa（矢鴇つかさ） / Vocals: 葉月ゆら
+|length 8=5:19
+|track 9=ナイトメッセンジャー
+|writer 9=Lyrics: 葉月ゆら / Composition: スパーイ大作 / Vocals: 葉月ゆら
+|length 9=4:25
+|track 10=羽衣
+|writer 10=Lyrics: 星見蒼人 / Composition: 星見蒼人 / Vocals: 葉月ゆら, 樹詩音
+|length 10=5:03
+|track 11=脱·パラダイム
+|writer 11=Lyrics: 葉月ゆら / Composition: 小池修也 / Vocals: 葉月ゆら
+|length 11=3:11
+|track 12=金魚恋想歌
+|writer 12=Vocals: 葉月ゆら
+|length 12=4:33
+|track 13=風が微笑んだ午後
+|writer 13=Lyrics: 安藤浩二 / Composition: 安藤浩二 / Vocals: 葉月ゆら
+|length 13=4:17
+|track 14=ねこねこ市役所
+|writer 14=Lyrics: 葉月ゆら / Composition: 葉月ゆら / Vocals: 葉月ゆら
+|length 14=0:33
+|track 15=デパチカ（北海道物産展ver）
+|writer 15=Vocals: 葉月ゆら
+|length 15=1:08
+|total length=59:16
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://web.archive.org/web/20080418001410/http://hatukiyura.sakura.ne.jp/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 金魚恋想歌 -->
+[[Category:Albums]]

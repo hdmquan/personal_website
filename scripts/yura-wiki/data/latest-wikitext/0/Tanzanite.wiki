@@ -1,0 +1,61 @@
+{{Album
+ | title = Tanzanite
+ | artist = Yura Hatsuki
+ | released = 31 December 2019
+ | image = [[File:Yura Hatsuki - Tanzanite.jpg|250px]]
+ | genre = Classical, Electronic, Pop
+ | catalogue = HATU-044
+ | event = C97
+}}
+[https://hatukiyura.sakura.ne.jp/tanzanite/ ''Tanzanite''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2019. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/tanzanite/ Official release information]</ref>
+
+== Related release ==
+''Tanzanite'' was released with [[Fluorite|''Fluorite'']] as a linked pair.
+
+[[File:Tanzanite clear-file bonus.png|thumb|The Tanzanite clear-file bonuses and the calendar supplied with Fluorite]]
+
+== Track listing ==
+{{Tracks
+|track 1=黒の行進
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=0:51
+|track 2=毒祓いの羊 ～Tanzaniteの生贄～
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 2=4:20
+|track 3=Draculia:Another
+|writer 3=Lyrics: 月棘苑子 / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=3:52
+|track 4=Collapse
+|writer 4=Lyrics: 海兎 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:20
+|track 5=黒翼の呪詛
+|writer 5=Lyrics: 夕野ヨシミ(IOSYS) / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 5=3:55
+|track 6=Strange Circus ～黒い炎の少女～
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:06
+|track 7=蜘蛛占い
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:12
+|track 8=毒祓いの羊 ～Tanzaniteの生贄～ -Instrumental-
+|length 8=4:20
+|track 9=Draculia:Another -Instrumental-
+|length 9=3:52
+|track 10=Collapse -Instrumental-
+|length 10=3:20
+|track 11=黒翼の呪詛 -Instrumental-
+|length 11=3:55
+|track 12=Strange Circus ～黒い炎の少女～ -Instrumental-
+|length 12=4:06
+|total length=41:09
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/tanzanite/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Tanzanite -->
+[[Category:Albums]]

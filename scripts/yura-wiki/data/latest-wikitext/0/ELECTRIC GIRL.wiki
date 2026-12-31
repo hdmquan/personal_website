@@ -1,0 +1,57 @@
+{{Album
+ | title = ELECTRIC GIRL
+ | artist = Yura Hatsuki
+ | released = 31 December 2010
+ | image = [[File:Yura Hatsuki - ELECTRIC GIRL.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = HATU-002
+ | event = C79
+}}
+[https://hatukiyura.sakura.ne.jp/elg/ ''ELECTRIC GIRL''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2010. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/elg/ Official release information]</ref>
+
+
+
+
+== Background ==
+''ELECTRIC GIRL'' is Yura's house and electronic-pop release with Tetsushi. She began discussing the winter project after M3, then posted a crossfade and confirmed its Comiket 79 release in December 2010.<ref name="blog201011">[https://web.archive.org/web/20111210142600/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201011 Archived November 2010 blog]</ref><ref name="blog201012">[https://web.archive.org/web/20111210140513/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201012 Archived December 2010 blog]</ref>
+
+The record revisits "kiss me kiss me" and "Happy new year" in original mixes before closing with Tetsushi's electronic mix of "kiss me kiss me". Yura reported that the Comiket stock sold out. The collaboration continued the SUPIKA side of her work and led into ''Mystic Girl'' the following year.<ref name="blog201101">[https://web.archive.org/web/20111210140510/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201101 Archived January 2011 blog]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=wake up SUPIKA！
+|writer 1=Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 1=1:17
+|track 2=xoxo
+|writer 2=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 2=4:54
+|track 3=Liar
+|writer 3=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=5:10
+|track 4=kiss me kiss me(Original mix)
+|writer 4=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 4=5:17
+|track 5=Happy new year(Original mix)
+|writer 5=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 5=4:14
+|track 6=Jump to the world
+|writer 6=Lyrics: Tetsushi / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 6=5:36
+|track 7=Lost Eden
+|writer 7=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 7=4:45
+|track 8=kiss me kiss me(T's Electro mix)
+|writer 8=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら, 月子
+|length 8=4:59
+|total length=36:12
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/elg/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: ELECTRIC GIRL -->
+[[Category:Albums]]

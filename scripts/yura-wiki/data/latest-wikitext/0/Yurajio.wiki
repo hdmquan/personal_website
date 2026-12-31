@@ -1,0 +1,74 @@
+{{DISPLAYTITLE:ゆらじお}}
+
+''ゆらじお'' was Yura's web radio programme. It began in 2005 while she was publishing songs and voice work through her personal website. Episodes mixed listener messages, birthday greetings, informal conversation and news about music in progress. The programme also brought people from Yura's early web circle onto the microphone. Animator 勉強中 was announced as its first guest in December 2005 and later returned for a conversation lasting around an hour.<ref name="blog2005">[https://web.archive.org/web/20111210141907/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200511 Archived November 2005 blog]</ref><ref name="blog200601">[https://web.archive.org/web/20111210142118/http://geocities.yahoo.co.jp/gl/hatukiyura/view/20060109/1136817649 Yura’s 9 January 2006 blog post]</ref>
+
+The numbering documents a regular run through its first year. Yura announced episode 3 on 12 September 2005, episode 7 on 12 December, episode 10 on 8 March 2006 and episode 13 on 12 June. After episode 13 she said that the programme had become too rambling and considered returning under the name ''ゆらじおZ''. The pause was temporary. Episode 15 appeared in August, episode 16 was recorded in December, and the series had reached episode 20 by April 2007.<ref name="blog200509">[https://web.archive.org/web/20111210142715/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200509 Archived September 2005 blog]</ref><ref name="blog200606">[https://web.archive.org/web/20111210141810/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200606 Archived June 2006 blog]</ref><ref name="blog200704">[https://web.archive.org/web/20111210140958/http://geocities.yahoo.co.jp/gl/hatukiyura/view/20070418/1176830320 Yura’s 18 April 2007 blog post]</ref>
+
+[[File:Yura blog - Yurajio live radio drawing.jpg|thumb|Yura's drawing for the first たまゆら パンドラ☆ナイト live-radio announcement in June 2007]]
+
+==Episode 1 Flash==
+
+In January 2006 Yura announced that ていていた～ had made a Flash animation from the audio of episode 1. She reposted the original programme a few days later after receiving requests for it, describing the old recording as nostalgic and embarrassing.<ref name="blog200601" /> Yura's standalone MP3 is no longer available, but [https://web.archive.org/web/20060707151324id_/http://www.teiteitah.net:80/yurajio.swf ていていた～'s Flash] contains the complete 7 minute 51 second episode.
+
+[[File:Yurajio1 Flash animation.mp4|center|550px|ていていた～'s Flash animation of ''ゆらじお1'', with its original audio]]
+
+==Guests and later episodes==
+
+
+[[File:Yura blog - Pandora Night drawing.jpg|thumb|The drawing attached to the October 2008 パンドラ☆ナイト announcement]]
+
+Yura posted episode 24 at Christmas 2008. In the accompanying blog entry, she wrote that the programme ran for about an hour and featured [[Tsukiko]]. They talked about everyday matters and details of ''[[a la mode]]''.<ref name="blog200812">[https://web.archive.org/web/20111210141513/http://geocities.yahoo.co.jp/gl/hatukiyura/view/20081225/1230214914 Yura’s 25 December 2008 blog post]</ref> The recording runs for 1 hour 2 minutes 2 seconds.
+
+The programme reached episode 25 in June 2010. In her blog, Yura noted that she had not recorded an episode since 2008 and apologised for the dissonant sound at the beginning.<ref name="blog201006">[https://web.archive.org/web/20111210143223/http://geocities.yahoo.co.jp/gl/hatukiyura/view/20100605/1275672459 Yura’s 5 June 2010 blog post]</ref>
+
+==Known recordings==
+
+The programme ran to episode 25. The recordings available for listening are listed below.
+
+{| class="wikitable sortable"
+! Recording
+! Date or period
+! Length
+! Notes
+|-
+| ゆらじお1
+| Before January 2006
+| 7:51
+| Recovered from [https://web.archive.org/web/20060707151324id_/http://www.teiteitah.net:80/yurajio.swf ていていた～'s Flash]
+|-
+| 7月のゆらじお
+| Unidentified July episode
+| 18:20
+| Episode number has not been established
+|-
+| nyurajio
+| Undated
+| 13:53
+| Related recording whose place in the numbering has not been established
+|-
+| ゆらじお20
+| 18 April 2007
+| 34:43
+| Includes a previously unfinished listener-request song<ref name="blog200704" />
+|-
+| ゆらじお22
+| 2007 or 2008
+| 32:45
+| Recovered numbered episode
+|-
+| ゆらじお24
+| 25 December 2008
+| 1:02:02
+| Guest appearance by [[Tsukiko]]<ref name="blog200812" />
+|-
+| ゆらじお25
+| June 2010
+| 21:12
+| First episode recorded since 2008<ref name="blog201006" />
+|}
+
+==References==
+<references />
+
+[[Category:Early web works]]
+[[Category:Radio programmes]]

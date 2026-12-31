@@ -1,0 +1,8 @@
+<infobox>
+<title source="title"/>
+<image source="image"><caption source="imagecaption"/></image>
+<data source="circle"><label>Circle</label></data>
+<data source="released"><label>Released</label></data>
+<data source="catalogue"><label>Catalogue no.</label></data>
+</infobox>
+<noinclude>Infobox for a release on which Yura Hatsuki appears as a guest.</noinclude>

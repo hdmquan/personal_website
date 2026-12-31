@@ -1,0 +1,43 @@
+
+
+{{Guest release
+ | image = Guest cover - Spectral Rejection.jpg
+ | title = Spectral Rejection
+ | circle = [[EastNewSound]]
+ | released = 30 December 2013
+ | catalogue = ENS-0028
+}}
+''Spectral Rejection'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 85 on 30 December 2013. Yura sings “Rainy Blue”, track 5.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 自鳴琴
+|-
+| 2 || 光
+|-
+| 3 || WORLD'S END
+|-
+| 4 || Plastic Memories
+|-
+| 5 || Rainy Blue
+|-
+| 6 || Lemures Prelude
+|-
+| 7 || flutter in the wind
+|-
+| 8 || empyreal energy
+|-
+| 9 || 桜華閃輝
+|-
+| 10 || Cloudy,flowing
+|-
+| 11 || フタリゴト (紫咲ほたる ver.)
+|}
+
+== References ==
+* [https://musicbrainz.org/release/7bf5e921-c676-43e7-a626-cf43b9da8dcb MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

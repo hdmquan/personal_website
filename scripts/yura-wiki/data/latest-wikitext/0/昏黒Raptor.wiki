@@ -1,0 +1,65 @@
+{{Album
+ | title = 昏黒Raptor
+ | artist = Yura Hatsuki
+ | released = 30 December 2024
+ | image = [[File:Yura Hatsuki - 昏黒Raptor.jpg|250px]]
+ | genre = Jazz, Pop, Rock, Stage & Screen
+ | catalogue = Not documented
+ | event = C105
+}}
+[https://hatukiyura.sakura.ne.jp/raptor/ ''昏黒Raptor''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 December 2024. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/raptor/ Official release information]</ref>
+
+== Related release ==
+''昏黒Raptor'' was released with [[灰白Apostle|''灰白Apostle'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=黒の天秤
+|writer 1=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 1=1:37
+|track 2=あなたが憎い
+|writer 2=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 2=3:13
+|track 3=Cried Crime
+|writer 3=Lyrics: sioborn / Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 3=4:01
+|track 4=嘘偽
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=4:28
+|track 5=Unknown Pleasure
+|writer 5=Lyrics: 葉月ゆら / Composition: 松岡美弥子 / Vocals: 葉月ゆら
+|length 5=3:52
+|track 6=血解の渇望
+|writer 6=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 6=3:09
+|track 7=侵食
+|writer 7=Composition: やっすん / Arrangement: やっすん / Vocals: 葉月ゆら
+|length 7=1:32
+|track 8=あなたが憎い - Instrumental Version -
+|length 8=3:13
+|track 9=Cried Crime - Instrumental Version -
+|length 9=4:02
+|track 10=嘘偽 - Instrumental Version -
+|length 10=4:29
+|track 11=Unknown Pleasure - Instrumental Version -
+|length 11=3:53
+|track 12=血解の渇望 - Instrumental Version -
+|length 12=3:10
+|total length=40:39
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/raptor}}
+
+{{#ev:youtube|M12rIhmfmHc}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/raptor/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 昏黒Raptor -->
+[[Category:Albums]]

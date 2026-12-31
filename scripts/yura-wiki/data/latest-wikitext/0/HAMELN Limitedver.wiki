@@ -1,0 +1,59 @@
+{{Album
+ | title = HAMELN Limitedver
+ | artist = Yura Hatsuki
+ | released = 30 December 2009
+ | image = [[File:Yura Hatsuki - HAMELN Limitedver.jpg|250px]]
+ | genre = Folk, World, & Country, Pop, Rock
+ | catalogue = SIFU-002
+ | event = C77
+}}
+[https://hatukiyura.sakura.ne.jp/hameln/index200912.htm ''HAMELN Limitedver''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 December 2009. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/hameln/ Official release information]</ref>
+
+== Background ==
+''HAMELN Limitedver'' is a separate companion to ''[[HAMELN]]'', the first CD by Yura and Drop's unit [[Seifuu Meigetsu|清風明月]]. The dedicated release page describes it as a limited-quantity CD sold at Comic Market 77 for ¥600.<ref name="official">[https://hatukiyura.sakura.ne.jp/hameln/index200912.htm Official HAMELN Limitedver page]</ref>
+
+It retains "HAMELN" and "恋するマリオネット", moves the latter from track 9 to track 4, and adds the new song "Verthandi". YAICHI wrote its lyrics, Drop composed and arranged it, and Yura sang it. The short-story tracks give Yura a voice role as Marionette alongside Kazutaka Ishii as Hameln. Instrumental versions of all three vocal songs complete the disc.<ref name="official" />
+
+<div style="text-align:center; margin:1.5em 0">[[File:HAMELN Limitedver character illustration.png|600px]]<br><small>Hameln and Marionette on the dedicated Limitedver page</small></div>
+
+== Other appearances ==
+* A version of "恋するマリオネット" also appears on [[HAMELN]] and [[Enchanté]].
+* A version of "HAMELN" also appears on [[HAMELN]].
+* A version of "Verthandi" also appears on [[La Pucelle]].
+* A version of "魔笛の男Ⅱ+α" also appears on [[HAMELN]].
+
+== Track listing ==
+{{Tracks
+|track 1=魔笛の男Ⅰ+α
+|writer 1=Composition: Drop / Arrangement: Drop
+|length 1=1:43
+|track 2=HAMELN
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=3:41
+|track 3=魔笛の男Ⅱ+α
+|writer 3=Composition: Drop / Arrangement: Drop
+|length 3=2:43
+|track 4=恋するマリオネット
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=3:49
+|track 5=Verthandi
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=4:38
+|track 6=HAMELN Instrumental
+|length 6=3:41
+|track 7=恋するマリオネット Instrumental
+|length 7=3:48
+|track 8=Verthandi Instrumental
+|length 8=4:38
+|total length=28:40
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/hameln/index200912.htm Dedicated official release page]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: HAMELN Limitedver -->
+[[Category:Albums]]

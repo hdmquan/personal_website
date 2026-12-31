@@ -1,0 +1,63 @@
+{{Album
+ | title = Onyx Veil
+ | artist = Yura Hatsuki
+ | released = 30 December 2018
+ | image = [[File:Yura Hatsuki - Onyx Veil.jpg|250px]]
+ | genre = Pop, Classical, Electronic
+ | catalogue = HATU-039
+ | event = C95
+}}
+[https://hatukiyura.sakura.ne.jp/onyxveil/ ''Onyx Veil''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 December 2018. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/onyxveil/ Official release information]</ref>
+
+== Related release ==
+''Onyx Veil'' was released with [[Snow Veil|''Snow Veil'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=石榴の秘密
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=1:11
+|track 2=Enveloped With Darkness
+|writer 2=Lyrics: 夕野ヨシミ（IOSYS） / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 2=4:07
+|track 3=盾の乙女と黒の騎士
+|writer 3=Lyrics: 月棘苑子 / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 3=4:53
+|track 4=月の鳥籠
+|writer 4=Lyrics: 葉月ゆら / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 4=3:52
+|track 5=漆黒の躯姫 -Pediophilia-
+|writer 5=Lyrics: 葉月ゆら / Composition: 塚越雄一朗（NanosizeMir） / Arrangement: 塚越雄一朗（NanosizeMir） / Vocals: 葉月ゆら
+|length 5=4:05
+|track 6=Onyx Veil -忘却の闇-
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:52
+|track 7=黒鳥の涙
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:57
+|track 8=Enveloped With Darkness (instrumental)
+|length 8=4:09
+|track 9=盾の乙女と黒の騎士 (instrumental)
+|length 9=4:53
+|track 10=月の鳥籠 (instrumental)
+|length 10=3:51
+|track 11=漆黒の躯姫 -Pediophilia- (Instrumental)
+|length 11=4:05
+|track 12=Onyx Veil -忘却の闇- (instrumental)
+|length 12=4:53
+|total length=46:47
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/onixveil}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/onyxveil/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Onyx Veil -->
+[[Category:Albums]]

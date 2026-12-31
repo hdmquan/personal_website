@@ -1,0 +1,52 @@
+{{Album
+ | title = ばらいろのあくむ
+ | artist = Yura Hatsuki
+ | released = 30 October 2022
+ | image = [[File:Yura Hatsuki - ばらいろのあくむ.jpg|250px]]
+ | genre = Pop, Electronic
+ | catalogue = Not documented
+ | event = M3 2022 Autumn
+}}
+[https://hatukiyura.sakura.ne.jp/barairo_no_akumu/ ''ばらいろのあくむ''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 October 2022. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/barairo_no_akumu/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=よふかしなばら
+|writer 1=Composition: Drop / Vocals: 葉月ゆら
+|length 1=0:49
+|track 2=The Mad Hatter
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Vocals: 葉月ゆら
+|length 2=3:40
+|track 3=Auberge【Fantôme】
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Vocals: 葉月ゆら
+|length 3=3:50
+|track 4=薔薇色の悪夢
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Vocals: 葉月ゆら
+|length 4=4:24
+|track 5=ねむらないもり
+|writer 5=Composition: Drop / Vocals: 葉月ゆら
+|length 5=1:23
+|track 6=The Mad Hatter -Instrumental Version-
+|length 6=3:41
+|track 7=Auberge【Fantôme】 -Instrumental Version-
+|length 7=3:50
+|track 8=薔薇色の悪夢 -Instrumental Version-
+|length 8=4:24
+|total length=26:02
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/5hfwu67mnatp}}
+
+{{#ev:youtube|cg-_JblUUSQ}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/barairo_no_akumu/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: ばらいろのあくむ -->
+[[Category:Albums]]

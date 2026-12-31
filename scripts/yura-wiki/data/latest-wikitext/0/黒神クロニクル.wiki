@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 黒神クロニクル
+ | artist = [[Yura Hatsuki]]
+ | released = 2017
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2017
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+
+
+== Gameplay ==
+{{#ev:youtube|YKnTUnDrWic|800|center|Taiko no Tatsujin chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

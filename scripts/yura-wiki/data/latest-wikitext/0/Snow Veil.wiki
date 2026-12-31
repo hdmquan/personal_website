@@ -1,0 +1,63 @@
+{{Album
+ | title = Snow Veil
+ | artist = Yura Hatsuki
+ | released = 30 December 2018
+ | image = [[File:Yura Hatsuki - Snow Veil.jpg|250px]]
+ | genre = Electronic, Pop, Blues
+ | catalogue = HATU-038
+ | event = C95
+}}
+[https://hatukiyura.sakura.ne.jp/snowveil/ ''Snow Veil''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 December 2018. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/snowveil/ Official release information]</ref>
+
+== Related release ==
+''Snow Veil'' was released with [[Onyx Veil|''Onyx Veil'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=林檎の囁き
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=1:23
+|track 2=Castle of Shined Chalk
+|writer 2=Lyrics: 夕野ヨシミ（IOSYS） / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 2=3:40
+|track 3=妖精と秘密の嘘つきレシピ
+|writer 3=Lyrics: 月棘苑子 / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 3=4:56
+|track 4=Bloody Lost Memory
+|writer 4=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 樋口秀樹 / Arrangement: 樋口秀樹 / Vocals: 葉月ゆら
+|length 4=4:06
+|track 5=秘匿の真珠姫 -Necrophilia-
+|writer 5=Lyrics: 葉月ゆら / Composition: 塚越雄一朗（NanosizeMir） / Arrangement: 塚越雄一朗（NanosizeMir） / Vocals: 葉月ゆら
+|length 5=4:17
+|track 6=Snow Veil -少女と獣の森-
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:59
+|track 7=白鳥の夢
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:29
+|track 8=Castle of Shined Chalk (instrumental)
+|length 8=3:40
+|track 9=妖精と秘密の嘘つきレシピ (instrumental)
+|length 9=4:57
+|track 10=Bloody Lost Memory (instrumental)
+|length 10=4:06
+|track 11=秘匿の真珠姫 -Necrophilia- (instrumental)
+|length 11=4:18
+|track 12=Snow Veil -少女と獣の森- (instrumental)
+|length 12=3:58
+|total length=44:51
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/snow-veil}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/snowveil/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Snow Veil -->
+[[Category:Albums]]

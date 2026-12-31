@@ -1,0 +1,70 @@
+{
+  "compiled_utc": "2026-12-31 06:11 UTC",
+  "checks": [
+    [
+      "Niconico watch page (program metadata)",
+      "https://live.nicovideo.jp/watch/lv36185234",
+      "Program is ENDED. No archive/timeshift fields exist in program data; statistics.timeshiftReservationCount = 0. Page returns only metadata now."
+    ],
+    [
+      "Niconico gate redirect",
+      "https://live.nicovideo.jp/gate/lv36185234",
+      "Redirects to watch page."
+    ],
+    [
+      "Old player-status API",
+      "https://live.nicovideo.jp/api/getplayerstatus?v=lv36185234",
+      "404 (endpoint retired)."
+    ],
+    [
+      "Niconico live tags API",
+      "https://live2.nicovideo.jp/unama/api/v2/programs/lv36185234/livetags",
+      "404 NOT_FOUND."
+    ],
+    [
+      "Related programs from the same series (7 IDs)",
+      "https://live.nicovideo.jp/watch/lv4034154 etc.",
+      "All ENDED, all 30-minute slots, all timeshiftReservationCount = 0, none archived."
+    ],
+    [
+      "Wayback Machine availability API + CDX for watch URL",
+      "http://archive.org/wayback/available?url=live.nicovideo.jp/watch/lv36185234",
+      "No archived snapshots."
+    ],
+    [
+      "Internet Archive advanced search for lv36185234",
+      "https://archive.org/advancedsearch.php?q=lv36185234",
+      "0 results."
+    ],
+    [
+      "Niconico Snapshot Search (video re-uploads)",
+      "https://snapshot.search.nicovideo.jp/api/v2/snapshot/video/contents/search",
+      "No matching re-upload found for '葉月ゆらの生放送的なもの', '葉月ゆらのニコ生', '朽木キリヒト', '葉月ゆら 忘年会', '葉月ゆら 生放送' (pre-2014 results reviewed)."
+    ],
+    [
+      "YouTube search",
+      "https://www.youtube.com/results?search_query=...",
+      "No relevant old upload/recording found for this broadcast."
+    ],
+    [
+      "Bilibili search (via web search)",
+      "https://www.bilibili.com",
+      "No relevant re-upload found."
+    ],
+    [
+      "Artist official site (archived 2011 snapshot, Shift_JIS)",
+      "http://web.archive.org/web/20110103135729/http://hatukiyura.sakura.ne.jp/",
+      "News/diary archive announces NicoNico streams and 'ゆらじお' MP3 radio episodes; no recording of lv36185234 posted. yurajio mp3 URLs now 404 on live site."
+    ],
+    [
+      "Artist blog (FC2)",
+      "https://hatukiyura.blog.fc2.com/",
+      "Blog's earliest surviving entries begin 2012-02-04 (entry 1); 2010-2011 entries are not present."
+    ],
+    [
+      "Twilog (old tweet archive)",
+      "https://twilog.org/yura_hatuki",
+      "403 / login required; not retrievable from here."
+    ]
+  ]
+}

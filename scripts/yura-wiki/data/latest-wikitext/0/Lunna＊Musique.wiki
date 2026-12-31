@@ -1,0 +1,40 @@
+{{Album
+ | title = Lunna＊Musique
+ | artist = Yura Hatsuki
+ | released = 9 March 2008
+ | image = [[File:Yura Hatsuki - Lunna＊Musique.jpg|250px]]
+ | genre = Pop, Electronic
+ | catalogue = HATU-001
+ | event = M3 Osaka
+}}
+[https://hatukiyura.sakura.ne.jp/circle.html ''Lunna＊Musique''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 9 March 2008. It contains 5 tracks.<ref>[https://hatukiyura.sakura.ne.jp/circle.html Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Unlimited Lover
+|writer 1=Composition: K-MASERA / Vocals: 葉月ゆら
+|length 1=5:19
+|track 2=Je t'aime
+|writer 2=Composition: K-MASERA / Vocals: 葉月ゆら
+|length 2=3:47
+|track 3=Doll
+|writer 3=Composition: K-MASERA / Vocals: 葉月ゆら
+|length 3=3:52
+|track 4=LOST ANGELES
+|writer 4=Composition: K-MASERA / Vocals: 葉月ゆら
+|length 4=3:42
+|track 5=Lunna*Musique
+|writer 5=Composition: K-MASERA / Vocals: 葉月ゆら
+|length 5=6:13
+|total length=22:52
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/circle.html Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Lunna Musique -->
+[[Category:Albums]]

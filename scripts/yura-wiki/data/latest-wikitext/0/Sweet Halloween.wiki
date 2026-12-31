@@ -1,0 +1,60 @@
+{{Album
+ | title = Sweet Halloween
+ | artist = Yura Hatsuki
+ | released = 28 October 2018
+ | image = [[File:Yura Hatsuki - Sweet Halloween.jpg|250px]]
+ | genre = Electronic, Stage & Screen, Pop
+ | catalogue = Not documented
+ | event = M3-42
+}}
+[https://hatukiyura.sakura.ne.jp/sweeth/ ''Sweet Halloween''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 28 October 2018. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/sweeth/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=trick
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:47
+|track 2=Haunted Romance
+|writer 2=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 五十嵐芳樹 / Arrangement: 五十嵐芳樹 / Vocals: 葉月ゆら
+|length 2=4:11
+|track 3=ラズベリィお嬢様のハロウィン・ナイト
+|writer 3=Lyrics: 月棘苑子 / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 3=3:58
+|track 4=Nachtmahr -夢魔の艶事-
+|writer 4=Lyrics: 月棘苑子 / Composition: 樋口秀樹 / Arrangement: 樋口秀樹 / Vocals: 葉月ゆら
+|length 4=4:17
+|track 5=Ghost Party
+|writer 5=Lyrics: 夕野ヨシミ（IOSYS） / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 5=3:34
+|track 6=Sweet Halloween
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:22
+|track 7=treat
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=1:03
+|track 8=Haunted Romance -Instrumental Version-
+|length 8=4:09
+|track 9=ラズベリィお嬢様のハロウィン・ナイト -Instrumental Version-
+|length 9=3:58
+|track 10=Nachtmahr -夢魔の艶事- -Instrumental Version-
+|length 10=4:17
+|track 11=Ghostly Party -Instrumental Version-
+|length 11=3:33
+|track 12=Sweet Halloween -Instrumental Version-
+|length 12=4:22
+|total length=42:31
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/hwdyoigwuxzu}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/sweeth/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Sweet Halloween -->
+[[Category:Albums]]

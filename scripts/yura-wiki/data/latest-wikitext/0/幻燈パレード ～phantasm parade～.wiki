@@ -1,0 +1,49 @@
+{{Album
+ | title = 幻燈パレード ～phantasm parade～
+ | artist = Yura Hatsuki
+ | released = 11 October 2009
+ | image = [[File:Yura Hatsuki - 幻燈パレード ～phantasm parade～.jpg|250px]]
+ | genre = Rock, Electronic, Pop, Classical
+ | catalogue = HOSI-001
+ | event = M3-24
+}}
+[https://hatukiyura.sakura.ne.jp/gentou/ ''幻燈パレード ～phantasm parade～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 11 October 2009. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/gentou/ Official release information]</ref>
+
+
+[[File:Yura blog - M3-24 release goods.jpg|thumb|The M3-24 release goods. Buyers of 幻燈パレード received the pictured A4 notebook while supplies lasted]]
+
+== Track listing ==
+{{Tracks
+|track 1=introduction
+|writer 1=Composition: マチゲリータ / Arrangement: マチゲリータ
+|length 1=1:19
+|track 2=舞踏会にさよなら
+|writer 2=Lyrics: マチゲリータ / Composition: マチゲリータ / Arrangement: マチゲリータ / Vocals: このり
+|length 2=4:11
+|track 3=ソレイユ
+|writer 3=Lyrics: マチゲリータ / Composition: マチゲリータ / Arrangement: マチゲリータ / Vocals: このり, 葉月ゆら
+|length 3=3:13
+|track 4=迷路
+|writer 4=Lyrics: 葉月ゆら / Composition: マチゲリータ / Arrangement: マチゲリータ / Vocals: このり, 葉月ゆら
+|length 4=5:59
+|track 5=最果ての月 幻燈パレードver
+|writer 5=Lyrics: マチゲリータ / Composition: マチゲリータ / Arrangement: マチゲリータ / Vocals: このり, 葉月ゆら
+|length 5=3:36
+|track 6=結末と星
+|writer 6=Lyrics: マチゲリータ / Composition: マチゲリータ / Arrangement: マチゲリータ / Vocals: このり, 葉月ゆら
+|length 6=4:59
+|track 7=outroduction
+|writer 7=Composition: マチゲリータ / Arrangement: マチゲリータ
+|length 7=1:06
+|total length=24:23
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/gentou/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 幻燈パレード phantasm parade -->
+[[Category:Albums]]

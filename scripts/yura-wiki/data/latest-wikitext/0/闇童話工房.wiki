@@ -1,0 +1,58 @@
+{{Album
+ | title = 闇童話工房
+ | artist = Yura Hatsuki
+ | released = 9 March 2008
+ | image = [[File:Yura Hatsuki - 闇童話工房.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = RECD-001
+ | event = M3 Osaka
+}}
+[https://hatukiyura.sakura.ne.jp/circle.html ''闇童話工房''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 9 March 2008. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/circle.html Official release information]</ref>
+
+
+
+
+== Background ==
+''闇童話工房'' appeared during Yura's move into independent production in March 2008. Toranoana opened reservations shortly before the M3 Osaka release. Its seven songs build a dark fairy-tale set around figures including Elizabeth Báthory, a black swan and children of the night.<ref name="blog200803">[https://web.archive.org/web/20111210135854/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200803 Archived March 2008 blog]</ref>
+
+The record later gained a visual counterpart when 三枝 made an animation for "Darkness". "Dark Side Conclave" reaches further back. Yura had first published it online in 2006 as a piece built around Beethoven's ''Moonlight Sonata''. It returned again on ''少女標本'' in 2009. ''闇童話工房'' was answered at the end of 2008 by ''聖童話工房'', forming a dark and sacred pair.<ref name="blog200806">[https://web.archive.org/web/20111210135935/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200806 Archived June 2008 blog]</ref>
+
+== Other appearances ==
+* A version of "NIGHTMARE" also appears on [[White Princess]].
+* A version of "Dark Side Conclave" also appears on [[少女標本-maiden collector-]].
+
+== Track listing ==
+{{Tracks
+|track 1=Nightmare
+|writer 1=Composition: キラ星ひかる
+|length 1=0:57
+|track 2=Bathory
+|writer 2=Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 2=3:06
+|track 3=Darkness
+|writer 3=Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 3=3:14
+|track 4=聖女
+|writer 4=Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 4=6:17
+|track 5=Black Swan
+|writer 5=Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 5=3:36
+|track 6=Dark Side Conclave
+|writer 6=Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 6=3:10
+|track 7=夜の子供たち
+|writer 7=Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 7=0:58
+|total length=21:18
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/circle.html Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 闇童話工房 -->
+[[Category:Albums]]

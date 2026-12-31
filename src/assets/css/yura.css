@@ -495,6 +495,12 @@ img { -webkit-user-drag: none; -webkit-touch-callout: none; }
   text-transform: uppercase; color: var(--text-3); }
 .col-credit { margin: 0; font-family: var(--serif); font-style: italic; font-size: .82rem; line-height: 1.6; color: var(--text-3); }
 .col-credit [lang="ja"] { font-style: normal; }
+.col-wiki { margin-top: .7rem; }
+.col-wiki a {
+  color: var(--accent); font-style: normal; text-decoration: none;
+  border-bottom: 1px solid var(--gilt-soft); padding-bottom: 1px; transition: color .15s, border-color .15s;
+}
+.col-wiki a:hover { color: var(--accent-hi); border-bottom-color: var(--gilt); }
 
 /* stat info hover tooltip */
 .stat-info { position: relative; display: inline-flex; vertical-align: -2px; margin-left: .4rem; cursor: help; }

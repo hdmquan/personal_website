@@ -1,0 +1,41 @@
+
+
+{{Guest release
+ | image = Guest cover - Sprout Intention.jpg
+ | title = Sprout Intention
+ | circle = [[EastNewSound]]
+ | released = 14 August 2015
+ | catalogue = ENS-0038
+}}
+''Sprout Intention'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 88 on 14 August 2015. Yura sings “永遠の水面”, track 4.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || heavenly night
+|-
+| 2 || Follow your heartbeat
+|-
+| 3 || Wither
+|-
+| 4 || 永遠の水面
+|-
+| 5 || 知恵の樹
+|-
+| 6 || Howling Moon
+|-
+| 7 || 藍言葉
+|-
+| 8 || MISERY
+|-
+| 9 || 月虹
+|-
+| 10 || コスモス
+|}
+
+== References ==
+* [https://musicbrainz.org/release/a7823329-54b0-427f-923a-e2df991322ed MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

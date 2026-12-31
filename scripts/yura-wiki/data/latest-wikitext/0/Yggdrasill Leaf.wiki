@@ -1,0 +1,39 @@
+
+
+{{Guest release
+ | image = HACW-SE1.jpg
+ | title = Yggdrasill Leaf
+ | circle = [[趣味工房にんじんわいん]]
+ | released = 08 October 2007
+ | catalogue = HACW-SE1
+}}
+''Yggdrasill Leaf'' is an album by [[趣味工房にんじんわいん]], released on 8 October 2007. Yura sings “迷宮ノ小鳥”.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 迷宮ノ入口
+|-
+| 2 || 迷宮ノ小鳥
+|-
+| 3 || 獣達ノ楽園
+|-
+| 4 || 千年湖ニ棲ムモノタチ
+|-
+| 5 || 森ノ死顔ハ美シク
+|-
+| 6 || 大イナル負ノ遺産
+|-
+| 7 || 花嫁姿ハ似合ワナクテモ…
+|-
+| 8 || ドコカノ小路ニテ
+|-
+| 9 || ドコカノ小路ニテ【ＦＭ音源version】
+|}
+
+== References ==
+* [https://musicbrainz.org/release/78ae74ca-43c6-43e8-849f-f809427a511c MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

@@ -13,6 +13,7 @@ const configCss = require("./src/config/css");
 const configSitemap = require("./src/config/sitemap");
 const configServer = require("./src/config/server");
 const catalogBuild = require("./src/config/catalog-build");
+const wikiBuild = require("./scripts/yura-wiki-site.cjs");
 
 // Other
 const filterPostDate = require("./src/config/postDate");
@@ -122,7 +123,10 @@ module.exports = function (eleventyConfig) {
 
     // After each build: shard lyrics.json into lazy-loaded per-album files + minify served catalogs.
     eleventyConfig.on("eleventy.after", async ({ dir }) => {
-        await catalogBuild.build((dir && dir.output) || "public");
+        const out = (dir && dir.output) || "public";
+        await catalogBuild.build(out);
+        // /yura/wiki/: redirect pages + client-side search index (pages themselves are rendered by yura-wiki.11ty.js)
+        wikiBuild.afterBuild(out);
     });
 
     // Set Server Options

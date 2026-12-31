@@ -1,0 +1,60 @@
+{{Album
+ | title = Asymmetry
+ | artist = Yura Hatsuki
+ | released = 25 October 2020
+ | image = [[File:Yura Hatsuki - Asymmetry.jpg|250px]]
+ | genre = Electronic, Rock, Classical
+ | catalogue = HASE-003
+ | event = M3-46
+}}
+[https://hatukiyura.sakura.ne.jp/asymmetry/ ''Asymmetry''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 25 October 2020. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/asymmetry/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=胡蝶のワルツ
+|writer 1=Composition: とろまる・minase.io / Arrangement: minase.io / Vocals: 葉月ゆら
+|length 1=2:37
+|track 2=YURAGI ～黒白蝶々～
+|writer 2=Lyrics: 海兎 / Composition: HINODE(Pratanallis) / Arrangement: HINODE(Pratanallis) / Vocals: 葉月ゆら＆海紅
+|length 2=4:34
+|track 3=Summons Gate
+|writer 3=Lyrics: 海紅 / Composition: Irori / Arrangement: Irori / Vocals: 海紅
+|length 3=4:49
+|track 4=Asymmetry
+|writer 4=Lyrics: 葉月ゆら / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら＆海紅
+|length 4=4:41
+|track 5=Immortal Divinity
+|writer 5=Lyrics: 月棘苑子 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 5=4:36
+|track 6=アレキサンドライトと黒の魔女
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=5:53
+|track 7=夜明けのソナチネ
+|writer 7=Composition: Paspal(Symholic) / Arrangement: minase.io / Vocals: 葉月ゆら
+|length 7=3:48
+|track 8=YURAGI ～黒白蝶々～ -Instrumental-
+|length 8=4:34
+|track 9=Summons Gate -Instrumental-
+|length 9=4:49
+|track 10=Asymmetry -Instrumental-
+|length 10=4:42
+|track 11=Immortal Divinity -Instrumental-
+|length 11=4:36
+|track 12=アレキサンドライトと黒の魔女 -Instrumental-
+|length 12=5:50
+|total length=55:28
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/asymmetry}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/asymmetry/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Asymmetry -->
+[[Category:Albums]]

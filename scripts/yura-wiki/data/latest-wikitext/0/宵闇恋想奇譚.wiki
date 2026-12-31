@@ -1,0 +1,61 @@
+{{Album
+ | title = 宵闇恋想奇譚
+ | artist = Yura Hatsuki
+ | released = 1 May 2011
+ | image = [[File:Yura Hatsuki - 宵闇恋想奇譚.jpg|250px]]
+ | genre = Pop, Rock, Electronic, Folk, World, & Country
+ | catalogue = SIFU-004
+ | event = M3-27
+}}
+[https://hatukiyura.sakura.ne.jp/yoiyami/ ''宵闇恋想奇譚''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 1 May 2011. It contains 10 tracks.<ref>[https://hatukiyura.sakura.ne.jp/yoiyami/ Official release information]</ref>
+
+
+
+
+== Background ==
+''宵闇恋想奇譚'' is a Japanese gothic record by Yura and Drop's unit 清風明月. Yura wanted its lyrics to circle yōkai and kamikakushi, dark in subject but touched by longing. "宵闇花火" had first appeared on a Melonbooks compilation, and she thanked the publisher for allowing the song to join the album.<ref name="blog201104">[https://web.archive.org/web/20111210140547/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201104 Archived April 2011 blog]</ref>
+
+The production was difficult. Yura wrote that illness and the earthquake had unsettled the work, but she, Drop and まる completed it together. まる also made the promotional video and crossfade for the special page. "宵闇花火" later entered JOYSOUND karaoke, giving the album's central song a life beyond the original M3 release.<ref name="blog201104" /><ref name="blog201109">[https://web.archive.org/web/20111210135511/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201109 Archived September 2011 blog]</ref><ref name="blog201110">[https://web.archive.org/web/20111210143142/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201110 Archived October 2011 blog]</ref>
+
+[[File:Yura blog - Yoiyami event bag.jpg|thumb|Artwork for the event bag offered with the album at M3-27]]
+
+== Track listing ==
+{{Tracks
+|track 1=壱，かごめかごめ
+|writer 1=Composition: どろっぷ / Arrangement: どろっぷ / Vocals: 葉月ゆら
+|length 1=0:34
+|track 2=弐，宵闇花火
+|writer 2=Composition: どろっぷ / Arrangement: どろっぷ / Vocals: 葉月ゆら
+|length 2=5:07
+|track 3=参，龍と桜巫女
+|writer 3=Composition: どろっぷ / Arrangement: どろっぷ / Vocals: 葉月ゆら
+|length 3=4:01
+|track 4=四，幻燈遊郭
+|writer 4=Composition: どろっぷ / Arrangement: どろっぷ / Vocals: 葉月ゆら
+|length 4=3:46
+|track 5=伍，十六夜童歌
+|writer 5=Composition: どろっぷ / Arrangement: どろっぷ / Vocals: 葉月ゆら
+|length 5=1:56
+|track 6=六，とおりゃんせ
+|writer 6=Composition: どろっぷ / Arrangement: どろっぷ / Vocals: 葉月ゆら
+|length 6=1:00
+|track 7=七，宵闇花火 instrumental
+|length 7=5:08
+|track 8=八，龍と桜巫女 instrumental
+|length 8=4:01
+|track 9=九，幻燈遊郭 instrumental
+|length 9=3:46
+|track 10=拾，十六夜童歌 instrumental
+|length 10=1:55
+|total length=31:14
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/yoiyami/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 宵闇恋想奇譚 -->
+[[Category:Albums]]

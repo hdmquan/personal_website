@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 刹那のカーリギッド
+ | artist = [[Yura Hatsuki]]
+ | released = 2017
+ | type = rhythm game
+ | album = REFLEC BEAT 悠久のリフレシア
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''REFLEC BEAT 悠久のリフレシア'''
+* Released: 2017
+
+== Credits ==
+* [[Yura Hatsuki]] — lyrics and vocals
+
+
+== Gameplay ==
+{{#ev:youtube|VVvnhbgTIGI|800|center|REFLEC BEAT chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

@@ -1,0 +1,58 @@
+{{Album
+ | title = Fromage
+ | artist = Yura Hatsuki
+ | released = 11 August 2012
+ | image = [[File:Yura Hatsuki - Fromage.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = TUHA-003
+ | event = C82
+}}
+[https://hatukiyura.sakura.ne.jp/fromage/ ''Fromage''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 11 August 2012. It contains 11 tracks.<ref>[https://hatukiyura.sakura.ne.jp/fromage/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=流星センセーション
+|writer 1=Composition: KAISE / Vocals: 葉月ゆら
+|length 1=1:29
+|track 2=ライオン
+|writer 2=Lyrics: GABRIELA ROBIN / Composition: 菅野よう子 / Vocals: 葉月ゆら・月子
+|length 2=4:48
+|track 3=緋色の空
+|writer 3=Lyrics: 川田まみ / Composition: 中沢伴行 / Vocals: 月子
+|length 3=3:44
+|track 4=BREEZE
+|writer 4=Lyrics: 有森聡美 / Composition: 佐藤英敏 / Vocals: 葉月ゆら
+|length 4=4:12
+|track 5=恋のビギナーなんです（Ｔ＿Ｔ）
+|writer 5=Lyrics: 山口理恵 / Composition: manzo / Vocals: 月子
+|length 5=4:21
+|track 6=アンインストール
+|writer 6=Lyrics: 石川智晶 / Composition: 石川智晶 / Vocals: 葉月ゆら
+|length 6=4:40
+|track 7=Rainbow
+|writer 7=Lyrics: 北川勝利 / Composition: 北川勝利 / Vocals: 月子
+|length 7=4:29
+|track 8=AGAPE
+|writer 8=Lyrics: 岡崎律子 / Composition: 岡崎律子 / Vocals: 葉月ゆら
+|length 8=4:39
+|track 9=月影ジェネレーション
+|writer 9=Composition: KAISE / Vocals: 葉月ゆら
+|length 9=1:47
+|track 10=ゆらと月子のおしゃべり
+|writer 10=Talk: Yura and Tsukiko
+|length 10=19:34
+|track 11=推定可憐♪魔法少女
+|writer 11=Lyrics: 葉月ゆら / Composition: CHEEBOW / Vocals: 葉月ゆら・月子
+|length 11=4:15
+|total length=57:58
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/fromage/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Fromage -->
+[[Category:Albums]]

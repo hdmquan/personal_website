@@ -1,0 +1,64 @@
+{{Album
+ | title = Aqua Forest
+ | artist = Yura Hatsuki
+ | released = 16 August 2026
+ | image = [[File:Yura Hatsuki - Aqua Forest.jpg|250px]]
+ | catalogue = Not documented
+ | event = C108
+}}
+[https://hatukiyura.sakura.ne.jp/aquafor/ ''Aqua Forest''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 16 August 2026. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/aquafor/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Aqua Tear
+|writer 1=Composition: やっすん / Arrangement: やっすん
+|length 1=1:21
+|track 2=水の贄花
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 2=3:23
+|track 3=幸せな少女
+|writer 3=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: あ子
+|length 3=4:10
+|track 4=海月姫と底闇の魔女
+|writer 4=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=3:34
+|track 5=OverDolls
+|writer 5=Lyrics: sioborn / Composition: やっすん / Arrangement: やっすん / Vocals: sioborn
+|length 5=3:18
+|track 6=Water Priestess
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:57
+|track 7=Phantom Spring
+|writer 7=Composition: やっすん / Arrangement: やっすん
+|length 7=1:38
+|track 8=水の贄花 (Instrumental)
+|writer 8=Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir)
+|length 8=3:22
+|track 9=幸せな少女 (Instrumental)
+|writer 9=Composition: Drop / Arrangement: Drop
+|length 9=4:11
+|track 10=海月姫と底闇の魔女 (Instrumental)
+|writer 10=Composition: オッカ / Arrangement: オッカ
+|length 10=3:34
+|track 11=OverDolls (Instrumental)
+|writer 11=Composition: やっすん・Drop / Arrangement: やっすん・Drop
+|length 11=3:17
+|track 12=Water Priestess (Instrumental)
+|writer 12=Composition: やっすん / Arrangement: やっすん
+|length 12=4:55
+|total length=41:40
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yurahatuki/aquaforest}}
+
+{{#ev:youtube|odbNskTPDIM}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/aquafor/ Official release information]
+
+[[Category:Albums]]

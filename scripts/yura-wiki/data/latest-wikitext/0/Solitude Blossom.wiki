@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Solitude Blossom.jpg
+ | title = Solitude Blossom
+ | circle = [[EastNewSound]]
+ | released = 13 August 2011
+ | catalogue = ENS-0014
+}}
+''Solitude Blossom'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 80 on 13 August 2011. Yura sings “Intense desire”, track 10.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Replay
+|-
+| 2 || 霧中の境界
+|-
+| 3 || 桜影彩艶
+|-
+| 4 || 花弁〜雫〜
+|-
+| 5 || 少女が見た過去の記憶
+|-
+| 6 || ひとしずく
+|-
+| 7 || Crescent Night
+|-
+| 8 || 愛情パンデミック
+|-
+| 9 || Emotional Logic
+|-
+| 10 || Intense desire
+|-
+| 11 || infinite universe
+|-
+| 12 || ヒカリマツリ
+|}
+
+== References ==
+* [https://musicbrainz.org/release/c900c784-4942-48d6-9fd6-f8acb6f11349 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

@@ -1,0 +1,59 @@
+{{Album
+ | title = The Beautiful World
+ | artist = Yura Hatsuki
+ | released = 7 December 2007
+ | image = [[File:Yura Hatsuki - The Beautiful World.jpg|250px]]
+ | genre = Pop, Electronic
+ | catalogue = MCVX-0001
+ | event = Retail release
+}}
+[https://web.archive.org/web/20080117041109/http://hatukiyura.sakura.ne.jp/data/cdworks.html ''The Beautiful World''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 7 December 2007. It contains 7 tracks.<ref>[https://web.archive.org/web/20080117041109/http://hatukiyura.sakura.ne.jp/data/cdworks.html Official release information]</ref>
+
+
+
+
+== Background ==
+''The Beautiful World'' was planned as a classical gothic album. Yura previewed "fairy tale" in January 2007, but the album did not arrive on its original summer schedule. In July she postponed it because she wanted to release it in a properly finished form. The completed record followed in December.<ref name="blog200701">[https://web.archive.org/web/20111210141107/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200701 Archived January 2007 blog]</ref><ref name="blog200707">[https://web.archive.org/web/20111210143250/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200707 Archived July 2007 blog]</ref>
+
+The writing is divided between leonn and Yura. Yura wrote the title song, "最後の審判" and "Amadeus -God Bless ver-". "最後の審判" had first appeared online in 2006 as a song about a couple in a collapsing world, while "Amadeus" returns to the Jeanne d'Arc figure introduced on ''はつ恋''. The final two tracks strip those central songs back to instrumental versions.
+
+== Other appearances ==
+* A version of "Amadeus" also appears on [[はつ恋]] and [[La Pucelle]].
+* A version of "最後の審判" also appears on [[La Pucelle]].
+* "The Beautiful World" was registered on [[Muzie|muzie]] on 16 February 2007 as a short version.
+
+== Track listing ==
+{{Tracks
+|track 1=Nadia
+|writer 1=Lyrics: leonn / Composition: leonn / Arrangement: スパーイ大作 / Vocals: 葉月ゆら
+|length 1=3:48
+|track 2=fairy tale
+|writer 2=Lyrics: leonn / Composition: 岩見正明 / Vocals: 葉月ゆら
+|length 2=3:42
+|track 3=The Beautiful World
+|writer 3=Lyrics: 葉月ゆら / Composition: スパーイ大作 / Vocals: 葉月ゆら
+|length 3=5:08
+|track 4=最後の審判
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=3:40
+|track 5=Amadeus -God Bless ver-
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=3:51
+|track 6=The Beautiful World -Jeune fille musique I-
+|writer 6=Composition: スパーイ大作
+|length 6=5:08
+|track 7=Amadeus God Bless -Jeune fille musique II-
+|writer 7=Composition: Drop
+|length 7=3:48
+|total length=29:05
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://web.archive.org/web/20080117041109/http://hatukiyura.sakura.ne.jp/data/cdworks.html Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: The Beautiful World -->
+[[Category:Albums]]

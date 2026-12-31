@@ -1,0 +1,54 @@
+{{Album
+ | title = 東方幻想奇談 ～闇色硝子～
+ | artist = Yura Hatsuki
+ | released = 14 March 2010
+ | image = [[File:Yura Hatsuki - 東方幻想奇談 ～闇色硝子～.jpg|250px]]
+ | genre = Folk, World, & Country, Electronic, Pop
+ | catalogue = DRHA-001
+ | event = Reitaisai 7
+}}
+[https://hatukiyura.sakura.ne.jp/tohogensou/ ''東方幻想奇談 ～闇色硝子～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 14 March 2010. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/tohogensou/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=原始の森
+|length 1=1:21
+|track 2=愚者に創られた闇の娘
+|writer 2=Lyrics: このり, 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: Drop / Vocals: 葉月ゆら, このり
+|length 2=3:53
+|track 3=雪の恋夜
+|writer 3=Lyrics: 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=3:05
+|track 4=幻想奇談 輝夜姫†詔
+|writer 4=Lyrics: 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=3:22
+|track 5=憂い沼に咲く享楽の蓮
+|writer 5=Lyrics: このり, 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: Drop / Vocals: 葉月ゆら, このり
+|length 5=3:31
+|track 6=夕凪輪廻
+|writer 6=Lyrics: 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=2:49
+|track 7=廃虚の森
+|length 7=1:53
+|track 8=愚者に創られた闇の娘 Instrumental
+|length 8=3:52
+|track 9=雪の恋夜 Instrumental
+|length 9=3:05
+|track 10=幻想奇談 輝夜姫†詔 Instrumental
+|length 10=3:23
+|track 11=憂い沼に咲く享楽の蓮 Instrumental
+|length 11=3:30
+|track 12=夕凪輪廻 Instrumental
+|length 12=2:48
+|total length=36:32
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/tohogensou/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 東方幻想奇談 闇色硝子 -->
+[[Category:Albums]]

@@ -1,0 +1,46 @@
+{{Album
+ | title = 東方来夢来人
+ | artist = Yura Hatsuki
+ | released = 15 August 2009
+ | image = [[File:Yura Hatsuki - 東方来夢来人.jpg|250px]]
+ | genre = Pop, Electronic, Jazz
+ | catalogue = LICD-003
+ | event = C76
+}}
+[https://hatukiyura.sakura.ne.jp/th_lime/ ''東方来夢来人''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 15 August 2009. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/th_lime/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=ちぇんにゃんぽい！
+|writer 1=Lyrics: 夕野ヨシミ(イオシス) / Composition: ZUN(上海アリス幻樂団) / Arrangement: ぼいど(イオシス) / Vocals: 葉月ゆら
+|length 1=3:26
+|track 2=宇宙(そら)の果てのヒエラルキー
+|writer 2=Lyrics: Blue E / Composition: ZUN(上海アリス幻樂団) / Arrangement: SOUND HOLIC / Vocals: 葉月ゆら
+|length 2=3:55
+|track 3=星空ボート
+|writer 3=Lyrics: Blue E / Composition: ZUN(上海アリス幻樂団) / Arrangement: SWING HOLIC / Vocals: 葉月ゆら
+|length 3=3:53
+|track 4=third eye blind
+|writer 4=Lyrics: 岸田教団 / Composition: ZUN(上海アリス幻樂団) / Arrangement: 岸田教団 / Vocals: 葉月ゆら
+|length 4=3:50
+|track 5=WING
+|writer 5=Lyrics: 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: NYO（Silver Forest） / Vocals: 葉月ゆら
+|length 5=3:29
+|track 6=自我崩壊
+|writer 6=Lyrics: 葉月ゆら / Composition: ZUN(上海アリス幻樂団) / Arrangement: 鳥宮小吉（シークレット作家） / Vocals: 葉月ゆら
+|length 6=3:34
+|track 7=Moon Struck
+|writer 7=Lyrics: Haruka (Alstroemeria Records) / Composition: ZUN(上海アリス幻樂団) / Arrangement: Masayoshi Minoshima (Alstroemeria Records) / Vocals: 葉月ゆら
+|length 7=5:13
+|total length=27:20
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/th_lime/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 東方来夢来人 -->
+[[Category:Albums]]

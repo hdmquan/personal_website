@@ -1,0 +1,49 @@
+{{Album
+ | title = Queen A’rcadia
+ | artist = Yura Hatsuki
+ | released = 16 August 2015
+ | image = [[File:Yura Hatsuki - Queen A’rcadia.jpg|250px]]
+ | genre = Rock, Pop, Jazz
+ | catalogue = HTSG-001
+ | event = C88
+}}
+[https://hatukiyura.sakura.ne.jp/circle.html ''Queen A’rcadia''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 16 August 2015. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/circle.html Official release information]</ref>
+
+
+== Background ==
+The album was a joint release by Yura, 世の漆黒 and Symholic. Its concept centres on a fallen girl and its music combines symphonic rock, metal and gothic writing.<ref>[https://hatukiyura.sakura.ne.jp/circle.html Official discography]</ref> When shop reservations opened, Yura announced that orders would include a clear file.<ref>[https://x.com/yura_hatuki/status/627738518345814017 Yura's shop announcement, 2 August 2015]</ref>
+== Track listing ==
+{{Tracks
+|track 1=Actual
+|writer 1=Composition: 胡桃坂 庵
+|length 1=0:59
+|track 2=Ｓ嬢の擬態 ～Black Butterfly～
+|writer 2=Lyrics: 葉月ゆら / Composition: 胡桃坂 庵 / Vocals: 葉月ゆら
+|length 2=4:45
+|track 3=Fairlady:Reincarnation
+|writer 3=Lyrics: 海兎 / Composition: Paspal / Vocals: 葉月ゆら
+|length 3=4:39
+|track 4=伯爵令嬢と妖精
+|writer 4=Lyrics: 海兎 / Composition: Paspal / Vocals: 葉月ゆら
+|length 4=4:59
+|track 5=Bloody Duchess
+|writer 5=Lyrics: 海兎 / Composition: 胡桃坂 庵 / Vocals: 葉月ゆら
+|length 5=3:51
+|track 6=傾国の終焉～紅蒼の支配者～
+|writer 6=Lyrics: 葉月ゆら / Composition: 胡桃坂 庵, Paspal / Vocals: 葉月ゆら, このり
+|length 6=4:33
+|track 7=Ideal
+|writer 7=Lyrics: 海兎 / Composition: Paspal / Vocals: このり
+|length 7=1:28
+|total length=25:14
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/circle.html Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Queen Arcadia -->
+[[Category:Albums]]

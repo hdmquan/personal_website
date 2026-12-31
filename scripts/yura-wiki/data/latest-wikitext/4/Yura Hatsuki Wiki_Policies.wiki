@@ -1,0 +1,21 @@
+'''Policies and guidelines''' have been developed on {{SITENAME}} to further our goal of creating an open, welcoming, and inclusive environment where everyone feels safe and respected. This wiki aims to provide an objective, educational, and comprehensive resource about all things relating to the ''INSERT YOUR WIKI'S TOPIC HERE'' community.
+
+Since this is a freely editable database, rules and guidelines have been created to apply to '''all members of this community'''.
+
+== Platform Policies ==
+Before local policies, all Fandom users must comply with [[w:Fandom Policies|Fandom's platform policies]]. These rules apply to all wikis on Fandom, including this one, and violations may result in a global block across the entire Fandom platform. Some notable portions of the terms of use include:
+* Members must be 13 or older or even 16 or older when residing in California and the [https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:European_Economic_Area_(EEA) EEA] (excluding the UK).
+* Do not abuse, harass, threaten, or intimidate other users.
+* Do not spam, post advertisements, or post solicitations of business.
+* Do not post any inappropriate content including content that is obscene, pornographic, abusive, offensive, profane, or otherwise violates any law. This includes content that contains homophobia, transphobia, ethnic slurs, religious intolerance, or encourages criminal conduct.
+* Do not vandalize pages.
+* Do not circumvent bans.
+
+If you have any questions or want to report a violation, please contact [[Special:Contact|Fandom staff]].
+
+== {{SITENAME}} Policies ==
+Admins may add local policies here.
+
+
+If you have any questions or want to report a violation, please contact an [[Special:ListUsers/sysop|administrator]].
+[[Category:{{SITENAME}}]]

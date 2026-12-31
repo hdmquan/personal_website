@@ -1,0 +1,60 @@
+{{Album
+ | title = Mirage Dolls
+ | artist = Yura Hatsuki
+ | released = 28 April 2019
+ | image = [[File:Yura Hatsuki - Mirage Dolls.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = HATU-040
+ | event = M3-43
+}}
+[https://hatukiyura.sakura.ne.jp/miragedolls/ ''Mirage Dolls''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 28 April 2019. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/miragedolls/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=アウインの瞳
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:29
+|track 2=Doll Cage
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 2=4:51
+|track 3=オルディネ・ラアネッタと灰の男
+|writer 3=Lyrics: 月棘苑子 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 3=5:48
+|track 4=Incarcerated Rose
+|writer 4=Lyrics: 夕野ヨシミ(IOSYS) / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 4=4:04
+|track 5=Sorrow Dancers
+|writer 5=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 五十嵐芳樹 / Arrangement: 五十嵐芳樹 / Vocals: 葉月ゆら
+|length 5=3:57
+|track 6=Devil Doll
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:12
+|track 7=レッドベリルの心臓
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:44
+|track 8=Doll Cage -Instrumental Version-
+|length 8=4:51
+|track 9=オルディネ・ラアネッタと灰の男 -Instrumental Version-
+|length 9=5:49
+|track 10=Incarcerated Rose -Instrumental Version-
+|length 10=4:04
+|track 11=Sorrow Dancers -Instrumental Version-
+|length 11=3:57
+|track 12=Devil Doll -Instrumental Version-
+|length 12=4:11
+|total length=46:57
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/mirage-dolls}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/miragedolls/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Mirage Dolls -->
+[[Category:Albums]]

@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = まっかっか
+ | artist = [[Yura Hatsuki]]
+ | released = 6 May 2022
+ | type = game theme
+ | album = Memento Mori
+}}
+[[File:Memento Mori Lament Collection Vol. 1.jpg|250px|cover art]]
+
+== Release ==
+* '''Memento Mori'''
+* Released: 6 May 2022<ref>[https://www.youtube.com/watch?v=ZXA3x_hSrWk Official full-version music video], published 6 May 2022</ref>
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+
+
+== References ==
+<references />
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

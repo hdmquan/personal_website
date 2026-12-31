@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Tragical Garnet.jpg
+ | title = Tragical Garnet
+ | circle = [[EastNewSound]]
+ | released = 13 August 2016
+ | catalogue = ENS-0044
+}}
+''Tragical Garnet'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 90 on 13 August 2016. Yura sings “不思議の国のお姫様”, track 2, arranged by MARIN with lyrics by くまりす.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 永久の夢境
+|-
+| 2 || 不思議の国のお姫様
+|-
+| 3 || 崩壊の日
+|-
+| 4 || 夜目の利かない夜
+|-
+| 5 || Purple Night
+|-
+| 6 || 一度だけの今日
+|-
+| 7 || flowing
+|-
+| 8 || carcer
+|-
+| 9 || magic in your eyes
+|-
+| 10 || 滲色血界、月狂ノ獄
+|-
+| 11 || 流星雨
+|-
+| 12 || 天放つ虹の都
+|}
+
+== References ==
+* [https://musicbrainz.org/release/6e859f9a-c127-40a0-8d12-0b0ffe31b91f MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

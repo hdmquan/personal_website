@@ -1,0 +1,62 @@
+{{Album
+ | title = Labyrinth
+ | artist = Yura Hatsuki
+ | released = 30 April 2023
+ | image = [[File:Yura Hatsuki - Labyrinth.jpg|250px]]
+ | genre = Electronic, Pop, Stage & Screen
+ | catalogue = Not documented
+ | event = M3 2023 Spring
+}}
+[https://hatukiyura.sakura.ne.jp/labyrinth/ ''Labyrinth''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 April 2023. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/labyrinth/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=白動
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:51
+|track 2=Fairest
+|writer 2=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 2=3:28
+|track 3=あくまでヤミつき
+|writer 3=Lyrics: sioborn(創作堂さくら紅葉) / Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 3=3:27
+|track 4=歓迎
+|writer 4=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 4=3:55
+|track 5=薄氷の恋
+|writer 5=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 5=4:39
+|track 6=Labyrinth -死の神と少女-
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:49
+|track 7=黒静
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:55
+|track 8=Fairest Instrumental
+|length 8=3:29
+|track 9=あくまでヤミつき Instrumental
+|length 9=3:27
+|track 10=歓迎 Instrumental
+|length 10=3:55
+|track 11=薄氷の恋 Instrumental
+|length 11=4:40
+|track 12=Labyrinth -死の神と少女- Instrumental
+|length 12=3:49
+|total length=40:26
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/labyrinth}}
+
+{{#ev:youtube|fGHCmoDq7nY}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/labyrinth/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Labyrinth -->
+[[Category:Albums]]

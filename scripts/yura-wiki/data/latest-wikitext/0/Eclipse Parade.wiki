@@ -1,0 +1,55 @@
+{{Album
+ | title = Eclipse Parade
+ | artist = Yura Hatsuki
+ | released = 17 August 2014
+ | image = [[File:Yura Hatsuki - Eclipse Parade.jpg|250px]]
+ | genre = Electronic, Pop, Rock
+ | catalogue = SEFU-007
+ | event = C86
+}}
+[https://hatukiyura.sakura.ne.jp/eparade/ ''Eclipse Parade''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 17 August 2014. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/eparade/ Official release information]</ref>
+
+== Background ==
+Track 6, "清恋 ～ベルティネの夜の夢～", shares its principal title with "清恋 short_ver", the first song that Yura and Drop published after forming [[Seifuu Meigetsu|清風明月]] in March 2007. The early song was made available through the unit's muzie page. The available sources do not establish whether the 2014 track is the same recording or a later reworking.<ref>[https://web.archive.org/web/20111210135404/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200703 Archived March 2007 blog]</ref>
+
+
+During August, Yura promoted the album for the third day of Comiket at 東ロ-36a. One announcement directed listeners to its special site.<ref>[https://x.com/yura_hatuki/status/498392126447554560 Yura's Comiket announcement, 10 August 2014]</ref> On 15 August, she noted that shop reservations had opened.<ref>[https://x.com/yura_hatuki/status/500081907241988097 Yura's shop announcement, 15 August 2014]</ref>
+== Other appearances ==
+* A version of "Diabolikha" also appears on [[PLATINUM]].
+* A version of "影絵サーカス" also appears on [[PLATINUM]].
+
+== Track listing ==
+{{Tracks
+|track 1=異形の行進
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:53
+|track 2=Eclipse Parade
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:29
+|track 3=Diabolikha
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=3:47
+|track 4=輝夜姫
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=4:26
+|track 5=影絵サーカス
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=3:03
+|track 6=清恋 ～ベルティネの夜の夢～
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:19
+|track 7=夜と朝の果て
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:39
+|total length=21:36
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/eparade/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Eclipse Parade -->
+[[Category:Albums]]

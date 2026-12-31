@@ -1,0 +1,52 @@
+{{Album
+ | title = やみのものがたり
+ | artist = Yura Hatsuki
+ | released = 13 August 2023
+ | image = [[File:Yura Hatsuki - やみのものがたり.jpg|250px]]
+ | genre = Stage & Screen, Pop, Electronic
+ | catalogue = Not documented
+ | event = C102
+}}
+[https://hatukiyura.sakura.ne.jp/yamino_monogatari/ ''やみのものがたり''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 13 August 2023. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/yamino_monogatari/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=やみのものがたり
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=1:01
+|track 2=EVERBLUE
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:17
+|track 3=たそがれのどうけし
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=3:51
+|track 4=きゅうけつき、とりかご、やみ
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=4:02
+|track 5=はりとはちみつ
+|writer 5=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=0:44
+|track 6=EVERBLUE -Instrumental Version-
+|length 6=4:17
+|track 7=たそがれのどうけし -Instrumental Version-
+|length 7=3:51
+|track 8=きゅうけつき、とりかご、やみ -Instrumental Version-
+|length 8=4:01
+|total length=26:04
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/yqqoe3uh2lic}}
+
+{{#ev:youtube|drn3LSBlqko}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/yamino_monogatari/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: やみのものがたり -->
+[[Category:Albums]]

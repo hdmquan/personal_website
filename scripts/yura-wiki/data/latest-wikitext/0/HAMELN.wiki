@@ -1,0 +1,76 @@
+{{Album
+ | title = HAMELN
+ | artist = Yura Hatsuki
+ | released = 11 October 2009
+ | image = [[File:Yura Hatsuki - HAMELN.jpg|250px]]
+ | genre = Folk, World, & Country, Pop, Electronic
+ | catalogue = SIFU-001
+ | event = M3-24
+}}
+[https://hatukiyura.sakura.ne.jp/hameln/ ''HAMELN''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 11 October 2009. It contains 9 tracks.<ref>[https://hatukiyura.sakura.ne.jp/hameln/ Official release information]</ref>
+
+
+[[File:Yura blog - M3-24 release goods.jpg|thumb|The HAMELN event bag photographed with the two M3-24 releases before the event]]
+
+== Background ==
+Yura and Drop formed [[Seifuu Meigetsu|清風明月]] in March 2007 to explore folk-influenced music. Before making an album, the unit published "清恋 short_ver" through muzie, contributed "少女冬恋" to ''Winter Mix vol.05'' and supplied "Clepsydra" and "13番目の御伽ノ国" for the PC game ''クレプシドラ ～光と影の十字架～''.<ref name="blog200703">[https://web.archive.org/web/20111210135404/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200703 Archived March 2007 blog]</ref><ref name="blog200804">[https://web.archive.org/web/20111210140154/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200804 Archived April 2008 blog]</ref>
+
+''HAMELN'' was the unit's first CD. The dedicated 清風明月 blog opened while it was being prepared for M3-24. Its presentation connected Drop's music and Yura's lyrics and vocals with the characters Hameln and Marionette, narration by Kazutaka Ishii, and Ittomaru's scenario, illustrations, design and promotional video.<ref>[https://seifuumeigetsu.blog84.fc2.com/blog-entry-1.html 清風明月 blog, 16 September 2009]</ref><ref>[https://seifuumeigetsu.blog84.fc2.com/blog-entry-3.html ''HAMELN'' completion announcement, 25 September 2009]</ref>
+
+Short and full-length mobile downloads of "HAMELN" and "恋するマリオネット" were distributed through アニメうた王国 from 7 October 2009. They were mobile song downloads, not separate arrangements.<ref>[https://seifuumeigetsu.blog84.fc2.com/blog-entry-4.html Mobile distribution announcement, 7 October 2009]</ref> Ittomaru's video for "恋するマリオネット" was screened at M3 and uploaded through the unit's video account. Yura made samples of all nine tracks available before the event, where the first 100 purchasers received a bag decorated with silhouettes of the two characters.<ref name="blog200910">[https://web.archive.org/web/20111210135915/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200910 Archived October 2009 blog]</ref><ref>[https://www.youtube.com/watch?v=asVrkiFSd_s "hameln ハーメルン～恋するマリオネット～"]</ref>
+
+[[File:Yura blog - HAMELN announcement.jpg|thumb|The promotional image in Yura's announcement of the dedicated HAMELN website on 23 September 2009]]
+
+[[File:HAMELN character illustration.png|thumb|Hameln and Marionette on the album's official special website]]
+
+== Other appearances ==
+* A version of "恋するマリオネット" also appears on [[HAMELN Limitedver]] and [[Enchanté]].
+* A version of "HAMELN" also appears on [[HAMELN Limitedver]].
+* A version of "魔笛の男Ⅱ+α" also appears on [[HAMELN Limitedver]].
+* "恋するマリオネット" was registered on [[Muzie|muzie]] on 14 July 2011 as a short version.
+
+== Track listing ==
+{{Tracks
+|track 1=魔笛の男Ⅰ
+|writer 1=Composition: Drop / Arrangement: Drop
+|length 1=1:43
+|track 2=HAMELN
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=3:41
+|track 3=Lost Fairy
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=3:26
+|track 4=荊薔薇姫
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=3:45
+|track 5=ュリエット
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=3:31
+|track 6=The Secret Garden
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:36
+|track 7=風雅
+|writer 7=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=4:41
+|track 8=魔笛の男Ⅱ+α
+|writer 8=Composition: Drop / Arrangement: Drop
+|length 8=2:43
+|track 9=恋するマリオネット
+|writer 9=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 9=3:49
+|total length=31:55
+}}
+
+== Media ==
+=== Track ===
+{{#ev:youtube|asVrkiFSd_s}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/hameln/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: HAMELN -->
+[[Category:Albums]]

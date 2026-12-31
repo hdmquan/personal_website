@@ -1,0 +1,60 @@
+{{Album
+ | title = Fairy Ring
+ | artist = Yura Hatsuki
+ | released = 12 August 2019
+ | image = [[File:Yura Hatsuki - Fairy Ring.jpg|250px]]
+ | genre = Folk, World, & Country, Pop, Children's, Electronic
+ | catalogue = HATU-041
+ | event = C96
+}}
+[https://hatukiyura.sakura.ne.jp/fairyring/ ''Fairy Ring''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 12 August 2019. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/fairyring/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=蓮華ソフィア
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=1:10
+|track 2=imprecatio
+|writer 2=Lyrics: 海兎 / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 2=3:57
+|track 3=世界樹の妖精
+|writer 3=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 矢野トモ(WIZARD ODYSSEY) / Arrangement: 矢野トモ(WIZARD ODYSSEY) / Vocals: 葉月ゆら
+|length 3=3:56
+|track 4=悠久の物語
+|writer 4=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 樋口秀樹 / Arrangement: 樋口秀樹 / Vocals: 葉月ゆら
+|length 4=4:29
+|track 5=ドラグノーシェ -吟遊詩歌
+|writer 5=Lyrics: 月棘苑子 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 5=3:54
+|track 6=Fairy Ring
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:16
+|track 7=花の蜥蜴
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:19
+|track 8=imprecatio -Instrumental-
+|length 8=3:58
+|track 9=世界樹の妖精 -Instrumental-
+|length 9=3:57
+|track 10=悠久の物語 -Instrumental-
+|length 10=4:30
+|track 11=ドラグノーシェ -吟遊詩歌 -Instrumental-
+|length 11=3:54
+|track 12=Fairy Ring -Instrumental-
+|length 12=4:16
+|total length=43:36
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/fairy-ring}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/fairyring/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Fairy Ring -->
+[[Category:Albums]]

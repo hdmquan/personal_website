@@ -1,0 +1,45 @@
+{{Album
+ | title = Strawberry Paradox
+ | artist = Yura Hatsuki
+ | released = 9 March 2008
+ | image = [[File:Yura Hatsuki - Strawberry Paradox.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = Not documented
+ | event = M3 Osaka
+}}
+[https://hatukiyura.sakura.ne.jp/circle.html ''Strawberry Paradox''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 9 March 2008. It contains 5 tracks.<ref>[https://hatukiyura.sakura.ne.jp/circle.html Official release information]</ref>
+
+
+
+
+== Background ==
+''Strawberry Paradox'' is a pop collaboration between Yura and CHEEBOW, also known as 関根元和. It was one of three discs released together at M3 Osaka on 9 March 2008 and was later listed among her sold-out Toranoana titles.<ref name="blog200804">[https://web.archive.org/web/20111210140154/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200804 Archived April 2008 blog]</ref>
+
+"フェルミ☆パラドックス" had first appeared on Yura's website in July 2007. "Everyday Love You" reaches back to August 2006, when she introduced it as a new CHEEBOW composition. The closing remix has circulated under conflicting titles in catalogue sources, so the page retains the title documented by the album data rather than choosing between unsupported alternatives.<ref name="blog200707">[https://web.archive.org/web/20111210143250/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200707 Archived July 2007 blog]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=フェルミ☆パラドックス
+|writer 1=Lyrics: 葉月ゆら / Composition: CHEEBOW / Vocals: 葉月ゆら
+|length 1=4:25
+|track 2=Go Go! Happy Day!
+|length 2=4:32
+|track 3=Everyday Love You (nano*pico edition)
+|length 3=4:31
+|track 4=がーるずびー
+|length 4=3:46
+|track 5=Go Go! Happy Day! (pliom remix)
+|writer 5=Arrangement: Yoshinoli Abe (pliom) / Vocals: 葉月ゆら
+|length 5=4:44
+|total length=21:58
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/circle.html Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Strawberry Paradox -->
+[[Category:Albums]]

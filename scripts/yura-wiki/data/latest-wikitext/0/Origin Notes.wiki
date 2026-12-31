@@ -1,0 +1,57 @@
+{{Album
+ | title = Origin Notes
+ | artist = Yura Hatsuki
+ | released = 13 October 2008
+ | image = [[File:Yura Hatsuki - Origin Notes.jpg|250px]]
+ | genre = Electronic, Folk, World, & Country, Pop, Rock, Stage & Screen
+ | catalogue = YHHS-0001
+ | event = M3-22
+}}
+[https://hatukiyura.sakura.ne.jp/circle.html ''Origin Notes''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 13 October 2008. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/circle.html Official release information]</ref>
+
+
+
+
+== Background ==
+''Origin Notes'' was issued at M3-22 with ''Snow Flower'' on 13 October 2008. Yura opened Toranoana mail order for the autumn releases nine days before the event, then carried the album into her Comiket 75 catalogue that winter.<ref name="blog200810">[https://web.archive.org/web/20111210143413/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200810 Archived October 2008 blog]</ref><ref name="blog200812">[https://web.archive.org/web/20111210141513/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200812 Archived December 2008 blog]</ref>
+
+The album belongs to Yura's own vocal and lyric catalogue. Its programme moves through Japanese fantasy titles such as "精霊姫" and "蝶の懺悔", with the two parts of "波紋" placed apart rather than presented consecutively.
+
+== Track listing ==
+{{Tracks
+|track 1=風の扉
+|writer 1=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 1=1:23
+|track 2=恋獄の道
+|writer 2=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 2=6:46
+|track 3=精霊姫
+|writer 3=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 3=4:06
+|track 4=波紋 part II
+|writer 4=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 4=2:47
+|track 5=二つの空
+|writer 5=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 5=6:00
+|track 6=Pied Piper
+|writer 6=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 6=4:10
+|track 7=波紋 part I
+|writer 7=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 7=2:37
+|track 8=蝶の懺悔
+|writer 8=Lyrics: 葉月ゆら / Composition: 翡翠 / Vocals: 葉月ゆら
+|length 8=9:16
+|total length=37:05
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/circle.html Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Origin Notes -->
+[[Category:Albums]]

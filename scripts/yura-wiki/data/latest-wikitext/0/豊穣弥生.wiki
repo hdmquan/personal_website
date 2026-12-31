@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 豊穣弥生
+ | artist = [[Yura Hatsuki]]
+ | released = 2016
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2016
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+* Lyrics: Giwa; composition: Hisui.
+
+== Gameplay ==
+{{#ev:youtube|qndgQnw21J8|800|center|Taiko no Tatsujin chart view}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

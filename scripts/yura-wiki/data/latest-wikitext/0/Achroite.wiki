@@ -1,0 +1,65 @@
+{{Album
+ | title = Achroite
+ | artist = Yura Hatsuki
+ | released = 30 December 2022
+ | image = [[File:Yura Hatsuki - Achroite.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = Not documented
+ | event = C101
+}}
+[https://hatukiyura.sakura.ne.jp/achroite/ ''Achroite''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 December 2022. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/achroite/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "夢の果て" also appears on [[Witchcraft]].
+
+== Track listing ==
+{{Tracks
+|track 1=白の明空
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=0:53
+|track 2=乙女ノヂシャ
+|writer 2=Lyrics: sioborn(創作堂さくら紅葉) / Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 2=3:48
+|track 3=ありふれた心酔
+|writer 3=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 3=3:41
+|track 4=まどろみ
+|writer 4=Lyrics: 海兎 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:50
+|track 5=SNOW WHITE
+|writer 5=Lyrics: 7chi子♪ / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=4:11
+|track 6=黄昏の禁忌
+|writer 6=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 6=3:47
+|track 7=夢の果て
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:07
+|track 8=乙女ノヂシャ Instrumental
+|length 8=3:48
+|track 9=ありふれた心酔 Instrumental
+|length 9=3:41
+|track 10=まどろみ Instrumental
+|length 10=3:50
+|track 11=SNOW WHITE Instrumental
+|length 11=4:12
+|track 12=黄昏の禁忌 Instrumental
+|length 12=3:48
+|total length=40:36
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/achroite}}
+
+{{#ev:youtube|5js2LmAqcyI}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/achroite/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Achroite -->
+[[Category:Albums]]

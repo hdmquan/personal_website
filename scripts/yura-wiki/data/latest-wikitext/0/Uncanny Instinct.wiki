@@ -1,0 +1,39 @@
+{{Guest release
+ | image = Guest cover - Uncanny Instinct.jpg
+ | title = Uncanny Instinct
+ | circle = [[EastNewSound]]
+ | released = 30 December 2011
+ | catalogue = ENS-0017
+}}
+''Uncanny Instinct'' is [[EastNewSound]]'s first original-song album, released at Comiket 81 on 30 December 2011. Yura sings “フタリゴト”, track 7.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 夏風
+|-
+| 2 || 鋼の岩壁
+|-
+| 3 || 変わらぬ世界で
+|-
+| 4 || Original Remind
+|-
+| 5 || EasyNaturalStep
+|-
+| 6 || ヒカリの中で
+|-
+| 7 || フタリゴト
+|-
+| 8 || モノクローム
+|-
+| 9 || かみひこうき
+|-
+| 10 || 夜が明けるその前に
+|}
+
+== References ==
+* [https://musicbrainz.org/release/0a1cd074-b0d0-4f2d-9a5f-43df9ac4e9dd MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

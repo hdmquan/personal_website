@@ -1,0 +1,52 @@
+{{Album
+ | title = Halloween of the Dead
+ | artist = Yura Hatsuki
+ | released = 30 October 2016
+ | image = [[File:Yura Hatsuki - Halloween of the Dead.jpg|250px]]
+ | genre = Pop, Jazz, Stage & Screen, Rock
+ | catalogue = SEFU-009
+ | event = M3-38
+}}
+[https://hatukiyura.sakura.ne.jp/halloweenofthedead/ ''Halloween of the Dead''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 October 2016. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/halloweenofthedead/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Halloween of the Dead
+|writer 1=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=4:06
+|track 2=旋律とカナリア
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:22
+|track 3=Death Crow
+|writer 3=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=0:35
+|track 4=Ghost in the Castle
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=3:21
+|track 5=RED LUNACY Nightmare_ver
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=4:04
+|track 6=Halloween of the DeadⅡ ～長い夜の悪夢～
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:10
+|track 7=Ruin
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:34
+|total length=21:12
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/halloween-of-the-dead}}
+
+{{#ev:youtube|DMeWWoTwfhw}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/halloweenofthedead/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Halloween of the Dead -->
+[[Category:Albums]]

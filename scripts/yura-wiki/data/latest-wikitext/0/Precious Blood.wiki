@@ -1,0 +1,60 @@
+{{Album
+ | title = Precious Blood
+ | artist = Yura Hatsuki
+ | released = 28 April 2024
+ | image = [[File:Yura Hatsuki - Precious Blood.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = Not documented
+ | event = M3 2024 Spring
+}}
+[https://hatukiyura.sakura.ne.jp/p_blood/ ''Precious Blood''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 28 April 2024. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/p_blood/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=痕跡
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:56
+|track 2=Precious Blood
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:30
+|track 3=プシケの御匣 -Precious Blood version-
+|writer 3=Lyrics: sioborn(創作堂さくら紅葉) / Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 3=3:41
+|track 4=黒の底
+|writer 4=Lyrics: 海兎 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 4=3:30
+|track 5=Silver Lover
+|writer 5=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 5=3:35
+|track 6=イヴとリリス
+|writer 6=Lyrics: 月棘苑子 / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 6=3:16
+|track 7=夜の狭間
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:50
+|track 8=Precious Blood (Instrumental)
+|length 8=4:30
+|track 9=プシケの御匣 Precious Blood_ver (Instrumental)
+|length 9=3:41
+|track 10=黒の底 (Instrumental)
+|length 10=3:30
+|track 11=Silver Lover (Instrumental)
+|length 11=3:35
+|track 12=イヴトリリス (Instrumental)
+|length 12=3:16
+|total length=38:50
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/2024-m3-precious-blood}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/p_blood/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Precious Blood -->
+[[Category:Albums]]

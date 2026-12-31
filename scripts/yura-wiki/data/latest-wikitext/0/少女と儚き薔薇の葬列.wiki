@@ -1,0 +1,46 @@
+{{Album
+ | title = 少女と儚き薔薇の葬列
+ | artist = Yura Hatsuki
+ | released = 27 October 2013
+ | image = [[File:Yura Hatsuki - 少女と儚き薔薇の葬列.jpg|250px]]
+ | genre = Stage & Screen, Pop, Jazz, Classical
+ | catalogue = HATU-017
+ | event = M3-32
+}}
+[https://hatukiyura.sakura.ne.jp/hakanaki/ ''少女と儚き薔薇の葬列''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 27 October 2013. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/hakanaki/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=禁忌エメラルド
+|writer 1=Composition: 藤田真梨 / Arrangement: 藤田真梨 / Vocals: 葉月ゆら
+|length 1=1:57
+|track 2=儚き薔薇のレクイエム
+|writer 2=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 2=5:32
+|track 3=白と黒の聖歌 -Mersophia-
+|writer 3=Lyrics: 月棘苑子 / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 3=4:47
+|track 4=偏愛ビスクドール
+|writer 4=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 4=4:05
+|track 5=魔女の卵
+|writer 5=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 5=5:25
+|track 6=Twilight Mirage ～夢幻ノスタルジア～
+|writer 6=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 藤田真梨 / Vocals: 葉月ゆら
+|length 6=3:44
+|track 7=信仰サファイア
+|writer 7=Composition: 藤田真梨 / Arrangement: 藤田真梨 / Vocals: 葉月ゆら
+|length 7=1:05
+|total length=26:35
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/hakanaki/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 少女と儚き薔薇の葬列 -->
+[[Category:Albums]]

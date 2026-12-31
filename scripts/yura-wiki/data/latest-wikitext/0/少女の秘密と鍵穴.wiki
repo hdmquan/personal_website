@@ -1,0 +1,54 @@
+{{Album
+ | title = 少女の秘密と鍵穴
+ | artist = Yura Hatsuki
+ | released = 14 August 2010
+ | image = [[File:Yura Hatsuki - 少女の秘密と鍵穴.jpg|250px]]
+ | genre = Stage & Screen, Rock, Pop, Hip Hop
+ | catalogue = HAFU-001
+ | event = C78
+}}
+[https://hatukiyura.sakura.ne.jp/key/ ''少女の秘密と鍵穴''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 14 August 2010. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/key/ Official release information]</ref>
+
+
+
+
+== Background ==
+Yura described ''少女の秘密と鍵穴'' as a meeting of folk colour and gothic music. 藤田真梨 composed the record, with 奥山明 arranging and playing guitar across most of it. Yura supplied the lyrics apart from "背徳の海 EGOISTver", whose words are by 夕野ヨシミ.<ref name="blog201008">[https://web.archive.org/web/20111210135218/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201008 Archived August 2010 blog]</ref>
+
+The August announcement gave every track a short narrative image, making this one of the best documented albums in her blog. "背徳の海 EGOISTver" rebuilds a song from ''Iconostasis''. The new version places that earlier La Bella Luna piece inside a darker solo sequence of memory, betrayal, witches, cages and the end of the world. Copies sold out during the morning of Comiket 78.<ref name="blog201008" />
+
+== Track listing ==
+{{Tracks
+|track 1=追憶
+|writer 1=Composition: 藤田真梨 / Arrangement: 藤田真梨・奥山明 / Vocals: 葉月ゆら
+|length 1=1:56
+|track 2=背徳の海 EGOISTver
+|writer 2=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 2=3:46
+|track 3=enthusiasm
+|writer 3=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 3=3:17
+|track 4=断片の鳥籠
+|writer 4=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 4=3:47
+|track 5=黒真珠姫
+|writer 5=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 5=4:19
+|track 6=魔女と銀の皿
+|writer 6=Lyrics: 葉月ゆら / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 6=4:32
+|track 7=世界の果て
+|writer 7=Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 7=1:29
+|total length=23:06
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/key/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 少女の秘密と鍵穴 -->
+[[Category:Albums]]

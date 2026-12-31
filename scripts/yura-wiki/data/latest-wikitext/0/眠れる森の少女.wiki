@@ -1,0 +1,18 @@
+{{Infobox song
+ | name = 眠れる森の少女
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 2013
+ | type = Game song
+ | album = 催眠演舞
+}}
+
+"眠れる森の少女" is a song for ''催眠演舞''. Yura is credited for theme lyrics and vocals.<ref name="works">[https://hatukiyura.sakura.ne.jp/works.html Yura's official works list]</ref>
+
+== References ==
+<references />
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

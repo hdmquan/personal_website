@@ -1,0 +1,45 @@
+
+
+{{Guest release
+ | image = Guest cover - Blaze Out.jpg
+ | title = Blaze Out
+ | circle = [[EastNewSound]]
+ | released = 11 August 2012
+ | catalogue = ENS-0020
+}}
+''Blaze Out'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 82 on 11 August 2012. Yura sings “Colorless night”, track 4, an arrangement of “Septette for the Dead Princess”.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 盲想
+|-
+| 2 || 解放-Infinity-
+|-
+| 3 || Rot in Hell!!
+|-
+| 4 || Colorless Night
+|-
+| 5 || Modularity of Mind
+|-
+| 6 || Demarcation Line
+|-
+| 7 || 夢々～never End～
+|-
+| 8 || Locked My World
+|-
+| 9 || 紅凰優楼
+|-
+| 10 || Absolute Zero -273.15-
+|-
+| 11 || 悦楽カーニヴァル
+|-
+| 12 || Red Deception
+|}
+
+== References ==
+* [https://musicbrainz.org/release/a8861bfa-8934-4781-9975-05a1d29b9708 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

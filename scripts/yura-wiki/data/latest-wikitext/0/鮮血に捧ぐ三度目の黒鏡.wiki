@@ -1,0 +1,33 @@
+{{Guest release
+ | image = Guest cover - 鮮血に捧ぐ三度目の黒鏡.jpg
+ | title = 鮮血に捧ぐ三度目の黒鏡
+ | circle = Symholic
+ | released = 17 August 2014
+}}
+
+''鮮血に捧ぐ三度目の黒鏡'' is Symholic's fifth CD. Yura performs all five songs. The complete release later appeared as tracks 21–25 of [[Vexilla - Symholic 1 to 6 Complete Best -]].
+
+== Track listing ==
+{| class="wikitable"
+! No. !! Title
+|-
+| 1 || [[黒鏡の呪い]]
+|-
+| 2 || [[幸せな私の追憶]]
+|-
+| 3 || [[鮮血の斉唱]]
+|-
+| 4 || [[血塗られた彼女の追憶]]
+|-
+| 5 || [[絶望の四重奏]]
+|}
+
+== Media ==
+<spotify uri="spotify:album:6pSRVyA2Qoig2AkZOpxdjX" width="100%" height="380"/>
+
+== External links ==
+* [https://open.spotify.com/album/6pSRVyA2Qoig2AkZOpxdjX Spotify]
+* [https://www.xorsizer.com/discography Symholic discography]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

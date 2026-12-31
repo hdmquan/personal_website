@@ -1,0 +1,50 @@
+{{Album
+ | title = Shadows ～影色妖精絵本～
+ | artist = Yura Hatsuki
+ | released = 14 August 2016
+ | image = [[File:Yura Hatsuki - Shadows ～影色妖精絵本～.jpg|250px]]
+ | genre = Electronic, Pop, Folk, World, & Country, Stage & Screen
+ | catalogue = HATU-025
+ | event = C90
+}}
+[https://hatukiyura.sakura.ne.jp/shadows/ ''Shadows ～影色妖精絵本～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 14 August 2016. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/shadows/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=蠱惑の森
+|writer 1=Lyrics: 夕野ヨシミ(IOSYS) / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 1=5:17
+|track 2=Fairy Doctor：initium
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗 / Arrangement: 塚越雄一朗 / Vocals: 葉月ゆら
+|length 2=4:22
+|track 3=Anima
+|writer 3=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=0:31
+|track 4=トリスタンと従士とイゾルデと侍女
+|writer 4=Lyrics: 一斗まる / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 4=4:54
+|track 5=Dark Night Fairy：finis
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=4:14
+|track 6=Shadows ～影色妖精絵本～
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:28
+|track 7=Veritas
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:30
+|total length=24:17
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/shadows}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/shadows/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Shadows 影色妖精絵本 -->
+[[Category:Albums]]

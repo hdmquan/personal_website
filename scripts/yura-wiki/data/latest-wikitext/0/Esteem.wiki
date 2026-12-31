@@ -1,0 +1,62 @@
+
+
+{{Guest release
+ | image = GIRL-0008.jpg
+ | title = esteem
+ | circle = [[少女病]]
+ | released = 31 December 2006
+ | catalogue = GIRL-0008
+}}
+''esteem'' is the third of [[少女病]]'s I've Sound tribute albums, released at Comiket 71 on 31 December 2006. Yura sings “季節の雫”.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Princess Brave！
+|-
+| 2 || You're My Treasure
+|-
+| 3 || ↑青春ロケット↑
+|-
+| 4 || 砂漠の雪
+|-
+| 5 || 季節の雫
+|-
+| 6 || Treating 2U
+|-
+| 7 || Collective
+|-
+| 8 || Selfish Gene
+|-
+| 9 || 雨に歌う譚詩曲
+|}
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Princess Brave！
+|-
+| 2 || You're My Treasure
+|-
+| 3 || ↑青春ロケット↑
+|-
+| 4 || 砂漠の雪
+|-
+| 5 || 季節の雫
+|-
+| 6 || Treating 2U
+|-
+| 7 || Collective
+|-
+| 8 || Selfish Gene
+|-
+| 9 || 雨に歌う譚詩曲
+|}
+
+== References ==
+* [https://musicbrainz.org/release/22c28e96-cb37-4f00-b46f-d092de19ee39 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

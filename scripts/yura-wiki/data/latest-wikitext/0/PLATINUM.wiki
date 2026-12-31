@@ -1,0 +1,50 @@
+{{Album
+ | title = PLATINUM
+ | artist = Yura Hatsuki
+ | released = 12 August 2013
+ | image = [[File:Yura Hatsuki - PLATINUM.jpg|250px]]
+ | genre = Electronic, Pop, Rock, Classical
+ | catalogue = HATU-016
+ | event = C84
+}}
+[https://hatukiyura.sakura.ne.jp/platinum/ ''PLATINUM''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 12 August 2013. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/platinum/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "Diabolikha" also appears on [[Eclipse Parade]].
+* A version of "影絵サーカス" also appears on [[Eclipse Parade]].
+
+== Track listing ==
+{{Tracks
+|track 1=fleur
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:36
+|track 2=Plastic Doll
+|writer 2=Lyrics: 葉月ゆら / Composition: 上月幻夜 / Arrangement: 上月幻夜 / Vocals: 葉月ゆら
+|length 2=3:38
+|track 3=眠りうさぎと月の夢
+|writer 3=Lyrics: 葉月ゆら / Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 3=3:47
+|track 4=Innocent Butterfly
+|writer 4=Lyrics: 葉月ゆら / Composition: 白戸佑輔 / Arrangement: 白戸佑輔 / Vocals: 葉月ゆら
+|length 4=3:47
+|track 5=Diabolikha
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=3:47
+|track 6=影絵サーカス
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:03
+|track 7=violette
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:31
+|total length=19:09
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/platinum/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: PLATINUM -->
+[[Category:Albums]]

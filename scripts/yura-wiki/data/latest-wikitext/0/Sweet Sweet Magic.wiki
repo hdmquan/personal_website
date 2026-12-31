@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = Sweet Sweet Magic
+ | artist = [[Yura Hatsuki]]
+ | released = 2015
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2015
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals (with Tsukiko)
+
+
+== Gameplay ==
+{{#ev:youtube|VR8M9B4hBik|800|center|Taiko no Tatsujin chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

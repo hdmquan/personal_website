@@ -1,0 +1,63 @@
+{{Album
+ | title = 少女標本-maiden collector-
+ | artist = Yura Hatsuki
+ | released = 12 August 2009
+ | image = [[File:Yura Hatsuki - 少女標本-maiden collector-.jpg|250px]]
+ | genre = Pop, Rock
+ | catalogue = KDSD-00298
+ | event = Retail release
+}}
+[https://web.archive.org/web/20090921063446/http://hatukiyura.sakura.ne.jp/ ''少女標本-maiden collector-''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 12 August 2009. It contains 8 tracks.<ref>[https://web.archive.org/web/20090921063446/http://hatukiyura.sakura.ne.jp/ Official release information]</ref>
+
+
+
+
+== Background ==
+''少女標本 -maiden collector-'' was Yura's major-label debut through Team Entertainment. She served as vocalist, lyricist and producer. Her July 2009 album note walked through the full programme, describing a record that moves between aggressive jazz gothic music, vampire drama, folk colour and the brighter white-goth sound of "迷宮-Magnolia-".<ref name="blog200907">[https://web.archive.org/web/20111210135323/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200907 Archived July 2009 blog]</ref>
+
+The composers and arrangers include はりい, しゃな, TATSH, bice and スパーイ大作. "Dark side Conclave" is a fresh recording of the Beethoven-based song previously heard on ''闇童話工房''. "月のワルツ" uses words by 湯川れい子 rather than Yura. The bonus track "白い風" expands the song made for the ''Deathsmiles'' drama CD.<ref name="blog200907" />
+
+
+[[File:Yura blog - Shoujo Hyouhon shop display.jpg|thumb|The album display and Yura's signed card at Toranoana Akihabara Store B on 11 August 2009]]
+
+== Other appearances ==
+* A version of "Dark Side Conclave" also appears on [[闇童話工房]].
+
+== Track listing ==
+{{Tracks
+|track 1=少女標本 -maiden collector-
+|writer 1=Lyrics: 葉月ゆら / Composition: はりい / Arrangement: はりい / Vocals: 葉月ゆら
+|length 1=3:46
+|track 2=聖域
+|writer 2=Lyrics: 葉月ゆら / Composition: しゃな / Arrangement: 米光亮 / Vocals: 葉月ゆら
+|length 2=3:43
+|track 3=柩
+|writer 3=Lyrics: 葉月ゆら / Composition: TATSH / Arrangement: TATSH / Vocals: 葉月ゆら
+|length 3=6:01
+|track 4=砂の城
+|writer 4=Lyrics: 葉月ゆら / Composition: 樋口秀樹 / Arrangement: bice / Vocals: 葉月ゆら
+|length 4=4:46
+|track 5=Dark side Conclave
+|writer 5=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Arrangement: キラ星ひかる / Vocals: 葉月ゆら
+|length 5=3:10
+|track 6=迷宮-Magnolia-
+|writer 6=Lyrics: 葉月ゆら / Composition: スパーイ大作 / Arrangement: スパーイ大作 / Vocals: 葉月ゆら
+|length 6=3:50
+|track 7=月のワルツ
+|writer 7=Lyrics: 湯川れい子 / Composition: 諌山実生 / Arrangement: スパーイ大作 / Vocals: 葉月ゆら
+|length 7=4:38
+|track 8=白い風
+|writer 8=Lyrics: 葉月ゆら / Composition: 高見龍 / Vocals: 葉月ゆら
+|length 8=4:01
+|total length=33:54
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://web.archive.org/web/20090921063446/http://hatukiyura.sakura.ne.jp/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 少女標本.maiden collector_ -->
+[[Category:Albums]]

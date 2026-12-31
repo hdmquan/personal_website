@@ -1,0 +1,31 @@
+{{Guest release
+ | image = Guest cover - Miss S's mimicry -Black Butterfly-.jpg
+ | title = Miss S's mimicry -Black Butterfly-
+ | circle = ODORIKORecords
+ | released = 25 August 2024
+}}
+
+''Miss S's mimicry -Black Butterfly-'' is a collaboration single credited to Yura, toki no shikkoku and Symholic.
+
+== Credits ==
+* [[Yura Hatsuki Wiki|Yura]] — vocals
+* toki no shikkoku — collaborating artist
+* Symholic — collaborating artist
+* ODORIKORecords — label
+
+== Track listing ==
+{| class="wikitable"
+! No. !! Title !! Length
+|-
+| 1 || [[Miss S's mimicry -Black Butterfly-]] || 4:46
+|}
+
+== Media ==
+<spotify uri="spotify:album:4wS2oVyNtReT8PNJgTAZyo" width="100%" height="380"/>
+
+== External links ==
+* [https://open.spotify.com/album/4wS2oVyNtReT8PNJgTAZyo Spotify]
+
+[[Category:Collaborations]]
+[[Category:Albums]]
+[[Category:Songs]]

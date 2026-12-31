@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = Black Swan Lake
+ | artist = [[Yura Hatsuki]]
+ | released = 2019
+ | type = rhythm game
+ | album = CHUNITHM
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''CHUNITHM'''
+* Released: 2019
+
+== Credits ==
+* [[Yura Hatsuki]] — arrangement and vocals
+* Lyrics and composition: Drop.
+
+== Gameplay ==
+{{#ev:youtube|4hgW0ZDd-0g|800|center|CHUNITHM chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

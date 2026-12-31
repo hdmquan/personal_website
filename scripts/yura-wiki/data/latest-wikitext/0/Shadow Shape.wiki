@@ -1,0 +1,67 @@
+{{Album
+ | title = Shadow Shape
+ | artist = Yura Hatsuki
+ | released = 27 October 2024
+ | image = [[File:Yura Hatsuki - Shadow Shape.jpg|250px]]
+ | genre = Pop, Jazz, Rock, Stage & Screen
+ | catalogue = Not documented
+ | event = M3 2024 Autumn
+}}
+[https://hatukiyura.sakura.ne.jp/shadowshape_luna/ ''Shadow Shape''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 27 October 2024. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/shadowshape_luna/ Official release information]</ref>
+
+== Background ==
+''Shadow Shape'' marked the return of [[La Bella Luna]], Yura's duo with [[Tsukiko]], twelve years after ''[[Fromage]]''. Yura described La Bella Luna as a joint circle made with Tsukiko's circle stretta di mano. Where the duo's earlier releases mixed original songs, tribute material and anime covers, this album was presented as a collection of original gothic and dark-fairy-tale duets.<ref>[https://hatukiyura.sakura.ne.jp/shadowshape_luna/ ''Shadow Shape'' official release page]</ref>
+
+The album was released at M3 on 27 October 2024 and sold from both performers' spaces. The event promotion included a card rally between the Yura and stretta di mano booths. Presenting the first card at the other booth earned a second card and a sticker using the jacket illustration.<ref>[https://hatukiyura.sakura.ne.jp/ Yura's official website announcement, 19 October 2024]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=イヴリリスの果実
+|writer 1=Lyrics: sioborn(創作堂さくら紅葉) / Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 1=3:32
+|track 2=迷い子の森
+|writer 2=Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 2=1:40
+|track 3=おそろいの秘密 -Hansel＆Gretel-
+|writer 3=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 3=3:18
+|track 4=女王の呪縛
+|writer 4=Lyrics: 葉月ゆら / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 4=5:02
+|track 5=聖女と生贄の鳥籠
+|writer 5=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 5=3:33
+|track 6=忘却と安寧
+|writer 6=Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 6=1:22
+|track 7=Shadow Shape -Sweet Dream Succubus-
+|writer 7=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=4:18
+|track 8=イヴリリスの果実 - Instrumental Version -
+|length 8=3:32
+|track 9=おそろいの秘密 -Hansel＆Gretel- - Instrumental Version -
+|length 9=3:18
+|track 10=女王の呪縛 - Instrumental Version -
+|length 10=5:02
+|track 11=聖女と生贄の鳥籠 - Instrumental Version -
+|length 11=3:34
+|track 12=Shadow Shape -Sweet Dream Succubus- - Instrumental Version -
+|length 12=4:17
+|total length=42:28
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/2024-m3-shadow-shape}}
+
+{{#ev:youtube|fpzZLiv7fHM}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/shadowshape_luna/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Shadow Shape -->
+[[Category:Albums]]

@@ -1,0 +1,65 @@
+{{Album
+ | title = Gothika ～赤羊音戯箱～
+ | artist = Yura Hatsuki
+ | released = 3 May 2009
+ | image = [[File:Yura Hatsuki - Gothika ～赤羊音戯箱～.jpg|250px]]
+ | genre = Non-Music, Stage & Screen, Electronic, Pop, Rock
+ | catalogue = LICD-002
+ | event = SCC18
+}}
+[https://hatukiyura.sakura.ne.jp/gothika/ ''Gothika ～赤羊音戯箱～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 3 May 2009. It contains 10 tracks.<ref>[https://hatukiyura.sakura.ne.jp/gothika/ Official release information]</ref>
+
+
+
+
+== Background ==
+Yura built ''Gothika ～赤羊音戯箱～'' as a gothic horror record in which every song title refers to a horror film. 一斗まる drew the jacket and later created a promotional video. The narrator Chamberlain carries over from the game ''Clepsydra'', connecting the album to the theatrical voice work around that project.<ref name="blog200904">[https://web.archive.org/web/20111210141633/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200904 Archived April 2009 blog]</ref><ref name="blog200905">[https://web.archive.org/web/20111210140724/http://geocities.yahoo.co.jp/gl/hatukiyura/view/200905 Archived May 2009 blog]</ref>
+
+The guest voices widen the cast without displacing Yura from the centre. ゴム appears on "The Others", nayuta on "CHILD'S PLAY" and このり on "最果ての月". A May correction addressed missing or incorrect booklet text for "Carmilla" and "CHILD'S PLAY". Yura described horror as a new layer placed over a gothic style she was already using, not the beginning of that style.<ref name="blog200905" />
+
+[[File:Yura blog - Gothika announcement drawing.jpg|thumb|Yura's drawing attached to the album announcement on 25 April 2009]]
+
+== Track listing ==
+{{Tracks
+|track 1=始まりの童話
+|writer 1=Composition: キラ星ひかる / Vocals: 荻野晴朗
+|length 1=1:34
+|track 2=狼の血族
+|writer 2=Lyrics: 葉月ゆら / Composition: スパーイ大作 / Vocals: 葉月ゆら
+|length 2=4:16
+|track 3=ガラスのステップ
+|writer 3=Lyrics: 新井和広 / Composition: 江並哲志 / Vocals: 葉月ゆら
+|length 3=4:55
+|track 4=Carmilla
+|writer 4=Lyrics: 葉月ゆら / Composition: KTG / Vocals: 葉月ゆら
+|length 4=4:48
+|track 5=最果ての月
+|writer 5=Lyrics: 葉月ゆら / Composition: マチゲリータ / Vocals: 葉月ゆら, このり / Chorus: このり
+|length 5=3:33
+|track 6=The Others
+|writer 6=Lyrics: 葉月ゆら / Composition: しゃな / Vocals: 葉月ゆら, ゴム / Chorus: ゴム
+|length 6=4:40
+|track 7=パンズ・ラビリンス
+|writer 7=Lyrics: 葉月ゆら / Composition: KTG / Vocals: 葉月ゆら
+|length 7=4:56
+|track 8=DARK LUNACY
+|writer 8=Lyrics: 葉月ゆら / Composition: キラ星ひかる / Vocals: 葉月ゆら
+|length 8=3:04
+|track 9=CHILD'S PLAY
+|writer 9=Lyrics: 葉月ゆら / Composition: しゃな / Vocals: 葉月ゆら, nayuta / Chorus: nayuta
+|length 9=2:48
+|track 10=終りの童話
+|writer 10=Composition: キラ星ひかる / Vocals: 荻野晴朗
+|length 10=1:55
+|total length=36:30
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/gothika/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Gothika 赤羊音戯箱 -->
+[[Category:Albums]]

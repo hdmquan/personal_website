@@ -1,0 +1,60 @@
+{{Album
+ | title = 虚構の楽園
+ | artist = Yura Hatsuki
+ | released = 29 April 2018
+ | image = [[File:Yura Hatsuki - 虚構の楽園.jpg|250px]]
+ | genre = Pop, Rock, Folk, World, & Country
+ | catalogue = Not documented
+ | event = M3-41
+}}
+[https://hatukiyura.sakura.ne.jp/kyokourak/ ''虚構の楽園''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 29 April 2018. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/kyokourak/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Light of Goddess
+|writer 1=Lyrics: 夕野ヨシミ（IOSYS） / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=4:02
+|track 2=邪悪の宴
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗（NanosizeMir） / Arrangement: 塚越雄一朗（NanosizeMir） / Vocals: 葉月ゆら
+|length 2=3:39
+|track 3=マチェとサンドラの奇しき生命
+|writer 3=Lyrics: 光ノ巣 / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 3=4:04
+|track 4=風の鱗
+|writer 4=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=0:35
+|track 5=碧空の福音
+|writer 5=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 五十嵐芳樹 / Arrangement: 五十嵐芳樹 / Vocals: 葉月ゆら
+|length 5=3:48
+|track 6=虚構の楽園
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:16
+|track 7=時の爪
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:53
+|track 8=Light of Goddess -Instrumental Version-
+|length 8=4:02
+|track 9=邪悪の宴 -Instrumental Version-
+|length 9=3:39
+|track 10=マチェとサンドラの奇しき生命 -Instrumental Version-
+|length 10=4:04
+|track 11=碧空の福音 -Instrumental Version-
+|length 11=3:48
+|track 12=虚構の楽園 -Instrumental Version-
+|length 12=4:16
+|total length=41:06
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/4wbxfp4k3mzh}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/kyokourak/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 虚構の楽園 -->
+[[Category:Albums]]

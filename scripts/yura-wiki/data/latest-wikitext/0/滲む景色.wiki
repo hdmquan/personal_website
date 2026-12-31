@@ -1,0 +1,18 @@
+{{Infobox song
+ | name = 滲む景色
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 2019
+ | type = Game song
+ | album = ルルアのアトリエ
+}}
+
+"滲む景色" is a song for ''ルルアのアトリエ''. Yura is credited for chorus.<ref name="works">[https://hatukiyura.sakura.ne.jp/works.html Yura's official works list]</ref>
+
+== References ==
+<references />
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

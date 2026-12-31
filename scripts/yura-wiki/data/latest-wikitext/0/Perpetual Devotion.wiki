@@ -1,0 +1,43 @@
+
+
+{{Guest release
+ | image = Guest cover - Perpetual Devotion.jpg
+ | title = Perpetual Devotion
+ | circle = [[EastNewSound]]
+ | released = 16 August 2014
+ | catalogue = ENS-0032
+}}
+''Perpetual Devotion'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 86 on 16 August 2014. Yura sings “Lunicode”, track 5, arranged by きりん with lyrics by 海兎.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Libido-Catastrophe
+|-
+| 2 || twilight
+|-
+| 3 || You’re the love of my life…
+|-
+| 4 || over the wind
+|-
+| 5 || Lunicode
+|-
+| 6 || Original Color
+|-
+| 7 || ストレンジムーン
+|-
+| 8 || さくらのみち
+|-
+| 9 || lovesickness
+|-
+| 10 || select
+|-
+| 11 || 偶像
+|}
+
+== References ==
+* [https://musicbrainz.org/release/6c80c377-49a0-49b9-92f3-f0bdedd2170e MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

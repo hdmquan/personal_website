@@ -1,0 +1,43 @@
+
+
+{{Guest release
+ | image = Guest cover - Ironic Relation.jpg
+ | title = Ironic Relation
+ | circle = [[EastNewSound]]
+ | released = 29 December 2016
+ | catalogue = ENS-0047
+}}
+''Ironic Relation'' is an album by [[EastNewSound]], released at Comiket 91 on 29 December 2016. Yura sings “card format”, track 10, composed by nmk with lyrics by 鍵山れいら.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || 青い月、赤い星
+|-
+| 2 || 終末の予定
+|-
+| 3 || 陰翳観測、密室ノ独
+|-
+| 4 || path
+|-
+| 5 || remind vista
+|-
+| 6 || Shine of lie
+|-
+| 7 || 伝えきれない言葉
+|-
+| 8 || 地平線に咲く花
+|-
+| 9 || alpha bit
+|-
+| 10 || card format
+|-
+| 11 || 視的領域-my territory-
+|}
+
+== References ==
+* [https://musicbrainz.org/release/1c9f1fe0-37e5-421a-9944-b618fa83ad1e MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

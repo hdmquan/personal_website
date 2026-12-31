@@ -1,0 +1,63 @@
+{{Album
+ | title = Silver Blanchette
+ | artist = Yura Hatsuki
+ | released = 31 December 2016
+ | image = [[File:Yura Hatsuki - Silver Blanchette.jpg|250px]]
+ | genre = Stage & Screen, Pop, Electronic, Rock
+ | catalogue = HATU-028
+ | event = C91
+}}
+[https://hatukiyura.sakura.ne.jp/si_blanchette/ ''Silver Blanchette''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2016. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/si_blanchette/ Official release information]</ref>
+
+== Related release ==
+''Silver Blanchette'' was released with [[Emerald Alice|''Emerald Alice'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=Little Red
+|writer 1=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 1=1:49
+|track 2=immoral rite
+|writer 2=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 2=4:36
+|track 3=西洋菓子少女工房
+|writer 3=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 3=3:39
+|track 4=葬列に鳴く駒鳥
+|writer 4=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:38
+|track 5=歌書館少女
+|writer 5=Lyrics: 一斗まる / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=4:09
+|track 6=Silver Blanchette
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:55
+|track 7=甘美な呪い
+|writer 7=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 7=0:33
+|track 8=immoral rite -inst-
+|length 8=4:37
+|track 9=西洋菓子少女工房 -inst-
+|length 9=3:39
+|track 10=葬列に鳴く駒鳥 -inst-
+|length 10=3:38
+|track 11=歌書館少女 -inst-
+|length 11=4:09
+|track 12=Silver Blanchette -inst-
+|length 12=3:54
+|total length=42:16
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/silver-blanchette}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/si_blanchette/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Silver Blanchette -->
+[[Category:Albums]]

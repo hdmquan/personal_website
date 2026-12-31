@@ -1,0 +1,37 @@
+{{Album
+ | image = Stretta di mano - Prism.jpg
+ | title = Prism
+ | artist = Tsukiko
+ | released = 30 April 2012
+ | catalogue = SDM-009
+ | event = M3-29
+}}
+[https://www.tsukiko-voice.com/sdm_prism/ ''Prism''] is an album by [[Tsukiko]]'s circle [[Stretta di mano|stretta di mano]], released at M3-29 on 30 April 2012. Yura wrote “飛翔輝夜”, “gogo! cafe Butlers” and “マカセテ！魔法少女ルナ子”, and sings “gogo! cafe Butlers” with a guest voice performance by Nagi Keiji.<ref name="official">[https://www.tsukiko-voice.com/sdm_prism/ ''Prism'' official release page]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=全速力で恋せよ乙女！
+|writer 1=Lyrics: 月子 / Composition: KAB / Vocals: 月子
+|track 2=飛翔輝夜
+|writer 2=Lyrics: 葉月ゆら / Composition: 藤宮圭 / Vocals: 月子
+|track 3=Hands
+|writer 3=Lyrics: 月子 / Composition: cittan* / Vocals: 月子
+|track 4=月夜ノ桜
+|writer 4=Lyrics: KAB / Composition: KAB / Vocals: 月子
+|track 5=笑顔のPrism
+|writer 5=Lyrics: 月子 / Composition: KAISE / Vocals: 月子
+|track 6=ひみつクレヨン
+|writer 6=Lyrics: 大貫理音 / Composition: 藤宮圭 / Vocals: 月子
+|track 7=gogo! cafe Butlers
+|writer 7=Lyrics: 葉月ゆら / Composition: Garakuta Box / Vocals: 葉月ゆら / Voice: 凪佳二
+|track 8=マカセテ！魔法少女ルナ子
+|writer 8=Lyrics: 葉月ゆら / Composition: KAISE / Vocals: ルナ子
+}}
+
+== External links ==
+* [https://www.tsukiko-voice.com/sdm_prism/ Official release page]
+
+== References ==
+<references />
+
+[[Category:Guest releases]]

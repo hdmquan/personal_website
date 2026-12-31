@@ -1,0 +1,39 @@
+{{Guest release
+ | image = Guest cover - PARADIGM KNOT.jpg
+ | title = PARADIGM KNOT
+ | circle = Tokyo.MeltiMelt
+ | released = 28 April 2024
+ | catalogue = MLML-007
+}}
+''PARADIGM KNOT'' is Tokyo.MeltiMelt's first album, released on 28 April 2024. Yura sings track 8, “新約 仄白き俤の鎖に軋む秘め事”, a new version of a song that Iori Kurumizaka first contributed to Yura's album ''[[WICKED]]''.
+
+== Track listing ==
+{| class="wikitable"
+! No. !! Title !! Vocal
+|-
+| 1 || memoriam melodiam || —
+|-
+| 2 || fate || nayuta
+|-
+| 3 || タナトスの胎動 || Sennzai
+|-
+| 4 || Cage of EDEN || KOKOMI
+|-
+| 5 || 地獄蝶蝶 || 月乃
+|-
+| 6 || Purgatory || Poston.
+|-
+| 7 || the Beautiful Cure -dolls- || nayuta
+|-
+| 8 || [[新約 仄白き俤の鎖に軋む秘め事]] || Yura
+|}
+
+== Media ==
+<spotify uri="spotify:album:3dV1jSIDZN7vWqIG1UjvVk" width="100%" height="380"/>
+
+== External links ==
+* [https://open.spotify.com/album/3dV1jSIDZN7vWqIG1UjvVk Spotify]
+* [https://meltimelt.tokyo/mlml007/ Tokyo.MeltiMelt release page]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

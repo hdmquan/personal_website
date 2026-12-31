@@ -1,0 +1,43 @@
+
+
+{{Guest release
+ | image = Guest cover - Proof Presence.jpg
+ | title = Proof Presence
+ | circle = [[EastNewSound]]
+ | released = 29 December 2014
+ | catalogue = ENS-0034
+}}
+''Proof Presence'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 87 on 29 December 2014. Yura sings “irreplaceable”, track 10, arranged by Tomoya (556mm) with lyrics by 海兎.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || obscuritas
+|-
+| 2 || Beautiful World ～夢見のセカイ～
+|-
+| 3 || Innocent Beats
+|-
+| 4 || くらやみ
+|-
+| 5 || Fly to the sky
+|-
+| 6 || 咆哮
+|-
+| 7 || fly away
+|-
+| 8 || 黒い空
+|-
+| 9 || 冷たすぎた夜空
+|-
+| 10 || irreplaceable
+|-
+| 11 || 真実の詩
+|}
+
+== References ==
+* [https://musicbrainz.org/release/bac41ef4-3953-4a75-9cfb-e9194ded15d4 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

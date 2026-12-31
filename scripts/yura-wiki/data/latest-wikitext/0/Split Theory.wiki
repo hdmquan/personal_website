@@ -1,0 +1,47 @@
+
+
+{{Guest release
+ | image = Guest cover - Split Theory.jpg
+ | title = Split Theory
+ | circle = [[EastNewSound]]
+ | released = 30 December 2010
+ | catalogue = ENS-0011
+}}
+''Split Theory'' is a Touhou vocal-arrangement album by [[EastNewSound]], released at Comiket 79 on 30 December 2010. Yura sings the opening track, “Ash and Snow”.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Ash and Snow
+|-
+| 2 || 視えない旅路～a final state～
+|-
+| 3 || 無炎舞踊≠循環
+|-
+| 4 || ENG Dream
+|-
+| 5 || 海神の城
+|-
+| 6 || PiPiPiPARU
+|-
+| 7 || Another Distance
+|-
+| 8 || LINK～Sick sound～
+|-
+| 9 || Sadistic Paranoia
+|-
+| 10 || Subterranean Emotion
+|-
+| 11 || 無限回航
+|-
+| 12 || 果てしない夢
+|-
+| 13 || structure
+|}
+
+== References ==
+* [https://musicbrainz.org/release/9c65c703-4fcd-4007-9809-a9c60f4f8e39 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

@@ -1,0 +1,50 @@
+{{Album
+ | title = Cauchemar
+ | artist = Yura Hatsuki
+ | released = 27 October 2019
+ | image = [[File:Yura Hatsuki - Cauchemar.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = SEFU-010
+ | event = M3-44
+}}
+[https://hatukiyura.sakura.ne.jp/cauchemar_seifu/ ''Cauchemar''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 27 October 2019. It contains 8 tracks.<ref>[https://hatukiyura.sakura.ne.jp/cauchemar_seifu/ Official release information]</ref>
+
+== Related release ==
+''Cauchemar'' was released with [[夢幻妖夜行|''夢幻妖夜行'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=眠り姫
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:35
+|track 2=撥条少女時計 葉月ゆらver
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:07
+|track 3=撥条少女時計
+|writer 3=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 3=1:52
+|track 4=夢魔Cauchemar
+|writer 4=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 4=4:41
+|track 5=撥条少女時計 オリジナルver
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=4:07
+|track 6=黒と紫
+|writer 6=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=1:13
+|track 7=撥条少女時計 -Instrumental-
+|length 7=4:07
+|track 8=夢魔Cauchemar -Instrumental-
+|length 8=4:41
+|total length=25:24
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/cauchemar_seifu/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Cauchemar -->
+[[Category:Albums]]

@@ -1,0 +1,31 @@
+{{Guest release
+ | image = Guest cover - REINCARNATION.jpg
+ | title = REINCARNATION
+ | circle = Tokyo.MeltiMelt
+ | released = 1 March 2020
+ | catalogue = MLML-001
+}}
+''REINCARNATION'' is the first single by Tokyo.MeltiMelt, released on 1 March 2020. Yura sings “I ain't need my heart” and “Kiss as A Vanity”. The physical edition also contains two instrumental pieces.
+
+== Track listing ==
+{| class="wikitable"
+! No. !! Title !! Credit
+|-
+| 1 || [[I ain't need my heart]] || Vocal: Yura
+|-
+| 2 || 君と秘密の箱庭で || Instrumental
+|-
+| 3 || [[Kiss as A Vanity]] || Vocal: Yura
+|-
+| 4 || REINCARNATION || Instrumental
+|}
+
+== Media ==
+<spotify uri="spotify:album:5ZX3sjL96SlPE8yR8fJpo9" width="100%" height="380"/>
+
+== External links ==
+* [https://open.spotify.com/album/5ZX3sjL96SlPE8yR8fJpo9 Spotify]
+* [https://meltimelt.tokyo/mlml001/ Tokyo.MeltiMelt release page]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

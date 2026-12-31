@@ -1,0 +1,46 @@
+{{Album
+ | title = ヴァルプルギスの夜の夢
+ | artist = Yura Hatsuki
+ | released = 29 April 2013
+ | image = [[File:Yura Hatsuki - ヴァルプルギスの夜の夢.jpg|250px]]
+ | genre = Pop, Electronic
+ | catalogue = HATU-015
+ | event = M3-31
+}}
+[https://hatukiyura.sakura.ne.jp/walpurgis/ ''ヴァルプルギスの夜の夢''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 29 April 2013. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/walpurgis/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Silva
+|writer 1=Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 1=0:46
+|track 2=ヴァルプルギスの夜の夢
+|writer 2=Lyrics: 葉月ゆら / Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 2=4:47
+|track 3=螺旋の呪文 -incubus-
+|writer 3=Lyrics: 葉月ゆら / Composition: 上月幻夜 / Arrangement: 上月幻夜 / Vocals: 葉月ゆら
+|length 3=3:58
+|track 4=Dark Fairy Tail
+|writer 4=Lyrics: 月棘苑子 / Composition: 上月幻夜 / Arrangement: 上月幻夜 / Vocals: 葉月ゆら
+|length 4=3:37
+|track 5=禁忌の羽音と荊棘の冠
+|writer 5=Lyrics: 葉月ゆら / Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 5=3:34
+|track 6=Thanatos
+|writer 6=Lyrics: 月棘苑子 / Composition: 甲斐ユウ / Arrangement: 甲斐ユウ / Vocals: 葉月ゆら
+|length 6=3:48
+|track 7=Collis
+|writer 7=Lyrics: 月棘苑子, 葉月ゆら / Composition: 甲斐ユウ, 上月幻夜 / Arrangement: 甲斐ユウ, 上月幻夜 / Vocals: 葉月ゆら
+|length 7=0:53
+|total length=21:23
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/walpurgis/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: ヴァルプルギスの夜の夢 -->
+[[Category:Albums]]

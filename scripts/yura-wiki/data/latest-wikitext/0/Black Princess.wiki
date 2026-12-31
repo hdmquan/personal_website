@@ -1,0 +1,68 @@
+{{Album
+ | title = Black Princess
+ | artist = Yura Hatsuki
+ | released = 29 December 2017
+ | image = [[File:Yura Hatsuki - Black Princess.jpg|250px]]
+ | genre = Electronic, Pop, Rock, Classical
+ | catalogue = HATU-033
+ | event = C93
+}}
+[https://hatukiyura.sakura.ne.jp/blackprincess/ ''Black Princess''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 29 December 2017. It contains 14 tracks.<ref>[https://hatukiyura.sakura.ne.jp/blackprincess/ Official release information]</ref>
+
+== Related release ==
+''Black Princess'' was released with [[White Princess|''White Princess'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=Gothic Waltz
+|writer 1=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 1=1:10
+|track 2=Quand Reines ~幽閉王女~
+|writer 2=Lyrics: 光ノ巣 / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 2=4:15
+|track 3=影姫 -Enuh Feir-
+|writer 3=Lyrics: 月棘苑子 / Composition: 樋口秀樹 / Arrangement: 樋口秀樹 / Vocals: 葉月ゆら
+|length 3=3:50
+|track 4=菫の欲望
+|writer 4=Lyrics: 葉月ゆら / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=4:11
+|track 5=fabricate
+|writer 5=Lyrics: 海兎 / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=3:49
+|track 6=bring out to the light
+|writer 6=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 塚越雄一朗（NanosizeMir） / Arrangement: 塚越雄一朗（NanosizeMir） / Vocals: 葉月ゆら
+|length 6=4:50
+|track 7=Black Princess
+|writer 7=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=4:10
+|track 8=Black Dream
+|writer 8=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 8=0:34
+|track 9=Quand Reines ~幽閉王女~ (Instrumental)
+|length 9=4:16
+|track 10=影姫 -Enuh Feir- (Instrumental)
+|length 10=3:51
+|track 11=菫の欲望 (Instrumental)
+|length 11=4:11
+|track 12=fabricate (Instrumental)
+|length 12=3:48
+|track 13=bring out to the light (Instrumental)
+|length 13=4:50
+|track 14=Black Princess (Instrumental)
+|length 14=4:10
+|total length=51:55
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/black-princess}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/blackprincess/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Black Princess -->
+[[Category:Albums]]

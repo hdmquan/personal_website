@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = セイクリッド ルイン
+ | artist = [[Yura Hatsuki]]
+ | released = 2014
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2014
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+* Also added to CHUNITHM STAR (2017) and maimai FiNALE (2019).
+
+== Gameplay ==
+{{#ev:youtube|8K7-TLR9Gjo|800|center|Taiko no Tatsujin chart play}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

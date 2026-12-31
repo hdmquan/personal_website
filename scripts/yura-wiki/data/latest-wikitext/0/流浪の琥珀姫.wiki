@@ -1,0 +1,25 @@
+{{Infobox song
+ | name = 流浪の琥珀姫
+ | artist = [[Yura Hatsuki]]
+ | released = 2018
+ | type = rhythm game
+ | album = Taiko no Tatsujin
+}}
+[[File:Taiko no Tatsujin Collection.jpg|250px|cover art]]
+
+== Release ==
+* '''Taiko no Tatsujin'''
+* Released: 2018
+
+== Credits ==
+* [[Yura Hatsuki]] — vocals
+
+
+== Gameplay ==
+{{#ev:youtube|RKRS-YT-OdM|800|center|Taiko no Tatsujin chart view}}
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

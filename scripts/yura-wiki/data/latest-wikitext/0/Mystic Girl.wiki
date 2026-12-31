@@ -1,0 +1,49 @@
+{{Album
+ | title = Mystic Girl
+ | artist = Yura Hatsuki
+ | released = 30 October 2011
+ | image = [[File:Yura Hatsuki - Mystic Girl.jpg|250px]]
+ | genre = Pop, Electronic
+ | catalogue = SUPI-002
+ | event = M3-28
+}}
+[https://hatukiyura.sakura.ne.jp/mystic/ ''Mystic Girl''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 October 2011. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/mystic/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "Twilight of the Dead" also appears on [[WICKED]].
+
+== Track listing ==
+{{Tracks
+|track 1=Sweet Twit
+|writer 1=Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 1=1:12
+|track 2=Beyond The Screen☆SUPIKA
+|writer 2=Lyrics: 葉月ゆら / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 2=5:04
+|track 3=First Princess
+|writer 3=Lyrics: 葉月ゆら / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=3:56
+|track 4=アストロガール
+|writer 4=Lyrics: 葉月ゆら / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 4=4:09
+|track 5=ガラスのステップ(2011 new mix)
+|writer 5=Lyrics: 新井和広 / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 5=4:54
+|track 6=Twilight of the Dead
+|writer 6=Lyrics: 葉月ゆら / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 6=5:50
+|track 7=innocent
+|writer 7=Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 7=4:34
+|total length=29:40
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/mystic/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Mystic Girl -->
+[[Category:Albums]]

@@ -1,0 +1,64 @@
+{{Album
+ | title = サロン・ド・シャノワール
+ | artist = Yura Hatsuki
+ | released = 31 October 2010
+ | image = [[File:Yura Hatsuki - サロン・ド・シャノワール.jpg|250px]]
+ | genre = Jazz, Pop
+ | catalogue = SSCD-001
+ | event = M3-26
+}}
+[https://hatukiyura.sakura.ne.jp/chatnoir/ ''サロン・ド・シャノワール''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 October 2010. It contains 9 tracks.<ref>[https://hatukiyura.sakura.ne.jp/chatnoir/ Official release information]</ref>
+
+
+
+
+== Background ==
+''サロン・ド・シャノワール'' opened Yura's Chat Noir line and marked her first work with 田村信二. She introduced it as a solo record shaped by Shōwa kayō and jazz, with one song carried over from the ''Seikon no Qwaser'' project.<ref name="blog201010">[https://web.archive.org/web/20111210135657/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201010 Archived October 2010 blog]</ref>
+
+After M3, Yura wrote that she had sung the album differently from her usual gothic delivery. That distinction is the point of the record. Its café, moonlight and failed-romance imagery gives her a setting for a more adult popular-song style, while the later ''Secret de Chat Noir'' continued the same side of her catalogue.<ref name="blog201011">[https://web.archive.org/web/20111210142600/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201011 Archived November 2010 blog]</ref>
+
+== Other appearances ==
+* A version of "恋が熱くて" also appears on [[AQUA WAVE]].
+* A version of "恋の刃" also appears on [[Iconostasis]].
+
+== Track listing ==
+{{Tracks
+|track 1=静夜
+|writer 1=Composition: 山崎亘 / Arrangement: 山崎亘 / Vocals: 葉月ゆら
+|length 1=2:09
+|track 2=月光EGOIST
+|writer 2=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 2=4:29
+|track 3=恋の刃
+|writer 3=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 高橋菜々 / Arrangement: SOUND HOLIC / Vocals: 葉月ゆら / Chorus: 月子
+|length 3=3:37
+|track 4=可憐な悪女の日々
+|writer 4=Lyrics: 葉月ゆら / Composition: 田村信二 / Arrangement: 田村信二 / Vocals: 葉月ゆら
+|length 4=3:41
+|track 5=失恋純喫茶
+|writer 5=Lyrics: 葉月ゆら / Composition: はりい / Arrangement: はりい / Vocals: 葉月ゆら
+|length 5=3:52
+|track 6=恋が熱くて
+|writer 6=Lyrics: 夕野ヨシミ（IOSYS） / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 6=3:35
+|track 7=どうか、もう一度だけ
+|writer 7=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 7=3:22
+|track 8=恋の鳥籠
+|writer 8=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 山崎亘 / Arrangement: 山崎亘 / Vocals: 葉月ゆら
+|length 8=4:16
+|track 9=宵の明星
+|writer 9=Composition: 山崎亘 / Arrangement: 山崎亘 / Vocals: 葉月ゆら / Chorus: 月子 (M3)
+|length 9=1:45
+|total length=30:46
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/chatnoir/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: サロン.ド.シャノワール -->
+[[Category:Albums]]

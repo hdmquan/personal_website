@@ -1,0 +1,60 @@
+<!--This is the default structure of how you can usually create a page about an object or item, whether from a movie, TV series, video game, book or comic. They typically share common elements, such as an introduction, a physical description, background or related events, locations where you can find them, characters or people who use them, appearances and trivia facts.
+
+These instructions between arrows (using the source editor) or with the exclamation mark icon (visual editor) are internal and are not shown in the public version to read, and you can remove them once you have learnt how to create the page.
+
+If you feel a page shouldn't exist on a wiki, you can add {{Delete|<reason>}} to it and add reasons for the removal. This helps admins to identify these pages and delete them. On the other hand, {{Stub}} is usually placed on new pages that are recently created with a few details, to coordinate editors in order to improve it in the future.-->
+{{Item
+ | title         = {{PAGENAME}}
+ | image         = Wiki Object.jpeg|alt=A red ruby jewell, with a golden border. The background is a religious building with an alter, stained glass windows, and stone walls.
+ | imagecaption  = 
+ | type          = How the object is
+ | effects       = How it works
+ | source        = 
+ | buy           = 
+ | sell          = 
+}}
+{{Quote
+| text   =The text of the quote.
+| speaker =Author
+| receiver =
+| attribution =
+| source  =
+}}
+<!-- The first elements you see above are two templates: the Item infobox and Quote template. Infoboxes are used to display general relevant information. Once you add data in one of the fields, the infobox would be displayed. You can add a custom name in the infobox replacing the {{PAGENAME}} code. View more details on this in Template:Item.
+
+Some character pages also use templates to show quotes, but you can also include them on pages about objects. You need to replace the text of the quote and the author, or remove them if you don't plan to use it. You can also visit Template:Quote to find out more.-->
+'''{{PAGENAME}}''' is the name of the object. This is the introduction where you (where applicable) can briefly describe it, who uses it, how it's used, where you can find it, which media relating to the topic it appears in, and any relevant events related to it. Give more detailed descriptions in the sections below. Don't forget to replace this text.
+
+==Description==
+<!-- When creating a new page, remember to use different sections, add proper formatting using wikitext, and most importantly, add images and add links to other related articles whenever possible. You have more info on Help:New page, Help:Formatting text, Help:Wikitext, Help:Adding images and Help:Links.-->
+Start adding a general description of this object: what kind of item it is (weapon, vehicle, costume), how it is used, or any relevant power or special property. Remember to replace this text.
+
+==Extra section==
+<!--Sometimes you need to add contextual links between articles to answer readers' questions. You can visit Template:Hatnote to find out more about the different related templates editors use.-->
+You can replace the "Extra section" title and all this text to add any other relevant sections talking about the object. These pages usually contain information about the places where you can find it, people or characters using it, the object's background or related events when they were important, as well as any other relevant trivia.
+
+<!-- When you need to display data, creating a table is a good option. For simpler sections that list items, using a list is easier.-->
+To describe everything related to these objects you have the option of [[w:Help:Lists|lists]] and [[w:Help:Tables|tables]], and adding the [[w:Help:Table Progress Tracking|progress tracking feature]] allows users to keep track of their personal progress related to these elements.
+
+* Item list 1
+* Item list 2
+* Item list 3
+* Item list 4
+
+<table-progress-tracking table-id="1" unique-column-index="1">
+{| class="wikitable sortable"
+|-
+! Column 1 header !! Column 2 header !! Column 3 header
+|-
+| Text for row 1 cell 1 || Text for row 1 cell 2 || Text for row 1 cell 3
+|-
+| Text for row 2 cell 1 || Text for row 2 cell 2 || Text for row 2 cell 3
+|-
+| Text for row 3 cell 1 || Text for row 3 cell 2 || Text for row 3 cell 3
+|}
+</table-progress-tracking>
+
+<!--The template below is a navbox, typically used as a navigation element to link to related articles quickly and easily. Once you have several pages about a group, consider creating a specific navbox for it. Find out more at Template:Navbox. -->
+{{Navbox|header=Objects|body=Add links to object pages, like [[{{PAGENAME}}]].}}
+<!-- When you finish creating an article, don't forget to add the corresponding categories, which are used to group articles. Read more at Help:Categories.-->
+<includeonly>[[Category:Objects]]</includeonly><noinclude>[[Category:Example templates]]</noinclude>

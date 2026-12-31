@@ -1,0 +1,41 @@
+
+
+{{Guest release
+ | image = Guest cover - Blind Emotion.jpg
+ | title = Blind Emotion
+ | circle = [[EastNewSound]]
+ | released = 08 May 2016
+ | catalogue = ENS-0041
+}}
+''Blind Emotion'' is an album by [[EastNewSound]], released at Reitaisai 13 on 8 May 2016. Yura sings “locus”, track 9.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || Soleil
+|-
+| 2 || Perdono～赦罪～
+|-
+| 3 || Locus Of Control
+|-
+| 4 || DEEP SINKER
+|-
+| 5 || Contradiction
+|-
+| 6 || 水のない海
+|-
+| 7 || inanimateness
+|-
+| 8 || MOBIUS
+|-
+| 9 || locus
+|-
+| 10 || 緋色月下、狂咲ノ絶 (紫咲ほたる ver.)
+|}
+
+== References ==
+* [https://musicbrainz.org/release/ce84f85d-4d3f-4567-a50e-fa4fc9b26a93 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

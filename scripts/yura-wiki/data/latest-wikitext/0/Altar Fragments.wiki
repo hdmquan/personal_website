@@ -1,0 +1,39 @@
+{{Guest release
+ | image = Guest cover - Altar Fragments.jpg
+ | title = Altar Fragments
+ | circle = [[EastNewSound]]
+ | released = 13 August 2016
+ | catalogue = ENS-0045
+}}
+''Altar Fragments'' is an original-song album by [[EastNewSound]], released at Comiket 90 on 13 August 2016. Yura sings “Special Colors!!”, track 7, composed by nmk with lyrics by 鍵山れいら.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || secret instrument
+|-
+| 2 || 脳内浮遊、制御不能
+|-
+| 3 || Victim
+|-
+| 4 || splash
+|-
+| 5 || 硝子の小瓶
+|-
+| 6 || 時雨
+|-
+| 7 || Special Colors!!
+|-
+| 8 || INFINITY
+|-
+| 9 || DEEP FOREST
+|-
+| 10 || ocean planet
+|}
+
+== References ==
+* [https://musicbrainz.org/release/eeb50379-3897-47d3-a49d-58b073d61066 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

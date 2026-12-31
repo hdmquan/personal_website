@@ -1,0 +1,46 @@
+{{Album
+ | title = 蜜薬ランガージュ
+ | artist = Yura Hatsuki
+ | released = 31 December 2012
+ | image = [[File:Yura Hatsuki - 蜜薬ランガージュ.jpg|250px]]
+ | genre = Electronic, Pop
+ | catalogue = HATU-014
+ | event = C83
+}}
+[https://hatukiyura.sakura.ne.jp/mitsuyaku/ ''蜜薬ランガージュ''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2012. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/mitsuyaku/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Spectre
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:37
+|track 2=誰が創りし世界 -禁忌蜜薬ver-
+|writer 2=Lyrics: 夕野ヨシミ(IOSYS) / Composition: 小池修也 / Arrangement: 小池修也 / Vocals: 葉月ゆら
+|length 2=4:38
+|track 3=箱庭詩集 -首無し少女と魔女-
+|writer 3=Lyrics: くろみん / Composition: 青田新名 / Arrangement: 青田新名 / Vocals: 葉月ゆら
+|length 3=4:00
+|track 4=死者の書
+|writer 4=Lyrics: くろみん / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 4=4:58
+|track 5=蒼い呪縛
+|writer 5=Lyrics: 葉月ゆら / Composition: Tetsushi(REd Hot HouSe) / Arrangement: Tetsushi(REd Hot HouSe) / Vocals: 葉月ゆら
+|length 5=4:04
+|track 6=confession -蜜薬ランガージュ-
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=3:38
+|track 7=Halcyon
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:41
+|total length=22:36
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/mitsuyaku/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 蜜薬ランガージュ -->
+[[Category:Albums]]

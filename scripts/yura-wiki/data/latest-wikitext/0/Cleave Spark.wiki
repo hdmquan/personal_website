@@ -1,0 +1,41 @@
+
+
+{{Guest release
+ | image = Guest cover - Cleave Spark.jpg
+ | title = Cleave Spark
+ | circle = [[EastNewSound]]
+ | released = 10 August 2018
+ | catalogue = ENS-0060
+}}
+''Cleave Spark'' is an album by [[EastNewSound]], released at Comiket 94 on 10 August 2018. Yura sings the opening track, “endless repeat”, arranged by きりん with lyrics by くまりす.
+
+== Track listing ==
+{| class="wikitable sortable"
+! No. !! Title
+|-
+| 1 || endless repeat
+|-
+| 2 || 哀恋アンブレラ
+|-
+| 3 || アイノウタ
+|-
+| 4 || You're a flame in my heart
+|-
+| 5 || 紳士的PARADOX
+|-
+| 6 || 人形遊戯
+|-
+| 7 || cardiac sound
+|-
+| 8 || 深淵
+|-
+| 9 || 夜を止める
+|-
+| 10 || sylphid
+|}
+
+== References ==
+* [https://musicbrainz.org/release/0ed082a4-7fde-441b-a79b-8c1c5eefdc91 MusicBrainz release entry]
+
+[[Category:Collaborations]]
+[[Category:Albums]]

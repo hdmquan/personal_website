@@ -1,0 +1,53 @@
+{{Album
+ | title = 蒼炎の姫君
+ | artist = Yura Hatsuki
+ | released = 27 April 2014
+ | image = [[File:Yura Hatsuki - 蒼炎の姫君.jpg|250px]]
+ | genre = Classical, Pop, Stage & Screen, Electronic, Rock
+ | catalogue = HASE-001
+ | event = M3-33
+}}
+[https://hatukiyura.sakura.ne.jp/souenno/ ''蒼炎の姫君''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 27 April 2014. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/souenno/ Official release information]</ref>
+
+
+== Background ==
+On 21 April, Yura published the album's special site and noted that it included links to shops carrying the release.<ref>[https://x.com/yura_hatuki/status/458189669499297793 Yura's release-site announcement, 21 April 2014]</ref>
+== Track listing ==
+{{Tracks
+|track 1=entrance：降誕
+|writer 1=Composition: 光ノ巣 / Vocals: 葉月ゆら
+|length 1=3:17
+|track 2=Le Rouge et le Noir
+|writer 2=Lyrics: 海兎 / Composition: Irori / Vocals: 葉月ゆら, 海紅
+|length 2=3:48
+|track 3=Red Nightmare
+|writer 3=Lyrics: くろみん / Composition: 光ノ巣 / Vocals: 葉月ゆら
+|length 3=4:38
+|track 4=双剣の姫君
+|writer 4=Lyrics: 葉月ゆら / Composition: 光ノ巣 / Vocals: 葉月ゆら, 海紅
+|length 4=5:03
+|track 5=My DOLL HOUSE
+|writer 5=Lyrics: 海兎 / Composition: Irori / Vocals: 海紅
+|length 5=5:13
+|track 6=エス-黒橡ノ少女-
+|writer 6=Lyrics: ＡＫＩＲＡ / Composition: Irori / Arrangement: 光ノ巣 / Vocals: 葉月ゆら, 海紅
+|length 6=4:24
+|track 7=exit：春眠
+|writer 7=Composition: 光ノ巣 / Vocals: 葉月ゆら
+|length 7=1:50
+|total length=28:12
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/souen_no_himegimi_sample}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/souenno/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: 蒼炎の姫君 -->
+[[Category:Albums]]

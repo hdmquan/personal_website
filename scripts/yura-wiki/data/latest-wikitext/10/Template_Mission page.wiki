@@ -1,0 +1,62 @@
+<!--This is the default structure of how you can usually create a page about a mission or quest from a video game. Pages about events are similar. They typically share common elements, such as an introduction, plot, walkthrough about gameplay, advice to complete it, goals, rewards and trivia.
+
+These instructions between arrows (using the source editor) or with the exclamation mark icon (visual editor) are internal and are not shown in the public version to read, and you can remove them once you have learnt how to create the page.
+
+If you feel a page shouldn't exist on a wiki, you can add {{Delete|<reason>}} to it and add reasons for the removal. This helps admins to identify these pages and delete them. On the other hand, {{Stub}} is usually placed on new pages that are recently created with a few details, to coordinate editors in order to improve it in the future.-->
+{{Quest
+ | title         = {{PAGENAME}}
+ | image         = Wiki Mission.jpeg|alt=Two swords clashing, one with a turquoise blade, the other dark blue. The background is a grey. barren, grassy area, with dead trees.
+ | imagecaption  = 
+ | start         = How do you start
+ | end           = How do you finish
+ | prerequisites = 
+ | level         = 
+ | location      = 
+ | rewards       = 
+ | previous      =
+ | next          =
+}}
+{{Quote
+| text   =The text of the quote.
+| speaker =Author
+| receiver =
+| attribution =
+| source  =
+}}
+<!-- The first elements you see above are two templates: the Quest infobox and Quote template. Infoboxes are used to display general relevant information. Once you add data in one of the fields, the infobox would be displayed. You can add a custom name in the infobox replacing the {{PAGENAME}} code. View more details on this in Template:Quest. For a page about an event, you can also use Template:Event.
+
+Some character pages also use templates to show quotes, but you can also include them on pages about missions. You need to replace the text of the quote and the author, or remove them if you don't plan to use it. You can also visit Template:Quote to find out more.-->
+'''{{PAGENAME}}''' is the name of the mission. This is the introduction where you briefly describe the details about it, explain its part of a game, which characters it involves and which character gives it to you, alongside other contextual notes about the game plot. Don't forget to replace this text.
+
+==Walkthrough==
+<!-- When creating a new page, remember to use different sections, add proper formatting using wikitext, and most importantly, add images and add links to other related articles whenever possible. You have more info on Help:New page, Help:Formatting text, Help:Wikitext, Help:Adding images and Help:Links.-->
+Start adding a summary of the walkthrough, explaining the actions you have to do to complete the mission or quest. Remember to replace this text.
+
+==Extra section==
+<!--Sometimes you need to add contextual links between articles to answer readers' questions. You can visit Template:Hatnote to find out more about the different related templates editors use.-->
+You can replace the "Extra section" title and all this text to add any other relevant sections talking about the mission. These pages usually contain the plot, advice, goals to achieve and general notes.
+
+<!-- When you need to display data, creating a table is a good option. For simpler sections that list items, using a list is easier.-->
+You may also want to log data on a page, such as characters, locations, vehicles or objects. You can use [[w:Help:Lists|lists]] and [[w:Help:Tables|tables]], and add the [[w:Help:Table Progress Tracking|progress tracking feature]] to allow users to track personal progress related to these elements.
+
+* Item list 1
+* Item list 2
+* Item list 3
+* Item list 4
+
+<table-progress-tracking table-id="1" unique-column-index="1">
+{| class="wikitable sortable"
+|-
+! Column 1 header !! Column 2 header !! Column 3 header
+|-
+| Text for row 1 cell 1 || Text for row 1 cell 2 || Text for row 1 cell 3
+|-
+| Text for row 2 cell 1 || Text for row 2 cell 2 || Text for row 2 cell 3
+|-
+| Text for row 3 cell 1 || Text for row 3 cell 2 || Text for row 3 cell 3
+|}
+</table-progress-tracking>
+<!--The template below is a navbox, typically used as a navigation element to link to related articles quickly and easily. Once you have several pages about a group, consider creating a specific navbox for it. Find out more at Template:Navbox. -->
+{{Navbox|header=Missions|body=Add links to mission pages, like [[{{PAGENAME}}]].}}
+<!-- When you finish creating an article, don't forget to add the corresponding categories, which are used to group articles. Read more at Help:Categories.-->
+<includeonly>[[Category:Missions]]</includeonly><noinclude>[[Category:Example templates]]</noinclude>

@@ -1,0 +1,18 @@
+{{Infobox song
+ | name = あの夜を忘れない
+ | artist = [[Yura Hatsuki Wiki|Yura]]
+ | released = 2013
+ | type = Game song
+ | album = こなかな2
+}}
+
+"あの夜を忘れない" is a song for ''こなかな2''. Yura is credited for ending theme lyrics and vocals.<ref name="works">[https://hatukiyura.sakura.ne.jp/works.html Yura's official works list]</ref>
+
+== References ==
+<references />
+
+== See also ==
+* [[Collaborations]]
+
+[[Category:Collaborations]]
+[[Category:Songs]]

@@ -1,0 +1,65 @@
+{{Album
+ | title = FairiA ～幻想妖精絵本～
+ | artist = Yura Hatsuki
+ | released = 11 August 2017
+ | image = [[File:Yura Hatsuki - FairiA ～幻想妖精絵本～.jpg|250px]]
+ | genre = Jazz, Pop, Stage & Screen, Classical, Electronic
+ | catalogue = HATU-031
+ | event = C92
+}}
+[https://hatukiyura.sakura.ne.jp/fairia/ ''FairiA ～幻想妖精絵本～''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 11 August 2017. It contains 14 tracks.<ref>[https://hatukiyura.sakura.ne.jp/fairia/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Laurel
+|writer 1=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら / Chorus: 光ノ巣
+|length 1=0:43
+|track 2=Lenie Ya Falea
+|writer 2=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら / Chorus: 光ノ巣
+|length 2=3:48
+|track 3=目覚めの刻
+|writer 3=Lyrics: 夕野ヨシミ（IOSYS） / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 3=4:35
+|track 4=Changeling
+|writer 4=Lyrics: 葉月ゆら / Composition: 鈴葉ユミ / Arrangement: 鈴葉ユミ / Vocals: 葉月ゆら / Chorus: 鈴葉ユミ
+|length 4=5:11
+|track 5=青の物語
+|writer 5=Lyrics: 夕野ヨシミ（IOSYS） / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 5=4:37
+|track 6=闇妖精と魔法の子猫
+|writer 6=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 6=4:10
+|track 7=死欲の魔女
+|writer 7=Lyrics: 葉月ゆら / Composition: 塚越雄一朗（NanosizeMir） / Arrangement: 塚越雄一朗（NanosizeMir） / Vocals: 葉月ゆら
+|length 7=4:01
+|track 8=Violet
+|writer 8=Composition: 光ノ巣 / Arrangement: 光ノ巣 / Vocals: 葉月ゆら
+|length 8=0:28
+|track 9=Lenie Ya Falea -Instrumental Version-
+|length 9=3:45
+|track 10=目覚めの刻 -Instrumental Version-
+|length 10=4:35
+|track 11=Changeling -Instrumental Version-
+|length 11=0:05
+|track 12=青の物語 -Instrumental Version-
+|length 12=4:38
+|track 13=闇妖精と魔法の子猫 -Instrumental Version-
+|length 13=4:11
+|track 14=死欲の魔女 -Instrumental Version-
+|length 14=4:01
+|total length=48:48
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/fairia_shicyou}}
+
+== References ==
+<references />
+
+== External links ==
+* [https://hatukiyura.sakura.ne.jp/fairia/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: FairiA 幻想妖精絵本 -->
+[[Category:Albums]]

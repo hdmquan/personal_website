@@ -1,0 +1,59 @@
+{{Album
+ | title = Fluorite
+ | artist = Yura Hatsuki
+ | released = 31 December 2019
+ | image = [[File:Yura Hatsuki - Fluorite.jpg|250px]]
+ | genre = Rock, Electronic, Pop
+ | catalogue = HATU-043
+ | event = C97
+}}
+[https://hatukiyura.sakura.ne.jp/fluorite/ ''Fluorite''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 31 December 2019. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/fluorite/ Official release information]</ref>
+
+== Related release ==
+''Fluorite'' was released with [[Tanzanite|''Tanzanite'']] as a linked pair.
+
+== Track listing ==
+{{Tracks
+|track 1=白い微睡み
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=0:58
+|track 2=雪の森の孤毒姫 ～Fluoriteの祈り～
+|writer 2=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 2=5:34
+|track 3=Messiah:Reverse
+|writer 3=Lyrics: 月棘苑子 / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=4:31
+|track 4=Alone
+|writer 4=Lyrics: 海兎 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:58
+|track 5=白翼の奇跡
+|writer 5=Lyrics: 夕野ヨシミ(IOSYS) / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 5=4:13
+|track 6=Strange CircusⅡ ～懐古鏡の少女～
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:17
+|track 7=マグノリアの揺らぎ
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:08
+|track 8=雪の森の孤毒姫 ～Fluoriteの祈り～ (Instrumental)
+|length 8=5:35
+|track 9=Messiah:Reverse (Instrumental)
+|length 9=4:30
+|track 10=Alone (Instrumental)
+|length 10=3:58
+|track 11=白翼の奇跡 (Instrumental)
+|length 11=4:13
+|track 12=Strange CircusⅡ ～懐古鏡の少女～ (Instrumental)
+|length 12=4:16
+|total length=47:11
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/fluorite/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Fluorite -->
+[[Category:Albums]]

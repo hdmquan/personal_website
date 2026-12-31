@@ -1,0 +1,83 @@
+{{Album
+ | title = Iconostasis
+ | artist = Yura Hatsuki
+ | released = 5 May 2010
+ | image = [[File:Yura Hatsuki - Iconostasis.jpg|250px]]
+ | genre = Rock, Pop, Electronic
+ | catalogue = LUNA-002
+ | event = M3-25
+}}
+[https://hatukiyura.sakura.ne.jp/icono/ ''Iconostasis''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 5 May 2010. It contains 17 tracks.<ref>[https://hatukiyura.sakura.ne.jp/icono/ Official release information]</ref>
+
+
+
+
+== Background ==
+''Iconostasis'' reunited Yura and [[Tsukiko]] as [[La Bella Luna]] for a tribute to ''Seikon no Qwaser''. Yura announced it with a large group of writers and composers including 夕野ヨシミ, K-MASERA, 小池修也, SOUND HOLIC, Tatsh, Drop and 白戸佑輔. virus created the jacket.<ref name="blog201004">[https://web.archive.org/web/20111210141826/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201004 Archived April 2010 blog]</ref>
+
+When the album was finished, Yura described its shape as beginning with rock, moving into dense gothic music and closing through jazz and a clearer sound. Early M3 buyers received a notebook with art by virus and Yura. Buyers also received access to a separate bonus recording through a password supplied at the event. Ittomaru made the promotional video on a short schedule. "背徳の海" later returned in a new form on ''少女の秘密と鍵穴''.<ref name="blog201004" /><ref name="blog201005">[https://web.archive.org/web/20111210141200/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201005 Archived May 2010 blog]</ref><ref name="blog201006">[https://web.archive.org/web/20111210143223/http://geocities.yahoo.co.jp/gl/hatukiyura/view/201006 Archived June 2010 blog]</ref>
+
+
+[[File:Yura blog - Iconostasis bonus notebook.jpg|thumb|The M3 bonus notebook. virus drew the front and Yura drew the back]]
+
+== Other appearances ==
+* A version of "恋の刃" also appears on [[サロン・ド・シャノワール]].
+* "誰が創りし世界" was registered on [[Muzie|muzie]] on 4 September 2010 as a short version.
+
+== Track listing ==
+{{Tracks
+|track 1=聖なる激情 ～織部まふゆ・山辺燈～
+|writer 1=Lyrics: 夕野ヨシミ（IOSYS） / Composition: Tatsh / Arrangement: Tatsh / Vocals: 葉月ゆら, 月子
+|length 1=4:19
+|track 2=罪人に贖いを ～サーシャ（アレクサンドル＝ニコラエビッチ＝ヘル）～
+|writer 2=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 白戸佑輔 / Arrangement: 白戸佑輔 / Vocals: 月子
+|length 2=5:25
+|track 3=勇敢なる剣 ～ Excalibur ～鳳榊一郎・エリザベス（リジー）～
+|writer 3=Lyrics: 夕野ヨシミ（IOSYS） / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 3=3:44
+|track 4=果てしない夜空を ～サーシャなど～
+|writer 4=Lyrics: 夕野ヨシミ（IOSYS） / Composition: K-MASERA / Arrangement: K-MASERA / Vocals: 月子
+|length 4=4:43
+|track 5=背徳の海 ～カーチャ（エカテリーナ＝クラエ）～
+|writer 5=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 藤田真梨 / Arrangement: 奥山明 / Vocals: 葉月ゆら
+|length 5=3:28
+|track 6=誰が創りし世界
+|writer 6=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 小池修也 / Arrangement: 小池修也 / Vocals: 月子
+|length 6=4:33
+|track 7=聖なる剣
+|writer 7=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=4:12
+|track 8=恋の刃 ～藤臣弼・仙道六実～
+|writer 8=Lyrics: 夕野ヨシミ（IOSYS） / Composition: 高橋菜々 / Arrangement: SOUND HOLIC / Vocals: 葉月ゆら / Chorus: 月子
+|length 8=3:35
+|track 9=遠くへ
+|writer 9=Lyrics: 中村咲 / Composition: K-MASERA / Arrangement: K-MASERA / Vocals: 葉月ゆら, 月子
+|length 9=4:45
+|track 10=聖なる激情 ～Instrumental～
+|length 10=4:19
+|track 11=勇敢なる剣 ～ Excalibur ～Instrumental～
+|length 11=3:44
+|track 12=果てしない夜空を ～Instrumental～
+|length 12=4:43
+|track 13=背徳の海 ～Instrumental～
+|length 13=3:29
+|track 14=誰が創りし世界 ～Instrumental～
+|length 14=4:35
+|track 15=聖なる剣 ～Instrumental～
+|length 15=4:11
+|track 16=恋の刃 ～Instrumental～
+|length 16=3:35
+|track 17=遠くへ ～Instrumental～
+|length 17=4:45
+|total length=72:05
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/icono/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Iconostasis -->
+[[Category:Albums]]

@@ -1,0 +1,56 @@
+{{Album
+ | title = Cherry Melody
+ | artist = Yura Hatsuki
+ | released = 1 March 2020
+ | image = [[File:Yura Hatsuki - Cherry Melody.jpg|250px]]
+ | genre = Electronic, Pop, Jazz
+ | catalogue = HATU-045
+ | event = M3-45
+}}
+[https://hatukiyura.sakura.ne.jp/cherrymelody/ ''Cherry Melody''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 1 March 2020. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/cherrymelody/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=鋭角ストライプ
+|writer 1=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 1=0:46
+|track 2=桜色Air
+|writer 2=Lyrics: 月棘苑子 / Composition: Tetsushi / Arrangement: Tetsushi / Vocals: 葉月ゆら
+|length 2=3:51
+|track 3=Not be Dyed
+|writer 3=Lyrics: 夕野ヨシミ(IOSYS) / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 3=5:17
+|track 4=Enchanted
+|writer 4=Lyrics: 海兎 / Composition: 五十嵐芳樹 / Arrangement: 五十嵐芳樹 / Vocals: 葉月ゆら
+|length 4=4:29
+|track 5=R.P.G WORK
+|writer 5=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 5=3:52
+|track 6=鉱石メロディ
+|writer 6=Lyrics: 葉月ゆら / Composition: 塚越雄一朗(NanosizeMir) / Arrangement: 塚越雄一朗(NanosizeMir) / Vocals: 葉月ゆら
+|length 6=4:09
+|track 7=あの日見た...
+|writer 7=Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 7=0:56
+|track 8=桜色Air -Instrumental-
+|length 8=3:50
+|track 9=Not be Dyed -Instrumental-
+|length 9=5:19
+|track 10=Enchanted -Instrumental-
+|length 10=4:30
+|track 11=R.P.G WORK -Instrumental-
+|length 11=3:52
+|track 12=鉱石メロディ -Instrumental-
+|length 12=4:09
+|total length=45:00
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/cherrymelody/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Cherry Melody -->
+[[Category:Albums]]

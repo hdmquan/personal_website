@@ -1,0 +1,65 @@
+{{Album
+ | title = Shamanite
+ | artist = Yura Hatsuki
+ | released = 30 December 2022
+ | image = [[File:Yura Hatsuki - Shamanite.jpg|250px]]
+ | genre = Stage & Screen, Electronic, Pop
+ | catalogue = Not documented
+ | event = C101
+}}
+[https://hatukiyura.sakura.ne.jp/shamanite/ ''Shamanite''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 December 2022. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/shamanite/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "人魚のなみだ" also appears on [[Enchanté]].
+
+== Track listing ==
+{{Tracks
+|track 1=黒の潜花
+|writer 1=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 1=1:16
+|track 2=マーシュの沼
+|writer 2=Lyrics: sioborn(創作堂さくら紅葉) / Composition: やっすん(創作堂さくら紅葉) / Arrangement: やっすん(創作堂さくら紅葉) / Vocals: 葉月ゆら
+|length 2=4:05
+|track 3=人魚のなみだ
+|writer 3=Lyrics: あ子 / Composition: あ子 / Arrangement: あ子 / Vocals: 葉月ゆら
+|length 3=3:45
+|track 4=Order
+|writer 4=Lyrics: 海兎 / Composition: アメディオ / Arrangement: アメディオ / Vocals: 葉月ゆら
+|length 4=3:43
+|track 5=Who is the villain？
+|writer 5=Lyrics: 7chi子♪ / Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 5=4:10
+|track 6=蛇と華
+|writer 6=Lyrics: 葉月ゆら / Composition: Drop / Arrangement: Drop / Vocals: 葉月ゆら
+|length 6=4:03
+|track 7=夢の痕
+|writer 7=Composition: とろまる / Arrangement: とろまる / Vocals: 葉月ゆら
+|length 7=1:20
+|track 8=マーシュの沼 Instrumental
+|length 8=4:06
+|track 9=人魚のなみだ Instrumental
+|length 9=3:45
+|track 10=Order Instrumental
+|length 10=3:43
+|track 11=Who is the villain？ Instrumental
+|length 11=4:10
+|track 12=蛇と華 Instrumental
+|length 12=4:04
+|total length=42:11
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/user-830192064-956698888/shamanite}}
+
+{{#ev:youtube|xu7_juIhabE}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/shamanite/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: Shamanite -->
+[[Category:Albums]]

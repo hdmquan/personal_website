@@ -1,0 +1,59 @@
+{{Album
+ | title = BABEL
+ | artist = Yura Hatsuki
+ | released = 28 October 2012
+ | image = [[File:Yura Hatsuki - BABEL.jpg|250px]]
+ | genre = Classical, Pop, Rock, Latin, Folk, World, & Country, Electronic
+ | catalogue = HOCD-001
+ | event = M3-30
+}}
+[https://hatukiyura.sakura.ne.jp/babel/ ''BABEL''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 28 October 2012. It contains 12 tracks.<ref>[https://hatukiyura.sakura.ne.jp/babel/ Official release information]</ref>
+
+== Other appearances ==
+* A version of "死の舞踏 La Danse Macabre" also appears on [[Gothika 2 ~御伽影牢館~]].
+
+== Track listing ==
+{{Tracks
+|track 1=Cain
+|writer 1=Composition: オッカ / Arrangement: オッカ
+|length 1=1:21
+|track 2=夢魔と羊の群れ
+|writer 2=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 2=3:46
+|track 3=死の舞踏 La Danse Macabre
+|writer 3=Lyrics: 一斗まる / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 3=5:13
+|track 4=棘と獣
+|writer 4=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら, このり
+|length 4=4:41
+|track 5=Mr.Alice
+|writer 5=Lyrics: 未羽 / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 5=5:13
+|track 6=沈んだ森
+|writer 6=Lyrics: 葉月ゆら / Composition: オッカ / Arrangement: オッカ / Vocals: 葉月ゆら
+|length 6=2:01
+|track 7=Abel
+|writer 7=Composition: オッカ / Arrangement: オッカ
+|length 7=1:52
+|track 8=夢魔と羊の群れ Instrumental
+|length 8=3:45
+|track 9=死の舞踏 La Danse Macabre Instrumental
+|length 9=5:13
+|track 10=棘と獣 Instrumental
+|length 10=4:40
+|track 11=Mr.Alice Instrumental
+|length 11=5:13
+|track 12=沈んだ森 Instrumental
+|length 12=1:58
+|total length=44:55
+}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/babel/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: BABEL -->
+[[Category:Albums]]

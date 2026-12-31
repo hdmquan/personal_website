@@ -1,0 +1,52 @@
+{{Album
+ | title = ORGIA
+ | artist = Yura Hatsuki
+ | released = 30 October 2016
+ | image = [[File:Yura Hatsuki - ORGIA.jpg|250px]]
+ | genre = Rock, Pop, Electronic
+ | catalogue = HATU-026
+ | event = M3-38
+}}
+[https://hatukiyura.sakura.ne.jp/orgia/ ''ORGIA''] is an album by [[Yura Hatsuki Wiki|Yura]] (葉月ゆら), released on 30 October 2016. It contains 7 tracks.<ref>[https://hatukiyura.sakura.ne.jp/orgia/ Official release information]</ref>
+
+== Track listing ==
+{{Tracks
+|track 1=Devil
+|writer 1=Composition: Paspal（Xorsizer） / Arrangement: Paspal（Xorsizer） / Vocals: 葉月ゆら
+|length 1=1:04
+|track 2=Ruined Angels
+|writer 2=Lyrics: 夕野ヨシミ(IOSYS) 作編曲・Guitar：とろまる / Vocals: 葉月ゆら
+|length 2=4:30
+|track 3=Werwolf
+|writer 3=Lyrics: 葉月ゆら / Composition: Tetsushi（REd Hot HouSe） Guitar：松葉由行 / Vocals: 葉月ゆら
+|length 3=3:43
+|track 4=Masked Theatre
+|writer 4=Lyrics: 夕野ヨシミ(IOSYS) 作編曲：光ノ巣 / Vocals: 葉月ゆら
+|length 4=4:20
+|track 5=ORGIA
+|writer 5=Lyrics: 葉月ゆら / Composition: 塚越雄一朗 / Arrangement: 塚越雄一朗 / Vocals: 葉月ゆら
+|length 5=3:40
+|track 6=Heresy
+|writer 6=Composition: Paspal（Xorsizer） / Arrangement: Paspal（Xorsizer） / Vocals: 葉月ゆら
+|length 6=1:25
+|track 7=Conjuration to Pantheon
+|writer 7=Lyrics: 夕野ヨシミ（IOSYS） 作曲：神馬譲 / Arrangement: Pegasus Arts Project（神馬譲, YOU, 大久保晶文） / Vocals: 葉月ゆら
+|length 7=4:00
+|total length=22:42
+}}
+
+== Media ==
+=== Crossfade ===
+{{#ev:soundcloud|https://soundcloud.com/yura_hatsuki/orgia}}
+
+{{#ev:youtube|v7AN61uPcAk}}
+
+== References ==
+<references />
+
+== External links ==
+* [http://hatukiyura.sakura.ne.jp/orgia/ Official release information]
+* [https://musicbrainz.org/artist/2d2fa30c-1cda-4914-aefa-1dbeb906c350 MusicBrainz artist page]
+
+<!-- Catalogue ID: ORGIA -->
+[[Category:Albums]]
